@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CADA | Tamil Nadu's Advanced Manufacturing Ecosystem</title>
-<meta name="claude:search" content="Demo website for CADA, the Chettinad Aerospace Development Alliance. A single scrolling district-style landing page with a hero, at-a-glance figures, four autonomy domains (air, land, sea, space), ecosystem stages, location, news links and an enquiry form. Light ivory and white with aerospace blue, heritage red and teal.">
+<meta name="claude:search" content="Demo website for CADA, the Chettinad Aerospace Development Alliance. A single scrolling district-style landing page with a hero, at-a-glance figures, four autonomy domains (air, land, sea, space), ecosystem stages, about, find space, test and certify, invest, location, news and a get help form. Light ivory and white with aerospace blue, heritage red and teal.">
 <meta name="description" content="CADA connects Chettinad's aviation legacy with a vision for drones and autonomous systems across air, land, sea and space.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,7 +27,7 @@ a{color:inherit;text-decoration:none}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
 .brand{display:flex;align-items:center;gap:14px}
 .brand img{height:58px;width:auto;display:block}
-.top nav{display:flex;gap:30px;font:600 15px Archivo,sans-serif;color:var(--ink)}
+.top nav{display:flex;gap:26px;font:600 14.5px Archivo,sans-serif;color:var(--ink)}
 .top nav a{padding:30px 0 28px;border-bottom:2px solid transparent}
 .top nav a:hover,.top nav a.on{color:var(--blue);border-color:var(--blue)}
 .btn{background:var(--blue);color:#fff;font:600 15px Archivo,sans-serif;padding:12px 24px;border-radius:3px;display:inline-block;border:0;cursor:pointer}
@@ -118,6 +118,59 @@ body.menu-open{overflow:hidden}
 .row:focus-visible{outline:2px solid #9fc3ea;outline-offset:6px}
 @media (max-width:900px){.bridge{padding:80px 0}.bridge-head,.bridge-grid{grid-template-columns:1fr;gap:28px}.frame{aspect-ratio:16/11}}
 
+/* added sections */
+.soon{display:inline-flex;align-items:center;gap:8px;font:600 12px "IBM Plex Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--grey);margin-top:22px}
+.soon::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ochre)}
+.sec{padding:110px 0}
+.sec h2{font-size:clamp(30px,3.4vw,46px);margin-bottom:16px}
+.sec .lead{font-size:18px;color:var(--grey);max-width:560px}
+/* about */
+.about .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:80px;align-items:start}
+.about .big{font:600 clamp(22px,2.2vw,30px)/1.35 Archivo,sans-serif;color:var(--navy)}
+.pillars{list-style:none;border-top:1px solid var(--line)}
+.pillars li{display:grid;grid-template-columns:44px 1fr;gap:6px;padding:22px 0;border-bottom:1px solid var(--line)}
+.pillars b{font:500 13px "IBM Plex Sans",sans-serif;letter-spacing:.1em;color:var(--blue);padding-top:4px}
+.pillars span{font:600 19px Archivo,sans-serif;color:var(--navy)}
+.pillars small{display:block;font:400 15px "IBM Plex Sans",sans-serif;color:var(--grey);margin-top:4px}
+/* find space */
+.space{background:var(--ivory)}
+.space-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:48px;flex-wrap:wrap}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:4px;padding:34px 30px 30px;display:flex;flex-direction:column;min-height:280px;transition:border-color .3s,box-shadow .3s,transform .3s}
+.tile:hover{border-color:var(--blue);box-shadow:0 18px 40px rgba(28,54,87,.1);transform:translateY(-4px)}
+.tile svg{width:52px;height:52px;stroke:var(--blue);fill:none;stroke-width:1.4;stroke-linejoin:round;margin-bottom:auto}
+.tile h3{font-size:23px;margin:34px 0 8px}
+.tile p{font-size:15.5px;color:var(--grey)}
+.tile .soon{margin-top:18px}
+/* test and certify */
+.test{background:#0e1f33;color:#fff;position:relative;overflow:hidden}
+.test::before{content:"";position:absolute;inset:0;background:radial-gradient(800px 420px at 10% 100%,rgba(20,122,114,.35),transparent 70%);pointer-events:none}
+.test .wrap{position:relative}
+.test h2{color:#fff}
+.test .lead{color:rgba(255,255,255,.7)}
+.steps3{display:grid;grid-template-columns:repeat(3,1fr);margin-top:60px;border-top:1px solid rgba(255,255,255,.18)}
+.steps3 div{padding:34px 34px 0 0;position:relative}
+.steps3 div+div{padding-left:34px;border-left:1px solid rgba(255,255,255,.18)}
+.steps3 b{font:600 clamp(40px,4vw,56px)/1 Archivo,sans-serif;color:#9fc3ea;display:block}
+.steps3 h3{color:#fff;font-size:22px;margin:18px 0 8px}
+.steps3 p{color:rgba(255,255,255,.68);font-size:15.5px;max-width:300px}
+.test .soon{color:rgba(255,255,255,.6)}
+/* invest */
+.invest .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:start}
+.topics{display:grid;gap:14px}
+.topic{display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;padding:26px 28px;border:1px solid var(--line);border-radius:4px;transition:border-color .3s,background .3s}
+.topic:hover{border-color:var(--blue);background:#f8f7f3}
+.topic h3{font-size:21px}
+.topic p{font-size:15px;color:var(--grey);margin-top:4px}
+.topic i{font:normal 600 11.5px "IBM Plex Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--grey);white-space:nowrap}
+/* get help routes */
+.routes{display:grid;gap:10px;margin-top:30px}
+.route{all:unset;box-sizing:border-box;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 20px;background:#fff;border:1px solid var(--line);border-radius:4px;font:600 17px Archivo,sans-serif;color:var(--navy);transition:border-color .25s,color .25s}
+.route::after{content:"";width:9px;height:9px;border-right:2px solid currentColor;border-top:2px solid currentColor;transform:rotate(45deg)}
+.route:hover,.route.on{border-color:var(--blue);color:var(--blue)}
+.route:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media (max-width:900px){.sec{padding:80px 0}.about .grid,.invest .grid{grid-template-columns:1fr;gap:36px}.tiles,.steps3{grid-template-columns:1fr}.tile{min-height:0}.tile h3{margin-top:22px}.space-head{margin-bottom:32px}.steps3 div,.steps3 div+div{padding:28px 0;border-left:0;border-bottom:1px solid rgba(255,255,255,.18)}}
+
 /* news */
 .news{padding:90px 0;background:var(--ivory)}
 .news h2{font-size:clamp(28px,3.2vw,42px);margin-bottom:40px}
@@ -146,13 +199,15 @@ footer{background:var(--navy);color:#fff;padding:64px 0 32px}
 .fine{font-size:13px;opacity:.7;padding-top:24px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 @media (max-width:600px){.dgrid{grid-template-columns:1fr!important}.d{min-height:380px}}
-@media (max-width:900px){
+@media (max-width:1180px){
  .top nav{display:none}
  .top .wrap{height:72px}
  .brand img{height:50px}
  .top .btn{display:none}
  .menu-btn{display:block}
  .mnav{display:block}
+ }
+@media (max-width:900px){
  .hero .wrap{padding-top:60px}
  .split{grid-template-columns:1fr}.split.flip .art{order:0}
  .dgrid{grid-template-columns:1fr 1fr}
@@ -168,23 +223,31 @@ footer{background:var(--navy);color:#fff;padding:64px 0 32px}
    <img src="assets/cada-logo.svg" alt="CADA logo">
   </a>
   <nav id="mainnav">
+   <a href="#about">About</a>
    <a href="#domains">Domains</a>
    <a href="#ecosystem">Ecosystem</a>
-   <a href="#location">Location</a>
+   <a href="#space">Find space</a>
+   <a href="#testing">Test &amp; certify</a>
+   <a href="#invest">Invest</a>
    <a href="#news">News</a>
+   <a href="#help">Get help</a>
   </nav>
-  <a class="btn" href="#contact">Enquire</a>
+  <a class="btn" href="#help">Enquire</a>
   <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
  </div>
 </header>
 <nav class="mnav" id="mnav" aria-label="Menu">
  <a class="item on" href="#top">Home</a>
+ <a class="item" href="#about">About CADA</a>
  <a class="item" href="#domains">Domains</a>
  <a class="item" href="#ecosystem">Ecosystem</a>
+ <a class="item" href="#space">Find space</a>
+ <a class="item" href="#testing">Test &amp; certify</a>
  <a class="item" href="#location">Location</a>
+ <a class="item" href="#invest">Invest</a>
  <a class="item" href="#news">News</a>
- <a class="item" href="#contact">Contact</a>
- <a class="btn" href="#contact">Enquire</a>
+ <a class="item" href="#help">Get help</a>
+ <a class="btn" href="#help">Enquire</a>
 </nav>
 
 <section class="hero" id="top">
@@ -197,6 +260,21 @@ footer{background:var(--navy);color:#fff;padding:64px 0 32px}
 </section>
 
 
+
+<section class="sec about" id="about">
+ <div class="wrap grid">
+  <div>
+   <h2 class="reveal">About CADA</h2>
+   <p class="big reveal">An alliance building a district where drones and autonomous systems are designed, tested and made, around the Chettinad airstrip in Tamil Nadu.</p>
+   <div class="soon">Leadership and partners coming soon</div>
+  </div>
+  <ol class="pillars reveal">
+   <li><b>01</b><div><span>A place to build</span><small>Land, facilities and shared infrastructure in one district.</small></div></li>
+   <li><b>02</b><div><span>A place to test</span><small>An airstrip at the heart of the district.</small></div></li>
+   <li><b>03</b><div><span>A place to connect</span><small>Industry, researchers and government, side by side.</small></div></li>
+  </ol>
+ </div>
+</section>
 
 <section class="domains" id="domains">
  <div class="wrap">
@@ -253,6 +331,45 @@ footer{background:var(--navy);color:#fff;padding:64px 0 32px}
 </section>
 
 
+<section class="sec space" id="space">
+ <div class="wrap">
+  <div class="space-head">
+   <div>
+    <h2 class="reveal">Find space</h2>
+    <p class="lead reveal">Room to design, build and fly, from a first workshop to full-scale production.</p>
+   </div>
+   <a class="more" href="#help">Ask about space</a>
+  </div>
+  <div class="tiles">
+   <div class="tile reveal">
+    <svg viewBox="0 0 52 52" aria-hidden="true"><path d="M6 38 26 46 46 38 26 30Z"/><path d="M6 38V28l20-8 20 8v10M26 30v16M16 34v-8M36 34v-8"/></svg>
+    <h3>Industrial land</h3><p>Plots for companies building their own facilities.</p><div class="soon">Details coming soon</div>
+   </div>
+   <div class="tile reveal">
+    <svg viewBox="0 0 52 52" aria-hidden="true"><path d="M5 46V24l12 7v-7l12 7v-7l12 7V10h6v36Z"/><path d="M5 46h42M12 38h4M22 38h4M32 38h4"/></svg>
+    <h3>Ready-built factories</h3><p>Move-in units for assembly and production.</p><div class="soon">Details coming soon</div>
+   </div>
+   <div class="tile reveal">
+    <svg viewBox="0 0 52 52" aria-hidden="true"><path d="M4 46V28C4 17 14 10 26 10s22 7 22 18v18"/><path d="M4 46h44M16 46V32h20v14M26 32v14"/></svg>
+    <h3>Hangars and labs</h3><p>Space beside the airstrip for integration and testing.</p><div class="soon">Details coming soon</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec test" id="testing">
+ <div class="wrap">
+  <h2 class="reveal">Test &amp; certify</h2>
+  <p class="lead reveal">A path from prototype to approval, without leaving the district.</p>
+  <div class="steps3">
+   <div class="reveal"><b>01</b><h3>Flight testing</h3><p>Trials from the airstrip, from first flight to endurance runs.</p></div>
+   <div class="reveal"><b>02</b><h3>Certification support</h3><p>Help preparing for approval by the relevant authorities.</p></div>
+   <div class="reveal"><b>03</b><h3>Land, sea and space</h3><p>Validation for systems beyond the air.</p></div>
+  </div>
+  <div class="soon">Facilities and approvals coming soon</div>
+ </div>
+</section>
+
 <section class="split" id="location">
  <div class="art">
   <img src="assets/airstrip.jpg" alt="Runway stretching through dry open country" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
@@ -264,6 +381,21 @@ footer{background:var(--navy);color:#fff;padding:64px 0 32px}
  </div>
 </section>
 
+
+<section class="sec invest" id="invest">
+ <div class="wrap grid">
+  <div>
+   <h2 class="reveal">Invest</h2>
+   <p class="lead reveal">Everything a company needs to decide on setting up in the district.</p>
+   <a class="more" href="#help">Talk to us about investing</a>
+  </div>
+  <div class="topics">
+   <div class="topic reveal"><div><h3>Incentives</h3><p>State and central support for aerospace and defence manufacturing.</p></div><i>Coming soon</i></div>
+   <div class="topic reveal"><div><h3>Policies</h3><p>The policies that apply to companies in the district.</p></div><i>Coming soon</i></div>
+   <div class="topic reveal"><div><h3>Setting up</h3><p>Steps, timelines and who to speak to.</p></div><i>Coming soon</i></div>
+  </div>
+ </div>
+</section>
 
 <section class="news" id="news">
  <div class="wrap">
@@ -289,18 +421,24 @@ footer{background:var(--navy);color:#fff;padding:64px 0 32px}
 </section>
 
 
-<section class="contact" id="contact">
+<section class="contact" id="help">
  <div class="wrap cgrid">
   <div>
-   <h2 class="reveal">Come and be part of the Alliance.</h2>
-   <p class="reveal" style="max-width:440px">Building drones or autonomous systems? Researching, investing or enabling? Start a conversation.</p>
+   <h2 class="reveal">Get help</h2>
+   <p class="reveal" style="max-width:440px">Tell us who you are and we'll point you to the right person.</p>
+   <div class="routes reveal">
+    <button class="route" type="button" data-topic="Setting up a company">I'm a company</button>
+    <button class="route" type="button" data-topic="Research collaboration">I'm a researcher</button>
+    <button class="route" type="button" data-topic="Government and institutions">I represent government</button>
+    <button class="route" type="button" data-topic="Investment">I'm an investor</button>
+   </div>
   </div>
   <form id="f" class="reveal">
    <input name="name" placeholder="Name" required>
    <input name="org" placeholder="Organisation">
    <input name="email" type="email" placeholder="Email" required>
    <select name="topic" aria-label="Interest">
-    <option>Partnership</option><option>Testing and facilities</option><option>Research</option><option>Media</option>
+    <option>Setting up a company</option><option>Research collaboration</option><option>Government and institutions</option><option>Investment</option><option>Space and facilities</option><option>Testing and certification</option><option>Media</option>
    </select>
    <textarea name="note" rows="3" placeholder="Message"></textarea>
    <button class="btn" type="submit">Send enquiry</button>
@@ -318,11 +456,11 @@ footer{background:var(--navy);color:#fff;padding:64px 0 32px}
    </div>
    <div>
     <h4>Explore</h4>
-    <a href="#domains">Domains</a><a href="#ecosystem">Ecosystem</a>
+    <a href="#about">About CADA</a><a href="#domains">Domains</a><a href="#ecosystem">Ecosystem</a><a href="#space">Find space</a><a href="#testing">Test &amp; certify</a>
    </div>
    <div>
     <h4>Connect</h4>
-    <a href="#location">Location</a><a href="#news">News</a><a href="#contact">Contact</a>
+    <a href="#location">Location</a><a href="#invest">Invest</a><a href="#news">News</a><a href="#help">Get help</a>
    </div>
   </div>
   <div class="fine">
@@ -360,8 +498,14 @@ document.querySelectorAll('section[id]').forEach(s=>s.id!=='top'&&spy.observe(s)
  btn.addEventListener('click',()=>set(!document.body.classList.contains('menu-open')));
  panel.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>set(false)));
  document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
- matchMedia('(min-width:901px)').addEventListener('change',e=>{if(e.matches)set(false)});
+ matchMedia('(min-width:1181px)').addEventListener('change',e=>{if(e.matches)set(false)});
 })();
+document.querySelectorAll('.route').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.route').forEach(x=>x.classList.toggle('on',x===b));
+ const sel=document.querySelector('#f select[name=topic]');sel.value=b.dataset.topic;
+ const n=document.querySelector('#f input[name=name]');n.focus({preventScroll:true});
+ if(matchMedia('(max-width:900px)').matches)document.getElementById('f').scrollIntoView({behavior:'smooth',block:'center'});
+}));
 document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('msg').textContent='Thank you. This is a demo form, so nothing has been sent yet.'});
 </script>
 </body>

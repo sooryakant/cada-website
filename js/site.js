@@ -2,11 +2,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
  const b=e.target.querySelector('b[data-n]');if(b&&!b.dataset.done){b.dataset.done=1;const n=+b.dataset.n;let i=0;b.textContent=0;const t=setInterval(()=>{b.textContent=++i;if(i>=n)clearInterval(t)},160)}
  io.unobserve(e.target)}}),{threshold:.15});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-if(document.body.dataset.page==='home'){
- const links=[...document.querySelectorAll('#mainnav a')];
- const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
- document.querySelectorAll('section[id]').forEach(s=>s.id!=='top'&&spy.observe(s));
-}
+
 document.querySelector('.rows')&&(function(){
  const rows=[...document.querySelectorAll('.row')],imgs=[...document.querySelectorAll('.frame img')],list=document.querySelector('.rows');
  const num=document.getElementById('tagnum'),txt=document.getElementById('tagtxt');
@@ -36,3 +32,19 @@ document.querySelectorAll('.route').forEach(b=>b.addEventListener('click',()=>{
  if(matchMedia('(max-width:900px)').matches)document.getElementById('f').scrollIntoView({behavior:'smooth',block:'center'});
 }));
 const form=document.getElementById('f');form&&form.addEventListener('submit',e=>{e.preventDefault();document.getElementById('msg').textContent='Thank you. This is a demo form, so nothing has been sent yet.'});
+
+// desktop dropdowns: click / keyboard support (hover handled in CSS)
+document.querySelectorAll('.top nav .dd').forEach(dd=>{
+ const b=dd.querySelector('button');
+ b.addEventListener('click',e=>{e.stopPropagation();const o=!dd.classList.contains('open');document.querySelectorAll('.top nav .dd.open').forEach(x=>{x.classList.remove('open');x.querySelector('button').setAttribute('aria-expanded','false')});dd.classList.toggle('open',o);b.setAttribute('aria-expanded',o)});
+});
+document.addEventListener('click',()=>document.querySelectorAll('.top nav .dd.open').forEach(x=>{x.classList.remove('open');x.querySelector('button').setAttribute('aria-expanded','false')}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.top nav .dd.open').forEach(x=>{x.classList.remove('open');x.querySelector('button').setAttribute('aria-expanded','false')})});
+// news filters
+document.querySelectorAll('.tabs').forEach(t=>{
+ const items=[...document.querySelectorAll('[data-kind]')];
+ t.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+  t.querySelectorAll('button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});
+  const k=b.dataset.filter;items.forEach(i=>i.hidden=!(k==='all'||i.dataset.kind===k));
+ }));
+});

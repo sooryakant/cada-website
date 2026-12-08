@@ -10,21 +10,34 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 </head>
-<body data-page="invest.html">
+<body data-page="invest">
 
 <header class="top">
  <div class="wrap">
   <a class="brand" href="index.html">
    <img src="assets/cada-logo.svg" alt="CADA home">
   </a>
-  <nav id="mainnav">
-   <a href="index.html#about">About</a>
-   <a href="index.html#domains">Domains</a>
-   <a href="index.html#ecosystem">Ecosystem</a>
+  <nav id="mainnav" aria-label="Main">
+   <div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">About</button>
+    <div class="panel">
+     <a href="about.html">About CADA<small>Who we are and what we do</small></a>
+     <a href="about.html#vision">Vision and mission</a>
+     <a href="about.html#leadership">Leadership</a>
+     <a href="about.html#partners">Partners</a>
+    </div>
+   </div>
+   <div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">The district</button>
+    <div class="panel">
+     <a href="business.html">Business<small>Why build in the district</small></a>
+     <a href="connectivity.html">Connectivity<small>Road, rail, air and digital links</small></a>
+     <a href="sustainability.html">Sustainability<small>A greener district</small></a>
+     <a href="talent.html">Talent and community<small>Skills, careers and people</small></a>
+    </div>
+   </div>
    <a href="find-space.html">Find space</a>
    <a href="test-certify.html">Test &amp; certify</a>
    <a href="invest.html" class="cur">Invest</a>
-   <a href="index.html#news">News</a>
+   <a href="news.html">News</a>
    <a href="index.html#help">Get help</a>
   </nav>
   <a class="btn" href="index.html#help">Enquire</a>
@@ -33,13 +46,22 @@
 </header>
 <nav class="mnav" id="mnav" aria-label="Menu">
  <a class="item" href="index.html">Home</a>
- <a class="item" href="index.html#about">About CADA</a>
- <a class="item" href="index.html#domains">Domains</a>
- <a class="item" href="index.html#ecosystem">Ecosystem</a>
+ <details class=""><summary>About</summary>
+  <a href="about.html">About CADA</a>
+  <a href="about.html#vision">Vision and mission</a>
+  <a href="about.html#leadership">Leadership</a>
+  <a href="about.html#partners">Partners</a>
+ </details>
+ <details class=""><summary>The district</summary>
+  <a href="business.html">Business</a>
+  <a href="connectivity.html">Connectivity</a>
+  <a href="sustainability.html">Sustainability</a>
+  <a href="talent.html">Talent and community</a>
+ </details>
  <a class="item" href="find-space.html">Find space</a>
  <a class="item" href="test-certify.html">Test &amp; certify</a>
  <a class="item on" href="invest.html">Invest</a>
- <a class="item" href="index.html#news">News</a>
+ <a class="item" href="news.html">News</a>
  <a class="item" href="index.html#help">Get help</a>
  <a class="btn" href="index.html#help">Enquire</a>
 </nav>
@@ -78,12 +100,12 @@
     <p style="font:600 19px/1.3 Archivo,sans-serif">Crafted in Chettinad.<br>Engineered for the future.</p>
    </div>
    <div>
-    <h4>Explore</h4>
-    <a href="index.html#about">About CADA</a><a href="index.html#domains">Domains</a><a href="index.html#ecosystem">Ecosystem</a><a href="index.html#news">News</a>
+    <h4>About</h4>
+    <a href="about.html">About CADA</a><a href="about.html#leadership">Leadership</a><a href="about.html#partners">Partners</a><a href="news.html">News and stories</a>
    </div>
    <div>
     <h4>Work with us</h4>
-    <a href="find-space.html">Find space</a><a href="test-certify.html">Test &amp; certify</a><a href="invest.html">Invest</a><a href="index.html#help">Get help</a>
+    <a href="business.html">Business</a><a href="find-space.html">Find space</a><a href="test-certify.html">Test &amp; certify</a><a href="invest.html">Invest</a><a href="index.html#help">Get help</a>
    </div>
   </div>
   <div class="fine">

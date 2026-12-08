@@ -17,14 +17,27 @@
   <a class="brand" href="#top">
    <img src="assets/cada-logo.svg" alt="CADA home">
   </a>
-  <nav id="mainnav">
-   <a href="#about">About</a>
-   <a href="#domains">Domains</a>
-   <a href="#ecosystem">Ecosystem</a>
+  <nav id="mainnav" aria-label="Main">
+   <div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">About</button>
+    <div class="panel">
+     <a href="about.html">About CADA<small>Who we are and what we do</small></a>
+     <a href="about.html#vision">Vision and mission</a>
+     <a href="about.html#leadership">Leadership</a>
+     <a href="about.html#partners">Partners</a>
+    </div>
+   </div>
+   <div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">The district</button>
+    <div class="panel">
+     <a href="business.html">Business<small>Why build in the district</small></a>
+     <a href="connectivity.html">Connectivity<small>Road, rail, air and digital links</small></a>
+     <a href="sustainability.html">Sustainability<small>A greener district</small></a>
+     <a href="talent.html">Talent and community<small>Skills, careers and people</small></a>
+    </div>
+   </div>
    <a href="find-space.html">Find space</a>
    <a href="test-certify.html">Test &amp; certify</a>
    <a href="invest.html">Invest</a>
-   <a href="#news">News</a>
+   <a href="news.html">News</a>
    <a href="#help">Get help</a>
   </nav>
   <a class="btn" href="#help">Enquire</a>
@@ -33,13 +46,22 @@
 </header>
 <nav class="mnav" id="mnav" aria-label="Menu">
  <a class="item on" href="#top">Home</a>
- <a class="item" href="#about">About CADA</a>
- <a class="item" href="#domains">Domains</a>
- <a class="item" href="#ecosystem">Ecosystem</a>
+ <details class=""><summary>About</summary>
+  <a href="about.html">About CADA</a>
+  <a href="about.html#vision">Vision and mission</a>
+  <a href="about.html#leadership">Leadership</a>
+  <a href="about.html#partners">Partners</a>
+ </details>
+ <details class=""><summary>The district</summary>
+  <a href="business.html">Business</a>
+  <a href="connectivity.html">Connectivity</a>
+  <a href="sustainability.html">Sustainability</a>
+  <a href="talent.html">Talent and community</a>
+ </details>
  <a class="item" href="find-space.html">Find space</a>
  <a class="item" href="test-certify.html">Test &amp; certify</a>
  <a class="item" href="invest.html">Invest</a>
- <a class="item" href="#news">News</a>
+ <a class="item" href="news.html">News</a>
  <a class="item" href="#help">Get help</a>
  <a class="btn" href="#help">Enquire</a>
 </nav>
@@ -53,12 +75,23 @@
  </div>
 </section>
 
+<section class="quick" aria-label="Quick links">
+ <div class="wrap">
+  <div class="grid">
+   <a href="find-space.html"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M5 46V24l12 7v-7l12 7v-7l12 7V10h6v36Z"/><path d="M5 46h42"/></svg><div><b>Find space</b><span>Land, factories and hangars</span></div></a>
+   <a href="test-certify.html"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M4 34h44M10 34l6-10h20l6 10"/><circle cx="26" cy="16" r="5"/><path d="M26 21v3"/></svg><div><b>Test &amp; certify</b><span>From prototype to approval</span></div></a>
+   <a href="invest.html"><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="6" y="16" width="40" height="28" rx="2"/><path d="M18 16v-6h16v6M6 28h40"/></svg><div><b>Invest</b><span>Incentives and setting up</span></div></a>
+   <a href="#help"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M26 46s-16-9-16-22a9 9 0 0 1 16-5 9 9 0 0 1 16 5c0 13-16 22-16 22z"/></svg><div><b>Get help</b><span>Talk to the right person</span></div></a>
+  </div>
+ </div>
+</section>
+
 <section class="sec about" id="about">
  <div class="wrap grid">
   <div>
    <h2 class="reveal">About CADA</h2>
    <p class="big reveal">An alliance building a district where drones and autonomous systems are designed, tested and made, around the Chettinad airstrip in Tamil Nadu.</p>
-   <div class="soon">Leadership and partners coming soon</div>
+   <a class="more" href="about.html">More about CADA</a>
   </div>
   <ol class="pillars reveal">
    <li><b>01</b><div><span>A place to build</span><small>Land, facilities and shared infrastructure in one district.</small></div></li>
@@ -141,6 +174,7 @@
     <span>Read the report</span>
    </a>
   </div>
+  <a class="more" href="news.html">All news and stories</a>
  </div>
 </section>
 
@@ -178,12 +212,12 @@
     <p style="font:600 19px/1.3 Archivo,sans-serif">Crafted in Chettinad.<br>Engineered for the future.</p>
    </div>
    <div>
-    <h4>Explore</h4>
-    <a href="#about">About CADA</a><a href="#domains">Domains</a><a href="#ecosystem">Ecosystem</a><a href="#news">News</a>
+    <h4>About</h4>
+    <a href="about.html">About CADA</a><a href="about.html#leadership">Leadership</a><a href="about.html#partners">Partners</a><a href="news.html">News and stories</a>
    </div>
    <div>
     <h4>Work with us</h4>
-    <a href="find-space.html">Find space</a><a href="test-certify.html">Test &amp; certify</a><a href="invest.html">Invest</a><a href="#help">Get help</a>
+    <a href="business.html">Business</a><a href="find-space.html">Find space</a><a href="test-certify.html">Test &amp; certify</a><a href="invest.html">Invest</a><a href="#help">Get help</a>
    </div>
   </div>
   <div class="fine">

@@ -695,3 +695,13 @@ footer .bars4 i{width:22px;height:4px}
 .leader .ph.has{background:#e6e3dc}
 .leader .ph.has{aspect-ratio:1/1}
 .leaders .leader .ph{aspect-ratio:1/1}
+/* v3.2 partner logos + compact leaders */
+.mem.real{padding:18px 14px}
+.mem .lg{height:86px;width:100%;display:grid;place-items:center}
+.mem .lg img{max-height:86px;max-width:88%;object-fit:contain;display:block}
+.leaders{grid-template-columns:repeat(3,minmax(0,280px));gap:40px}
+.leaders .leader .ph{width:240px;aspect-ratio:1/1;border-radius:6px}
+.leader h3{font-size:21px;margin-top:20px}
+.leader .role{margin-top:6px;letter-spacing:.08em;font-size:12.5px;color:var(--grey)}
+@media (max-width:900px){.leaders{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.leaders{grid-template-columns:1fr}}

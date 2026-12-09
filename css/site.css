@@ -705,3 +705,5 @@ footer .bars4 i{width:22px;height:4px}
 .leader .role{margin-top:6px;letter-spacing:.08em;font-size:12.5px;color:var(--grey)}
 @media (max-width:900px){.leaders{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.leaders{grid-template-columns:1fr}}
+.mem .wm{font:700 19px Archivo,sans-serif;color:var(--navy);letter-spacing:-.01em}
+.mem.word .lg{background:var(--ivory);border-radius:4px}

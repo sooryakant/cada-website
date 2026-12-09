@@ -90,7 +90,6 @@ const RULES={
   email:v=>/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(v.trim())?'':'Enter a valid email address, like name@company.com.',
   mobile:(v,f)=>{const d=v.replace(/[\s-]/g,'');if(!d)return 'Enter a mobile number.';const re=PHONE[f.elements.cc.value];return re&&!re.test(d)?'Enter a valid mobile number for the selected country.':''},
   company:v=>v.trim()?'':'Enter your organisation’s name.',
-  message:v=>v.trim().length>=20?'':'Tell us a little more (at least 20 characters).',
   consent:(v,f)=>f.elements.consent.checked?'':'Please agree so we can contact you about this enquiry.'
 };
 function fieldErr(f,name,msg){
@@ -111,9 +110,29 @@ function initForm(f){
   // restore draft
   const draftKey='cada_draft_'+(f.id||'form');const draft=store.get(draftKey,null);
   const note=$('.draft-note',f);
-  if(draft){Object.entries(draft.v||{}).forEach(([k,v])=>{const el=f.elements[k];if(!el||k==='space')return;if(el.type==='checkbox')el.checked=!!v;else el.value=v});if(draft.v&&draft.v.type)setType(f,draft.v.type);if(note){note.hidden=false;note.querySelector('span').textContent='Draft restored from '+new Date(draft.at).toLocaleString('en-IN',{dateStyle:'medium',timeStyle:'short'})+'.'}}
+  if(draft){Object.entries(draft.v||{}).forEach(([k,v])=>{const el=f.elements[k];if(!el||k==='space'||el.type==='file')return;if(el.type==='checkbox')el.checked=!!v;else el.value=v});if(draft.v&&draft.v.type)setType(f,draft.v.type);if(note){note.hidden=false;note.querySelector('span').textContent='Draft restored from '+new Date(draft.at).toLocaleString('en-IN',{dateStyle:'medium',timeStyle:'short'})+'.'}}
   const saveBtn=$('[data-save-draft]',f);
-  if(saveBtn)saveBtn.addEventListener('click',()=>{const v={};$$('input,select,textarea',f).forEach(el=>{if(!el.name||el.type==='hidden'&&el.name!=='type')return;v[el.name]=el.type==='checkbox'?el.checked:el.value});store.set(draftKey,{at:Date.now(),v});if(note){note.hidden=false;note.querySelector('span').textContent='Draft saved on this device. You can close this and continue later.'}});
+  if(saveBtn)saveBtn.addEventListener('click',()=>{const v={};$$('input,select,textarea',f).forEach(el=>{if(!el.name||el.type==='file'||el.type==='hidden'&&el.name!=='type')return;v[el.name]=el.type==='checkbox'?el.checked:el.value});store.set(draftKey,{at:Date.now(),v});if(note){note.hidden=false;note.querySelector('span').textContent='Draft saved on this device. You can close this and continue later.'}});
+  // ---- attachment ----
+  const fin=f.elements.file, drop=$('.drop',f), chip=$('.file-chip',f), ferr=$('#'+(f.id||'form')+'-file-e',f);
+  const OKX=/\.(pdf|docx?|pptx?|xlsx?|png|jpe?g)$/i, MAX=10*1024*1024;
+  function human(b){return b<1048576?(b/1024).toFixed(0)+' KB':(b/1048576).toFixed(1)+' MB'}
+  function setFileErr(m){if(ferr){ferr.textContent=m;ferr.hidden=!m}}
+  function showFile(file){
+    if(!OKX.test(file.name)){setFileErr('That file type is not accepted. Use PDF, Word, PowerPoint, Excel or an image.');fin.value='';return}
+    if(file.size>MAX){setFileErr('That file is larger than 10 MB. Please attach a smaller file.');fin.value='';return}
+    setFileErr('');f._file={name:file.name,size:human(file.size)};
+    if(chip){$('.fc-n',chip).textContent=file.name;$('.fc-s',chip).textContent=human(file.size);chip.hidden=false}
+    if(drop)drop.hidden=true;
+  }
+  function clearFile(){f._file=null;if(fin)fin.value='';if(chip)chip.hidden=true;if(drop)drop.hidden=false;setFileErr('')}
+  if(fin){
+    fin.addEventListener('change',()=>{if(fin.files&&fin.files[0])showFile(fin.files[0])});
+    const cx=$('.fc-x',chip);if(cx)cx.addEventListener('click',clearFile);
+    if(drop){['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('over')}));
+      ['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('over')}));
+      drop.addEventListener('drop',e=>{const dt=e.dataTransfer;if(dt&&dt.files&&dt.files[0]){try{fin.files=dt.files}catch(_){}showFile(dt.files[0])}});}
+  }
   f.addEventListener('submit',e=>{
     e.preventDefault();
     const errs=Object.keys(RULES).filter(n=>f.elements[n]).map(n=>[n,validate(f,n)]).filter(x=>x[1]);
@@ -127,7 +146,7 @@ function initForm(f){
     const ymd=now.toISOString().slice(2,10).replace(/-/g,'');
     const seq=String((list.filter(x=>x.ref.includes(ymd)).length+1)).padStart(4,'0');
     const ref=`CADA-${ymd}-${seq}`;
-    const rec={ref,at:now.getTime(),type:f.elements.type.value,typeLabel:TYPES[f.elements.type.value],first:f.elements.first.value.trim(),last:f.elements.last.value.trim(),email:f.elements.email.value.trim(),mobile:f.elements.cc.value+' '+f.elements.mobile.value.trim(),company:f.elements.company.value.trim(),sector:f.elements.sector?f.elements.sector.value:'',facility:f.elements.facility?f.elements.facility.value:'',size:f.elements.size?f.elements.size.value:'',timeline:f.elements.timeline?f.elements.timeline.value:'',space:f.elements.space.value,message:f.elements.message.value.trim()};
+    const rec={ref,at:now.getTime(),type:f.elements.type.value,typeLabel:TYPES[f.elements.type.value],first:f.elements.first.value.trim(),last:f.elements.last.value.trim(),email:f.elements.email.value.trim(),mobile:f.elements.cc.value+' '+f.elements.mobile.value.trim(),company:f.elements.company.value.trim(),sector:f.elements.sector?f.elements.sector.value:'',facility:f.elements.facility?f.elements.facility.value:'',size:f.elements.size?f.elements.size.value:'',timeline:f.elements.timeline?f.elements.timeline.value:'',space:f.elements.space.value,message:f.elements.message.value.trim(),orgtype:f.elements.orgtype?f.elements.orgtype.value:'',file:(f._file&&f._file.name)||'',fileSize:(f._file&&f._file.size)||''};
     list.unshift(rec);store.set('cada_enquiries',list);store.del(draftKey);
     try{sessionStorage.setItem('cada_last',ref)}catch(e){}
     const btn=$('button[type=submit]',f);btn.disabled=true;btn.classList.add('busy');$('span',btn).textContent='Sending…';
@@ -159,7 +178,7 @@ function timeline(rec){const s=stage(rec);return `<ol class="status">${STEPS.map
 (function track(){
   const root=$('#track');if(!root)return;
   const listEl=$('#track-list'),form=$('#track-form'),out=$('#track-result');
-  function card(r){return `<article class="trk"><div class="th"><div><small>${esc(r.typeLabel)}</small><h3>${esc(r.ref)}</h3></div><span class="pill p${stage(r)}">${STEPS[stage(r)][0]}</span></div><dl><div><dt>Submitted</dt><dd>${fmtDate(r.at)}</dd></div><div><dt>Organisation</dt><dd>${esc(r.company)}</dd></div>${r.space?`<div><dt>Space</dt><dd>${esc(r.space)}</dd></div>`:''}<div><dt>Contact</dt><dd>${esc(r.first)} ${esc(r.last)}</dd></div></dl>${timeline(r)}<div class="tf"><a href="thank-you.html?ref=${encodeURIComponent(r.ref)}">View confirmation</a><button type="button" data-del="${esc(r.ref)}">Remove from this device</button></div></article>`}
+  function card(r){return `<article class="trk"><div class="th"><div><small>${esc(r.typeLabel)}</small><h3>${esc(r.ref)}</h3></div><span class="pill p${stage(r)}">${STEPS[stage(r)][0]}</span></div><dl><div><dt>Submitted</dt><dd>${fmtDate(r.at)}</dd></div><div><dt>Organisation</dt><dd>${esc(r.company)}</dd></div>${r.space?`<div><dt>Space</dt><dd>${esc(r.space)}</dd></div>`:''}${r.file?`<div><dt>Attached</dt><dd>${esc(r.file)}</dd></div>`:''}<div><dt>Contact</dt><dd>${esc(r.first)} ${esc(r.last)}</dd></div></dl>${timeline(r)}<div class="tf"><a href="thank-you.html?ref=${encodeURIComponent(r.ref)}">View confirmation</a><button type="button" data-del="${esc(r.ref)}">Remove from this device</button></div></article>`}
   function render(){const list=store.get('cada_enquiries',[]);listEl.innerHTML=list.length?list.map(card).join(''):'<p class="empty">No enquiries saved on this device yet. <a href="#" data-enquire-js>Send one</a> and it will appear here.</p>';
     $$('[data-del]',listEl).forEach(b=>b.addEventListener('click',()=>{store.set('cada_enquiries',store.get('cada_enquiries',[]).filter(x=>x.ref!==b.dataset.del));render()}));
     const ej=$('[data-enquire-js]',listEl);ej&&ej.addEventListener('click',e=>{e.preventDefault();openDrawer({})})}

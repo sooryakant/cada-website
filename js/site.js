@@ -159,7 +159,7 @@ $$('form.enq').forEach(initForm);
 $$('.route[data-type]').forEach(b=>b.addEventListener('click',()=>openDrawer({type:b.dataset.type})));
 
 /* ---------- enquiry status (thank-you + track) ---------- */
-const STEPS=[['Received','Logged in CADA’s enquiry register.'],['Under review','Checked by the facilitation desk.'],['Response sent','A desk officer replies by email or phone.'],['Site visit','Optional visit to the district.']];
+const STEPS=[['Received','Logged in CADA’s enquiry register.'],['Under review','Checked by the facilitation desk.'],['Response sent','A desk officer replies by email or phone.'],['Site visit','Optional visit to the hub.']];
 function stage(rec){const mins=(Date.now()-rec.at)/60000;return mins<2?0:mins<60*24*2?1:2}
 function fmtDate(t){return new Date(t).toLocaleString('en-IN',{dateStyle:'medium',timeStyle:'short'})}
 function due(t){const d=new Date(t);let n=0;while(n<2){d.setDate(d.getDate()+1);if(d.getDay()%6)n++}return d.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long'})}

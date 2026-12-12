@@ -722,3 +722,9 @@ footer .bars4 i{width:22px;height:4px}
 .file-chip .fc-x{all:unset;cursor:pointer;width:24px;height:24px;display:grid;place-items:center;border-radius:4px;flex:none}
 .file-chip .fc-x:hover{background:#dbe5f1}.file-chip .fc-x svg{width:14px;height:14px;stroke:var(--ink);stroke-width:2}
 .file-chip[hidden]{display:none}
+
+/* Spaces listings shown as under development */
+.lst .li img{filter:brightness(.78)}
+.lst .li::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,25,43,.28),rgba(13,25,43,.60));z-index:1}
+.lst .li .tg{z-index:2}
+.tg.dev{background:var(--navy);color:#fff}

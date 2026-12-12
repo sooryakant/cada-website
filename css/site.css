@@ -800,3 +800,7 @@ footer .bars4 i{width:22px;height:4px}
  .connect2 .c2-hub{position:static;transform:none}
  .connect2 .c2-row{position:static;display:grid;grid-template-columns:1fr 1fr;width:100%}
 }
+
+/* hub -> CADA logo on a white core */
+.connect2 .c2-hub{background:#fff;border:1px solid rgba(255,255,255,.55)}
+.connect2 .c2-hub img{width:74%;height:74%;object-fit:contain}

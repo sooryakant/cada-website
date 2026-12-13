@@ -73,7 +73,7 @@ ARROW=svg(IC['arrow'],'ico')
 STATS=[('200','','','acres','Planned around the Karaikudi airstrip'),
        ('40000','','','jobs','Direct and indirect jobs targeted at full build-out'),
        ('100','','+','companies','Manufacturers, suppliers and research partners targeted'),
-       ('8000','₹',' cr','investment','Public and private investment targeted'),
+       ('2000','₹',' cr','investment','Public and private investment targeted'),
        ('18','',' months','to Phase 1','From land handover to first tenants')]
 def stats5(dark=False):
     out=''.join(f'<div class="stat5"><b data-count="{n}" data-pre="{pre}" data-suf="{suf}">{pre}{int(n):,}{suf}</b><i>{lab}</i><span>{d}</span></div>' for n,pre,suf,lab,d in STATS)
@@ -412,7 +412,7 @@ h_hero='''<section class="hero" id="top">
  <img class="bg" src="assets/hero.jpg" alt="Aerial view of an industrial hub">
  <div class="wrap">
   <h1>Building India's next <span>defence and aerospace hub</span> in Tamil&nbsp;Nadu.</h1>
-  <p>An integrated industrial park and alliance at the Karaikudi airstrip, for air, land, sea and space.</p>
+  <p>An integrated industrial park at the Karaikudi airstrip, for air, land, sea and space.</p>
   <div class="btns"><a class="btn light" href="business.html">Explore investment</a><a class="btn line-light" href="find-space.html">Find space</a></div>
  </div>
 </section>'''

@@ -307,7 +307,7 @@ def footer(page):
    <div>
     <img src="assets/cada-logo.svg" alt="CADA logo">
     <p style="font:600 19px/1.3 Archivo,sans-serif">Chettinad Aerospace<br>Development Alliance</p>
-    <p class="fdesc">An integrated aerospace corridor and industry alliance at the Karaikudi airstrip, Tamil Nadu.</p>
+    <p class="fdesc">An integrated aviation and drone corridor and industry alliance at the Karaikudi airstrip, Tamil Nadu.</p>
     <div class="bars4"><i style="background:#2D517F"></i><i style="background:#AA382E"></i><i style="background:#DEA239"></i><i style="background:#147A72"></i></div>
    </div>
    <div><h4>Explore</h4><a href="about.html">About</a><a href="business.html">Business</a><a href="find-space.html">Spaces and land</a><a href="connectivity.html">Connectivity</a><a href="sustainability.html">Sustainability</a></div>
@@ -415,7 +415,7 @@ def story(u,src,t,img,kind='news',ext=True,cta='Read the report'):
 h_hero='''<section class="hero" id="top">
  <img class="bg" src="assets/hero.jpg" alt="Aerial view of an industrial corridor">
  <div class="wrap">
-  <h1>Building India's next <span>aerospace corridor</span> in Tamil&nbsp;Nadu.</h1>
+  <h1>Building India's next <span>aviation and drone corridor</span> in Tamil&nbsp;Nadu.</h1>
   <p>An integrated industrial park at the Karaikudi airstrip, for air, land, sea and space.</p>
   <div class="btns"><a class="btn light" href="business.html">Explore investment</a><a class="btn line-light" href="find-space.html">Find space</a></div>
  </div>
@@ -441,7 +441,7 @@ h_pillars=f'<section>{PILLARS}</section>'
 h_stats=sec(stats5(),cls='alt',title='The numbers.',lead='Targets at full build-out.')
 domains=section('domains').replace('One alliance. Four domains of autonomy.','Four domains of autonomy.').replace('src="assets/space.jpg" alt="Earth seen from space"','src="assets/space.jpg" alt="Space telescope in orbit above Earth" style="object-position:center 12%"')
 sect_items=[(ic,t,d,f'<div class="foot"><span>Typical space: <b>{sp}</b></span></div>','',('feature' if t.startswith('Testing') else '')) for ic,t,d,sp in SECTORS]
-h_sectors=sec(cards(sect_items),id_='sectors',eyebrow='Sectors we serve',title='Built for every part of aerospace and unmanned systems.',link='<a class="more" href="business.html#sectors">Explore sectors</a>')
+h_sectors=sec(cards(sect_items),id_='sectors',eyebrow='Sectors we serve',title='Built for every part of aviation, drone and unmanned systems.',link='<a class="more" href="business.html#sectors">Explore sectors</a>')
 h_spaces=sec(media('hero-find-space.jpg','Modern industrial buildings from above','''<h2>Units, hangars and land, under development.</h2><p class="lead">Six types of space are planned across five zones, from precision units to serviced land beside the runway.</p><div class="btns"><a class="btn" href="find-space.html">See planned spaces</a><a class="btn ghost" href="find-space.html#plan">See the master plan</a></div>''',flip=True,badge='<div class="badge"><b>200 acres</b><span>Planned corridor</span></div>'),cls='alt spaces-intro',title='Our spaces.')
 eco=section('ecosystem')
 h_members=sec(members(6,filters=False),cls='',title='Our partners.',lead='Government, industry, research and investment partners building the corridor together.',link='<a class="more" href="about.html#members">See all partners</a>')
@@ -454,12 +454,12 @@ h_help=re.sub(r'<form id="f".*?</form>','''<div class="inline-form reveal"><div 
 for t,k in [('Setting up a company','invest'),('Research collaboration','alliance'),('Government and institutions','general'),('Investment','invest')]:
     h_help=h_help.replace(f'data-topic="{t}"',f'data-type="{k}"')
 h_cta=cta2('Ready to build with CADA?','Talk to the investment desk about space, incentives and timelines.')
-LEADERS=[('Chairman of the Board and Co-Founder','Ampa Palaniappan','Chairs the board and sets the alliance’s direction.','leader-chairman.jpg?v=3'),
- ('Executive Director and Founder','Maj Gen M. Indrabalan (Retd.)','Leads day-to-day delivery of the corridor. Kargil War veteran with 37 years in the Indian Army; MBA, IIT Kharagpur.','leader-executive-director.jpg?v=3'),
- ('Managing Partner and Co-Founder','Krishna Kumar','Leads partnerships, investment and the alliance.','leader-managing-partner.jpg?v=1')]
+LEADERS=[('Co-Founder and Chairman of the Board','Ampa Palaniappan','Chairs the board and sets the alliance’s direction.','leader-chairman.jpg?v=3'),
+ ('Founder and Executive Director','Maj Gen M. Indrabalan (Retd.)','Leads day-to-day delivery of the corridor. Kargil War veteran with 37 years in the Indian Army; MBA, IIT Kharagpur.','leader-executive-director.jpg?v=3'),
+ ('Co-Founder and Managing Partner','Krishna Kumar','Leads partnerships, investment and the alliance.','leader-managing-partner.jpg?v=1')]
 leaders=''.join(f'<div class="leader reveal"><div class="ph{" has" if img else ""}">'+(f'<img src="assets/{img}" alt="{n}, {r}" loading="lazy">' if img else lead_ph)+f'</div><h3>{n}</h3><span class="role">{r}</span></div>' for r,n,d,img in LEADERS)
 h_leaders=sec('<div class="leaders">'+leaders+'</div>',eyebrow='Leadership',title='Leadership.',link='<a class="more" href="about.html#leadership">More on leadership</a>')
-home=head("CADA | Tamil Nadu's Advanced Manufacturing Ecosystem","CADA is an integrated aerospace park and industry alliance at the Karaikudi airstrip in Tamil Nadu.")+'\n<body data-page="index.html">\n'+header('index.html')+'\n<main id="main">\n'+'\n'.join([h_hero,quick,domains,h_about,h_stats,eco,h_spaces,h_members,h_stories,h_help,h_cta])+'\n</main>\n'+footer(None)
+home=head("CADA | Tamil Nadu's Advanced Manufacturing Ecosystem","CADA is an integrated aviation and drone park and industry alliance at the Karaikudi airstrip in Tamil Nadu.")+'\n<body data-page="index.html">\n'+header('index.html')+'\n<main id="main">\n'+'\n'.join([h_hero,quick,domains,h_about,h_stats,eco,h_spaces,h_members,h_stories,h_help,h_cta])+'\n</main>\n'+footer(None)
 open(f'{R}/index.html','w').write(home)
 
 # ================================================================== ABOUT
@@ -467,9 +467,9 @@ lead_ph='<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="22" r="
 ROAD=[('2026','TIDCO MoU signed','CADA and TIDCO sign the MoU for the ecosystem, 25 November 2026.','done'),('2027','Master plan approved','Land, zoning and infrastructure plan finalised.','now'),('2027','Phase 1 groundbreaking','Roads, utilities and the first ready-built units.',''),('2028','First tenants','Phase 1 units and hangars open.',''),('2030','Phase 2','Expansion to the full corridor.','')]
 road='<div class="road">'+''.join(f'<div class="rm {c} reveal"><b>{y}</b><h3>{t}</h3><p>{d}</p>{"<span class=\"tg green\">Done</span>" if c=="done" else "<span class=\"tg amber\">In progress</span>" if c=="now" else ""}</div>' for y,t,d,c in ROAD)+'</div>'
 about_body='\n'.join([
- hero('An alliance to transform India’s commercial aerospace landscape.','Brought together by experts in aerospace, real estate and finance.','hero-about.jpg','Industrial corridor among trees, seen from above','About'),
- sec('<ul class="ticks"><li>Plan the corridor and its five zones</li><li>Build shared facilities and the test airstrip</li><li>Bring members, suppliers and skills partners together</li></ul><div style="margin-top:44px">'+PILLARS+'</div>',id_='who',eyebrow='Who we are',title='The whole value chain.',lead='CADA is an alliance of industry, research and government building an aerospace corridor in Tamil Nadu. It plans the land, builds the shared infrastructure and brings the partners together, so companies can set up and scale faster.'),
- sec(cards([('eye','Vision','Tamil Nadu as a home for advanced aerospace and autonomous systems, across air, land, sea and space.','','','feature'),('arrow','Mission','Give companies everything they need in one corridor, and grow the skills to match.'),('handshake','How we work','Open to every partner, fair to every tenant, and built to the standards global programmes expect.')],'c3',hov=False),cls='alt',id_='purpose',eyebrow='Purpose',title='Purpose-built for sovereign scale.'),
+ hero('An alliance to transform India’s aviation and drone landscape.','Brought together by experts in aviation and drone, real estate and finance.','hero-about.jpg','Industrial corridor among trees, seen from above','About'),
+ sec('<ul class="ticks"><li>Plan the corridor and its five zones</li><li>Build shared facilities and the test airstrip</li><li>Bring members, suppliers and skills partners together</li></ul><div style="margin-top:44px">'+PILLARS+'</div>',id_='who',eyebrow='Who we are',title='The whole value chain.',lead='CADA is an alliance of industry, research and government building an aviation and drone corridor in Tamil Nadu. It plans the land, builds the shared infrastructure and brings the partners together, so companies can set up and scale faster.'),
+ sec(cards([('eye','Vision','Tamil Nadu as a home for advanced aviation, drone and autonomous systems, across air, land, sea and space.','','','feature'),('arrow','Mission','Give companies everything they need in one corridor, and grow the skills to match.'),('handshake','How we work','Open to every partner, fair to every tenant, and built to the standards global programmes expect.')],'c3',hov=False),cls='alt',id_='purpose',eyebrow='Purpose',title='Purpose-built for sovereign scale.'),
  sec(members(),id_='members',eyebrow='Our partners',title='Our partners.'),
  sec(road,id_='roadmap',cls='alt',eyebrow='Roadmap',title='Alliance roadmap.',lead='Milestones from charter to full build-out.'),
  sec(f'<div class="leaders">{leaders}</div><div class="gov">'+cards([('people','Board of directors','Further board members to be announced.'),('doc','Advisory council','Industry and academic advisers to be announced.')],'c2',hov=False)+'</div>',id_='leadership',eyebrow='Leadership',title='Leadership.'),
@@ -494,7 +494,7 @@ STAGES=[('wing','Fly','Runway access for ground runs, taxi trials and flight tes
 stages_cards=cards([(i,t,d) for i,t,d in STAGES],hov=False)
 bus_body='\n'.join([
  hero('Everything your company needs to grow, in one place.','Space, shared facilities, testing and support, from your first unit to full-scale production.','hero-business.jpg','Dense industrial park with hills behind','Business',f'<a class="btn light" href="contact.html" data-enquire data-type="invest">Enquire now</a><a class="btn line-light" href="assets/cada-brochure.pdf" download>{svg(IC["dl"],"ico")} Download brochure</a>'),
- sec(cards(why,'c3',hov=False),id_='why',eyebrow='Why CADA',title='Why aerospace companies choose CADA.'),
+ sec(cards(why,'c3',hov=False),id_='why',eyebrow='Why CADA',title='Why aviation and drone companies choose CADA.'),
  sec(stages_cards,id_='stages',cls='alt',eyebrow='One site, every stage',title='From a drawing to an inducted capability, on one site.',lead='The seven stages that stand between an unmanned system and a fielded capability.'),
  sec(cards([(ic,t,d,f'<div class="foot"><span>Typical space: <b>{sp}</b></span></div>') for ic,t,d,sp in SECTORS]),id_='sectors',cls='alt',eyebrow='Sectors',title='Sectors we serve.'),
  sec(cards(fac,'c3'),id_='facilities',eyebrow='Shared facilities',title='Shared facilities and services.',lead='Built once, used by every tenant.'),
@@ -573,7 +573,7 @@ com_body='\n'.join([
 page('community.html','Community | CADA','Events, local hiring and community programmes at CADA.',com_body)
 
 # ================================================================== NEWS
-ANN=[('#','CADA announcement','Phase 1 aerospace-grade units open for expressions of interest.','sp-precision-a1.jpg','announce'),
+ANN=[('#','CADA announcement','Phase 1 aviation and drone units open for expressions of interest.','sp-precision-a1.jpg','announce'),
      ('#','CADA announcement','Alliance charter signed by founding partners.','hero-about.jpg','announce')]
 featured=f'<a class="story reveal" href="business.html#stages" style="display:grid;grid-template-columns:1.3fr 1fr" data-cat="announce"><div class="si" style="aspect-ratio:auto;min-height:320px"><img src="assets/airstrip.jpg" alt="" loading="lazy"></div><div class="sb" style="padding:40px"><small>Featured · 25 November 2026</small><h3 style="font-size:clamp(24px,2.6vw,34px)">CADA and TIDCO sign an MoU to develop the Karaikudi ecosystem.</h3><p style="color:var(--grey)">Signed at the Vettri Tamil Nadu Investment and Conversion Conclave, the MoU gives the corridor runway access, regulatory facilitation and an integrated testing and certification architecture.</p><span class="go" style="margin-top:24px">What this enables →</span></div></a>'
 grid=''.join(story(*n) for n in NEWS_REAL)+story('index.html#domains','Story','Air, land, sea and space: the four domains the corridor is built for.','space.jpg','stories',False,'Read the story')+story('assets/cada-brochure.pdf','Resource · PDF','CADA overview brochure.','hero.jpg','resources',False,'Download')+story('talent.html','Story','How the corridor will train its workforce.','hero-talent.jpg','stories',False,'Read the story')

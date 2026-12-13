@@ -511,3 +511,9 @@ footer .bars4 i{width:22px;height:4px}
 /* hub: solid white core, no glow ring */
 .connect2 .c2-hub{background:#fff;border:0;box-shadow:0 18px 40px rgba(0,0,0,.4)}
 .connect2 .c2-hub img{width:72%;height:72%;object-fit:contain}
+
+/* Home "Our spaces." intro: tighten section + clear heading hierarchy */
+.spaces-intro{padding:80px 0}
+.spaces-intro .sec-head{margin-bottom:28px}
+.spaces-intro .media h2{font-size:clamp(24px,2.4vw,32px);line-height:1.2;margin-bottom:14px}
+@media (max-width:900px){.spaces-intro{padding:60px 0}}

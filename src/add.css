@@ -517,3 +517,6 @@ footer .bars4 i{width:22px;height:4px}
 .spaces-intro .sec-head{margin-bottom:28px}
 .spaces-intro .media h2{font-size:clamp(24px,2.4vw,32px);line-height:1.2;margin-bottom:14px}
 @media (max-width:900px){.spaces-intro{padding:60px 0}}
+
+/* Google Maps embed in the location card */
+.map2 .gmap{width:100%;aspect-ratio:4/3;border:0;border-radius:3px;display:block}

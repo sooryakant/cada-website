@@ -133,6 +133,11 @@ def plan_svg():
  <g font-family="IBM Plex Sans,sans-serif" font-size="11" fill="#646a70"><path d="M590 405 l8 -14 l8 14 z" fill="#646a70"/><text x="594" y="422" text-anchor="middle">N</text></g>
 </svg>'''
 
+def gmap_embed():
+    return ('<iframe class="gmap" title="Google Maps \u2014 Karaikudi airstrip, Kanadukathan" '
+            'src="https://www.google.com/maps?q=Chettinad+Airport,+Kanadukathan,+Tamil+Nadu&z=13&output=embed" '
+            'loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>')
+
 def region_svg():
     # schematic: Tamil Nadu nodes (positions approximate, not to scale)
     return '''<svg viewBox="0 0 560 420" role="img" aria-label="Schematic map of the hub's links to airports, rail and port">
@@ -534,7 +539,7 @@ con_cards=[('plane','Madurai Airport','About 85 km. Domestic and international f
 util=[('bolt','Power','Dedicated substation with redundant feeds.'),('drop','Water','Assured supply with treatment and reuse.'),('wifi','Fibre','Fibre to every plot and building.'),('box','Logistics','Bonded warehousing and freight services on site.')]
 con_body='\n'.join([
  hero('Connected to the world’s supply chains.','Airports, rail, port and digital links to the hub.','hero-connectivity.jpg','Logistics park beside a highway','Connectivity'),
- sec(f'<div class="visit"><div>{cards(con_cards,"c2",hov=False)}</div><div class="map2 reveal">{region_svg()}</div></div>',eyebrow='Getting here',title='How the hub connects.',lead='Distances are approximate.'),
+ sec(f'<div class="visit"><div>{cards(con_cards,"c2",hov=False)}</div><div class="map2 reveal">{gmap_embed()}</div></div>',eyebrow='Getting here',title='How the hub connects.',lead='Distances are approximate.'),
  sec(cards(util,hov=False),cls='alt',eyebrow='Utilities',title='Infrastructure inside the hub.'),
  cta2('Questions about logistics?','Talk to us about freight, utilities and getting your team here.')])
 page('connectivity.html','Connectivity | CADA','Airports, rail, port, road and digital links to the CADA hub.',con_body)
@@ -593,7 +598,7 @@ CFAQ=[('How quickly will I hear back?','Enquiries get a reference number at once
       ('Do you sign NDAs before sharing details?','Yes. NDAs can be signed before detailed technical or commercial information is shared.'),
       ('Which airport should international visitors use?','Tiruchirappalli International Airport and Madurai Airport are the closest, each about 85 to 100 km away.')]
 gmaps='https://www.google.com/maps/search/?api=1&query=Chettinad+Airport+Kanadukathan'
-visit=f'''<div class="visit"><div><div class="addr reveal"><h3>Registered office</h3><p>Chettinad Aerospace Development Alliance<br>[Address to be confirmed]<br>Tamil Nadu, India</p></div><div class="addr reveal"><h3>Hub site office</h3><p>Karaikudi airstrip, Kanadukathan<br>Sivaganga district, Tamil Nadu</p><ul class="dist"><li><span>Madurai Airport</span><b>about 85 km</b></li><li><span>Tiruchirappalli International Airport</span><b>about 100 km</b></li><li><span>Karaikudi Junction</span><b>nearest railway station</b></li></ul><a class="more" href="{gmaps}" target="_blank" rel="noopener">Open in Google Maps</a></div></div><div class="map2 reveal">{region_svg()}</div></div>'''
+visit=f'''<div class="visit"><div><div class="addr reveal"><h3>Registered office</h3><p>Chettinad Aerospace Development Alliance<br>[Address to be confirmed]<br>Tamil Nadu, India</p></div><div class="addr reveal"><h3>Hub site office</h3><p>Karaikudi airstrip, Kanadukathan<br>Sivaganga district, Tamil Nadu</p><ul class="dist"><li><span>Madurai Airport</span><b>about 85 km</b></li><li><span>Tiruchirappalli International Airport</span><b>about 100 km</b></li><li><span>Karaikudi Junction</span><b>nearest railway station</b></li></ul><a class="more" href="{gmaps}" target="_blank" rel="noopener">Open in Google Maps</a></div></div><div class="map2 reveal">{gmap_embed()}</div></div>'''
 con_body='\n'.join([
  hero('Let’s build together.','Whether you’re exploring a facility, a partnership or have a general question, our desks are here to help.','hero-invest.jpg','Rows of industrial buildings under a misty sky','Contact'),
  sec(desks,id_='desks',eyebrow='Get in touch',title='Choose the right desk.'),

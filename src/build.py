@@ -85,7 +85,6 @@ SECTORS=[('wing','Aerostructures and components','Fuselage sections, wing parts 
  ('wrench','MRO and overhaul','Maintenance, repair and overhaul for aircraft and drones.','Hangars'),
  ('drone','Drones and unmanned systems','Design, assembly and flight testing of unmanned aircraft.','Hangars, airstrip access'),
  ('sat','Space tech and payloads','Satellite subsystems, payloads and ground equipment.','Clean-room bays'),
- ('shield','Defence systems','Systems and components for defence programmes.','Secure units, land'),
  ('check','Testing and certification','Test, inspection and certification support for every sector.','Shared facilities')]
 
 SPACES=[
@@ -108,8 +107,8 @@ ZONES=[('A','#2D517F','Aerostructures and components','Precision units and land 
        ('E','#6b7680','Common facilities and logistics','Utilities, bonded warehousing and services.')]
 
 def plan_svg():
-    # schematic hub plan: two crossed runways in zone C, zones around
-    return '''<svg viewBox="0 0 640 440" role="img" aria-label="Hub master plan with five zones around the airstrip">
+    # schematic corridor plan: two crossed runways in zone C, zones around
+    return '''<svg viewBox="0 0 640 440" role="img" aria-label="Corridor master plan with five zones around the airstrip">
  <rect width="640" height="440" fill="#f8f6f1"/>
  <path d="M20 400 C140 380 260 420 380 395 S560 380 620 400" fill="none" stroke="#c9c2b4" stroke-width="10"/>
  <path d="M20 400 C140 380 260 420 380 395 S560 380 620 400" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="10 10"/>
@@ -140,7 +139,7 @@ def gmap_embed():
 
 def region_svg():
     # schematic: Tamil Nadu nodes (positions approximate, not to scale)
-    return '''<svg viewBox="0 0 560 420" role="img" aria-label="Schematic map of the hub's links to airports, rail and port">
+    return '''<svg viewBox="0 0 560 420" role="img" aria-label="Schematic map of the corridor's links to airports, rail and port">
  <rect width="560" height="420" fill="#f8f6f1"/>
  <path d="M130 30 C210 20 300 40 360 70 C400 95 430 150 470 210 C440 260 420 320 380 380 C330 395 270 400 220 390 C170 350 140 300 120 240 C100 170 100 100 130 30z" fill="#eae5db" stroke="#d6cfc1"/>
  <g stroke="#2D517F" stroke-width="2" stroke-dasharray="5 6" fill="none"><path d="M330 205 L285 120"/><path d="M330 205 L230 245"/><path d="M330 205 L262 360"/><path d="M330 205 L336 236"/></g>
@@ -161,13 +160,13 @@ PAGES=[('about.html','About'),('business.html','Business'),('find-space.html','S
        ('sustainability.html','Sustainability'),('talent.html','Talent'),('community.html','Community'),('news.html','News and stories'),('contact.html','Contact')]
 NEXT={p:PAGES[(i+1)%len(PAGES)] for i,(p,_) in enumerate(PAGES)}
 NEXT_DESC={'about.html':'Who CADA is, the alliance and its leadership.','business.html':'Why CADA, sectors, shared facilities and testing.','find-space.html':'Units, hangars, land and the master plan.',
- 'connectivity.html':'Airports, rail, port and digital links.','sustainability.html':'How the hub is planned to be green.','talent.html':'Skills, training and careers.',
- 'community.html':'Events and the people around the hub.','news.html':'The latest from CADA.','contact.html':'Every way to reach the alliance.'}
+ 'connectivity.html':'Airports, rail, port and digital links.','sustainability.html':'How the corridor is planned to be green.','talent.html':'Skills, training and careers.',
+ 'community.html':'Events and the people around the corridor.','news.html':'The latest from CADA.','contact.html':'Every way to reach the alliance.'}
 
 NAV=[('About',[('about.html','About CADA','Who we are and what we do'),('about.html#members','Our partners','Government, industry and institutions'),('about.html#roadmap','Roadmap','Milestones to full build-out'),('about.html#leadership','Leadership','Ampa Palaniappan, Maj Gen M. Indrabalan, Krishna Kumar')]),
-     ('Business',[('business.html','Why CADA','What the hub offers companies'),('business.html#sectors','Sectors we serve',''),('business.html#facilities','Shared facilities',''),('business.html#testing','Test and certify',''),('business.html#incentives','Support and incentives','')]),
+     ('Business',[('business.html','Why CADA','What the corridor offers companies'),('business.html#sectors','Sectors we serve',''),('business.html#facilities','Shared facilities',''),('business.html#testing','Test and certify',''),('business.html#incentives','Support and incentives','')]),
      ('find-space.html','Spaces and land'),
-     ('The hub',[('connectivity.html','Connectivity','Airports, rail, port, digital'),('sustainability.html','Sustainability','A greener hub'),('talent.html','Talent','Skills and careers'),('community.html','Community','Events and people')]),
+     ('The corridor',[('connectivity.html','Connectivity','Airports, rail, port, digital'),('sustainability.html','Sustainability','A greener corridor'),('talent.html','Talent','Skills and careers'),('community.html','Community','Events and people')]),
      ('news.html','News'),('contact.html','Contact')]
 
 def header(page):
@@ -274,8 +273,8 @@ SEARCH_IDX=[
  {'t':'Master plan and zones','d':'Five zones around the airstrip','u':'find-space.html#plan','k':'zone map layout campus'},
  {'t':'Specifications by space type','d':'Clear heights, floor loading, power','u':'find-space.html#specs','k':'specs height loading power crane'},
  {'t':'How to secure space','d':'Five steps from enquiry to move-in','u':'find-space.html#process','k':'process steps lease apply'},
- {'t':'Why CADA','d':'What the hub offers companies','u':'business.html','k':'business invest benefits','top':1},
- {'t':'Sectors we serve','d':'Aerostructures, propulsion, avionics, MRO, drones, space','u':'business.html#sectors','k':'sector drone space defence mro avionics'},
+ {'t':'Why CADA','d':'What the corridor offers companies','u':'business.html','k':'business invest benefits','top':1},
+ {'t':'Sectors we serve','d':'Aerostructures, propulsion, avionics, MRO, drones, space','u':'business.html#sectors','k':'sector drone space mro avionics'},
  {'t':'Shared facilities','d':'NDT lab, metrology, tool room, bonded warehouse','u':'business.html#facilities','k':'facility lab testing ndt'},
  {'t':'Test and certify','d':'Flight testing and certification support at the airstrip','u':'business.html#testing','k':'test certify flight bvlos drone','top':1},
  {'t':'Support and incentives','d':'Facilitation, policy support and early-tenant benefits','u':'business.html#incentives','k':'incentive subsidy policy invest'},
@@ -286,7 +285,7 @@ SEARCH_IDX=[
  {'t':'Connectivity','d':'Airports, rail, port and digital links','u':'connectivity.html','k':'airport madurai trichy rail port road distance'},
  {'t':'Sustainability','d':'Renewable power, water and green cover','u':'sustainability.html','k':'green solar water'},
  {'t':'Talent','d':'Skills, training and careers','u':'talent.html','k':'jobs careers skills training university'},
- {'t':'Community','d':'Events and the people around the hub','u':'community.html','k':'events community'},
+ {'t':'Community','d':'Events and the people around the corridor','u':'community.html','k':'events community'},
  {'t':'News and stories','d':'The latest from CADA','u':'news.html','k':'news media press'},
  {'t':'Contact','d':'Desks, address and enquiry form','u':'contact.html','k':'contact phone email address visit','top':1},
  {'t':'Track an enquiry','d':'See the status of an enquiry you sent','u':'track.html','k':'track status reference'},
@@ -308,7 +307,7 @@ def footer(page):
    <div>
     <img src="assets/cada-logo.svg" alt="CADA logo">
     <p style="font:600 19px/1.3 Archivo,sans-serif">Chettinad Aerospace<br>Development Alliance</p>
-    <p class="fdesc">An integrated defence and aerospace hub and industry alliance at the Karaikudi airstrip, Tamil Nadu.</p>
+    <p class="fdesc">An integrated aerospace corridor and industry alliance at the Karaikudi airstrip, Tamil Nadu.</p>
     <div class="bars4"><i style="background:#2D517F"></i><i style="background:#AA382E"></i><i style="background:#DEA239"></i><i style="background:#147A72"></i></div>
    </div>
    <div><h4>Explore</h4><a href="about.html">About</a><a href="business.html">Business</a><a href="find-space.html">Spaces and land</a><a href="connectivity.html">Connectivity</a><a href="sustainability.html">Sustainability</a></div>
@@ -390,7 +389,7 @@ def media(img,alt,body,flip=False,badge=''):
 PILLARS='''<div class="pillars4">
  <div class="p4 c1 reveal"><small>Pillar 01</small><h3>Manufacture</h3><p>Precision-grade space to build components, systems and complete platforms.</p><a href="find-space.html">Find space</a></div>
  <div class="p4 c2 reveal"><small>Pillar 02</small><h3>Innovate</h3><p>R&amp;D labs, prototyping and a test airstrip for new ideas.</p><a href="business.html#testing">Test and certify</a></div>
- <div class="p4 c3 reveal"><small>Pillar 03</small><h3>Skill</h3><p>A skills centre and partners training the workforce the hub needs.</p><a href="talent.html">Talent</a></div>
+ <div class="p4 c3 reveal"><small>Pillar 03</small><h3>Skill</h3><p>A skills centre and partners training the workforce the corridor needs.</p><a href="talent.html">Talent</a></div>
  <div class="p4 c4 reveal"><small>Pillar 04</small><h3>Sustain</h3><p>Clean power, water reuse and green cover, planned in from day one.</p><a href="sustainability.html">Sustainability</a></div>
 </div>'''
 
@@ -414,9 +413,9 @@ def story(u,src,t,img,kind='news',ext=True,cta='Read the report'):
 
 # ================================================================== HOME
 h_hero='''<section class="hero" id="top">
- <img class="bg" src="assets/hero.jpg" alt="Aerial view of an industrial hub">
+ <img class="bg" src="assets/hero.jpg" alt="Aerial view of an industrial corridor">
  <div class="wrap">
-  <h1>Building India's next <span>defence and aerospace hub</span> in Tamil&nbsp;Nadu.</h1>
+  <h1>Building India's next <span>aerospace corridor</span> in Tamil&nbsp;Nadu.</h1>
   <p>An integrated industrial park at the Karaikudi airstrip, for air, land, sea and space.</p>
   <div class="btns"><a class="btn light" href="business.html">Explore investment</a><a class="btn line-light" href="find-space.html">Find space</a></div>
  </div>
@@ -442,10 +441,10 @@ h_pillars=f'<section>{PILLARS}</section>'
 h_stats=sec(stats5(),cls='alt',title='The numbers.',lead='Targets at full build-out.')
 domains=section('domains').replace('One alliance. Four domains of autonomy.','Four domains of autonomy.').replace('src="assets/space.jpg" alt="Earth seen from space"','src="assets/space.jpg" alt="Space telescope in orbit above Earth" style="object-position:center 12%"')
 sect_items=[(ic,t,d,f'<div class="foot"><span>Typical space: <b>{sp}</b></span></div>','',('feature' if t.startswith('Testing') else '')) for ic,t,d,sp in SECTORS]
-h_sectors=sec(cards(sect_items),id_='sectors',eyebrow='Sectors we serve',title='Built for every part of defence and aerospace.',link='<a class="more" href="business.html#sectors">Explore sectors</a>')
-h_spaces=sec(media('hero-find-space.jpg','Modern industrial buildings from above','''<h2>Units, hangars and land, under development.</h2><p class="lead">Six types of space are planned across five zones, from precision units to serviced land beside the runway.</p><div class="btns"><a class="btn" href="find-space.html">See planned spaces</a><a class="btn ghost" href="find-space.html#plan">See the master plan</a></div>''',flip=True,badge='<div class="badge"><b>200 acres</b><span>Planned hub</span></div>'),cls='alt spaces-intro',title='Our spaces.')
+h_sectors=sec(cards(sect_items),id_='sectors',eyebrow='Sectors we serve',title='Built for every part of aerospace and unmanned systems.',link='<a class="more" href="business.html#sectors">Explore sectors</a>')
+h_spaces=sec(media('hero-find-space.jpg','Modern industrial buildings from above','''<h2>Units, hangars and land, under development.</h2><p class="lead">Six types of space are planned across five zones, from precision units to serviced land beside the runway.</p><div class="btns"><a class="btn" href="find-space.html">See planned spaces</a><a class="btn ghost" href="find-space.html#plan">See the master plan</a></div>''',flip=True,badge='<div class="badge"><b>200 acres</b><span>Planned corridor</span></div>'),cls='alt spaces-intro',title='Our spaces.')
 eco=section('ecosystem')
-h_members=sec(members(6,filters=False),cls='',title='Our partners.',lead='Government, industry, research and investment partners building the hub together.',link='<a class="more" href="about.html#members">See all partners</a>')
+h_members=sec(members(6,filters=False),cls='',title='Our partners.',lead='Government, industry, research and investment partners building the corridor together.',link='<a class="more" href="about.html#members">See all partners</a>')
 h_conn=sec(media('hero-connectivity.jpg','Logistics park beside a highway','''<h2>Two international airports within about 100 km.</h2><p class="lead">Rail at Karaikudi and road links to the port of Thoothukudi.</p><a class="more" href="connectivity.html">Explore connectivity</a>'''),cls='alt')
 h_talent=sec(media('hero-talent.jpg','Engineer at a test bench','''<div class="eyebrow">Talent</div><h2>A skills centre on campus.</h2><p class="lead">Training partners and a pipeline of engineers and technicians for the companies that set up here.</p><ul class="ticks"><li>Industry-designed courses for technicians</li><li>Internships and placements with alliance members</li></ul><a class="more" href="talent.html">Explore talent</a>''',flip=True))
 h_quote=sec('''<div class="quote2 reveal"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c0-10 5-18 14-22l2 4c-5 3-8 7-8 11h7v12H8zm22 0c0-10 5-18 14-22l2 4c-5 3-8 7-8 11h7v12H30z"/></svg><div><blockquote>We are building the place where India's next generation of aircraft, drones and space systems will be designed, tested and made.</blockquote><cite>Chettinad Aerospace Development Alliance</cite></div></div>''',cls='alt')
@@ -455,22 +454,22 @@ h_help=re.sub(r'<form id="f".*?</form>','''<div class="inline-form reveal"><div 
 for t,k in [('Setting up a company','invest'),('Research collaboration','alliance'),('Government and institutions','general'),('Investment','invest')]:
     h_help=h_help.replace(f'data-topic="{t}"',f'data-type="{k}"')
 h_cta=cta2('Ready to build with CADA?','Talk to the investment desk about space, incentives and timelines.')
-LEADERS=[('Chairman of the Board','Ampa Palaniappan','Chairs the board and sets the alliance’s direction.','leader-chairman.jpg?v=3'),
- ('Executive Director','Maj Gen M. Indrabalan (Retd.)','Leads day-to-day delivery of the hub. Kargil War veteran with 37 years in the Indian Army; MBA, IIT Kharagpur.','leader-executive-director.jpg?v=3'),
- ('Managing Partner','Krishna Kumar','Leads partnerships, investment and the alliance.','leader-managing-partner.jpg?v=1')]
+LEADERS=[('Chairman of the Board and Co-Founder','Ampa Palaniappan','Chairs the board and sets the alliance’s direction.','leader-chairman.jpg?v=3'),
+ ('Executive Director and Founder','Maj Gen M. Indrabalan (Retd.)','Leads day-to-day delivery of the corridor. Kargil War veteran with 37 years in the Indian Army; MBA, IIT Kharagpur.','leader-executive-director.jpg?v=3'),
+ ('Managing Partner and Co-Founder','Krishna Kumar','Leads partnerships, investment and the alliance.','leader-managing-partner.jpg?v=1')]
 leaders=''.join(f'<div class="leader reveal"><div class="ph{" has" if img else ""}">'+(f'<img src="assets/{img}" alt="{n}, {r}" loading="lazy">' if img else lead_ph)+f'</div><h3>{n}</h3><span class="role">{r}</span></div>' for r,n,d,img in LEADERS)
 h_leaders=sec('<div class="leaders">'+leaders+'</div>',eyebrow='Leadership',title='Leadership.',link='<a class="more" href="about.html#leadership">More on leadership</a>')
-home=head("CADA | Tamil Nadu's Advanced Manufacturing Ecosystem","CADA is an integrated defence and aerospace park and industry alliance at the Karaikudi airstrip in Tamil Nadu.")+'\n<body data-page="index.html">\n'+header('index.html')+'\n<main id="main">\n'+'\n'.join([h_hero,quick,domains,h_about,h_stats,eco,h_spaces,h_members,h_stories,h_help,h_cta])+'\n</main>\n'+footer(None)
+home=head("CADA | Tamil Nadu's Advanced Manufacturing Ecosystem","CADA is an integrated aerospace park and industry alliance at the Karaikudi airstrip in Tamil Nadu.")+'\n<body data-page="index.html">\n'+header('index.html')+'\n<main id="main">\n'+'\n'.join([h_hero,quick,domains,h_about,h_stats,eco,h_spaces,h_members,h_stories,h_help,h_cta])+'\n</main>\n'+footer(None)
 open(f'{R}/index.html','w').write(home)
 
 # ================================================================== ABOUT
 lead_ph='<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="22" r="12" fill="#8b857a"/><path d="M8 62c0-14 11-24 24-24s24 10 24 24" fill="#8b857a"/></svg>'
-ROAD=[('2026','TIDCO MoU signed','CADA and TIDCO sign the MoU for the ecosystem, 25 November 2026.','done'),('2027','Master plan approved','Land, zoning and infrastructure plan finalised.','now'),('2027','Phase 1 groundbreaking','Roads, utilities and the first ready-built units.',''),('2028','First tenants','Phase 1 units and hangars open.',''),('2030','Phase 2','Expansion to the full hub.','')]
+ROAD=[('2026','TIDCO MoU signed','CADA and TIDCO sign the MoU for the ecosystem, 25 November 2026.','done'),('2027','Master plan approved','Land, zoning and infrastructure plan finalised.','now'),('2027','Phase 1 groundbreaking','Roads, utilities and the first ready-built units.',''),('2028','First tenants','Phase 1 units and hangars open.',''),('2030','Phase 2','Expansion to the full corridor.','')]
 road='<div class="road">'+''.join(f'<div class="rm {c} reveal"><b>{y}</b><h3>{t}</h3><p>{d}</p>{"<span class=\"tg green\">Done</span>" if c=="done" else "<span class=\"tg amber\">In progress</span>" if c=="now" else ""}</div>' for y,t,d,c in ROAD)+'</div>'
 about_body='\n'.join([
- hero('A consortium to transform India’s commercial defence and aerospace landscape.','Brought together by experts in defence, real estate and finance.','hero-about.jpg','Industrial hub among trees, seen from above','About'),
- sec('<ul class="ticks"><li>Plan the hub and its five zones</li><li>Build shared facilities and the test airstrip</li><li>Bring members, suppliers and skills partners together</li></ul><div style="margin-top:44px">'+PILLARS+'</div>',id_='who',eyebrow='Who we are',title='The whole value chain.',lead='CADA is an alliance of industry, research and government building a defence and aerospace hub in Tamil Nadu. It plans the land, builds the shared infrastructure and brings the partners together, so companies can set up and scale faster.'),
- sec(cards([('eye','Vision','Tamil Nadu as a home for advanced defence, aerospace and autonomous systems, across air, land, sea and space.','','','feature'),('arrow','Mission','Give companies everything they need in one hub, and grow the skills to match.'),('handshake','How we work','Open to every partner, fair to every tenant, and built to the standards global programmes expect.')],'c3',hov=False),cls='alt',id_='purpose',eyebrow='Purpose',title='Purpose-built for sovereign scale.'),
+ hero('An alliance to transform India’s commercial aerospace landscape.','Brought together by experts in aerospace, real estate and finance.','hero-about.jpg','Industrial corridor among trees, seen from above','About'),
+ sec('<ul class="ticks"><li>Plan the corridor and its five zones</li><li>Build shared facilities and the test airstrip</li><li>Bring members, suppliers and skills partners together</li></ul><div style="margin-top:44px">'+PILLARS+'</div>',id_='who',eyebrow='Who we are',title='The whole value chain.',lead='CADA is an alliance of industry, research and government building an aerospace corridor in Tamil Nadu. It plans the land, builds the shared infrastructure and brings the partners together, so companies can set up and scale faster.'),
+ sec(cards([('eye','Vision','Tamil Nadu as a home for advanced aerospace and autonomous systems, across air, land, sea and space.','','','feature'),('arrow','Mission','Give companies everything they need in one corridor, and grow the skills to match.'),('handshake','How we work','Open to every partner, fair to every tenant, and built to the standards global programmes expect.')],'c3',hov=False),cls='alt',id_='purpose',eyebrow='Purpose',title='Purpose-built for sovereign scale.'),
  sec(members(),id_='members',eyebrow='Our partners',title='Our partners.'),
  sec(road,id_='roadmap',cls='alt',eyebrow='Roadmap',title='Alliance roadmap.',lead='Milestones from charter to full build-out.'),
  sec(f'<div class="leaders">{leaders}</div><div class="gov">'+cards([('people','Board of directors','Further board members to be announced.'),('doc','Advisory council','Industry and academic advisers to be announced.')],'c2',hov=False)+'</div>',id_='leadership',eyebrow='Leadership',title='Leadership.'),
@@ -479,7 +478,7 @@ page('about.html','About CADA | Chettinad Aerospace Development Alliance','Who C
 
 # ================================================================== BUSINESS
 why=[('build','Built to specification','Units, clean rooms and hangars designed for precision work.'),('clock','Faster set-up','Ready-built units and single-window help, from enquiry to move-in.'),('share','Shared facilities','Labs, tool rooms and warehousing you don’t have to build yourself.'),
-     ('check','Certification support','Help preparing for Indian and international approvals.'),('box','Supply chain on site','Suppliers and integrators in the same hub.'),('coin','Cost-competitive location','Competitive land and lease rates in Tamil Nadu.')]
+     ('check','Certification support','Help preparing for Indian and international approvals.'),('box','Supply chain on site','Suppliers and integrators in the same corridor.'),('coin','Cost-competitive location','Competitive land and lease rates in Tamil Nadu.')]
 FAC=[('flask','NDT and inspection lab','Non-destructive testing for parts and assemblies.',('amber','Phase 1')),('ruler','Metrology and calibration','Precision measurement and calibration services.',('amber','Phase 1')),
      ('check','Test and certification cell','Support for test plans and approvals.',('amber','Phase 1')),('tools','Tool room and prototyping','Shared machines for prototypes and short runs.',('amber','Phase 1')),
      ('flame','Heat treatment and finishing','Common special-process facilities.',('red','Phase 2')),('lock','Secure bonded warehouse','Bonded storage for imported parts and materials.',('red','Phase 2'))]
@@ -495,11 +494,11 @@ STAGES=[('wing','Fly','Runway access for ground runs, taxi trials and flight tes
 stages_cards=cards([(i,t,d) for i,t,d in STAGES],hov=False)
 bus_body='\n'.join([
  hero('Everything your company needs to grow, in one place.','Space, shared facilities, testing and support, from your first unit to full-scale production.','hero-business.jpg','Dense industrial park with hills behind','Business',f'<a class="btn light" href="contact.html" data-enquire data-type="invest">Enquire now</a><a class="btn line-light" href="assets/cada-brochure.pdf" download>{svg(IC["dl"],"ico")} Download brochure</a>'),
- sec(cards(why,'c3',hov=False),id_='why',eyebrow='Why CADA',title='Why defence and aerospace choose CADA.'),
+ sec(cards(why,'c3',hov=False),id_='why',eyebrow='Why CADA',title='Why aerospace companies choose CADA.'),
  sec(stages_cards,id_='stages',cls='alt',eyebrow='One site, every stage',title='From a drawing to an inducted capability, on one site.',lead='The seven stages that stand between an unmanned system and a fielded capability.'),
  sec(cards([(ic,t,d,f'<div class="foot"><span>Typical space: <b>{sp}</b></span></div>') for ic,t,d,sp in SECTORS]),id_='sectors',cls='alt',eyebrow='Sectors',title='Sectors we serve.'),
  sec(cards(fac,'c3'),id_='facilities',eyebrow='Shared facilities',title='Shared facilities and services.',lead='Built once, used by every tenant.'),
- sec(media('airstrip.jpg','Runway through open country','''<div class="eyebrow">Test and certify</div><h2>Test, prove, certify.</h2><p class="lead">Under the TIDCO MoU, the hub is planned around an integrated testing, trials and certification architecture, with a Common Facility Centre, telemetry and validation, extending to BVLOS where the authorities permit.</p><ul class="ticks"><li>Four of the seven facilities sanctioned nationally under the Defence Testing Infrastructure Scheme are in the corridor: electronic warfare, electro-optics, drone testing, and structures and materials</li></ul><a class="btn" href="contact.html" data-enquire data-type="invest">Plan a test campaign</a>'''),id_='testing'),
+ sec(media('airstrip.jpg','Runway through open country','''<div class="eyebrow">Test and certify</div><h2>Test, prove, certify.</h2><p class="lead">Under the TIDCO MoU, the corridor is planned around an integrated testing, trials and certification architecture, with a Common Facility Centre, telemetry and validation, extending to BVLOS where the authorities permit.</p><a class="btn" href="contact.html" data-enquire data-type="invest">Plan a test campaign</a>'''),id_='testing'),
  '<section class="sec alt" style="padding:56px 0"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap"><div><div class="eyebrow">Now open</div><h2 style="font-size:clamp(24px,2.6vw,34px)">Expressions of interest for Phase 1.</h2><p style="color:var(--grey);margin-top:6px">Lock in early access to Phase 1 units, hangars and land.</p></div><div class="btns" style="margin:0"><a class="btn" href="contact.html" data-enquire data-type="invest">Express interest</a><a class="btn ghost" href="find-space.html">View spaces</a></div></div></section>',
  sec(cards([('handshake','Investment facilitation','A single desk for approvals, land and utilities.'),('doc','Policy support','Guidance on state and central policies.'),('coin','Early-tenant benefits','Preferential rates and terms for Phase 1 tenants.','','','feature')],'c3',hov=False),id_='incentives',eyebrow='Support',title='Support and incentives.'),
  cta2('Planning a facility?','The investment desk can walk you through space, incentives and timelines.')])
@@ -507,7 +506,7 @@ page('business.html','Business | CADA','Why CADA: sectors, shared facilities, te
 
 # ================================================================== SPACES
 chips=''.join(f'<button type="button" data-f="{k}" class="{"on" if k=="all" else ""}" aria-pressed="{"true" if k=="all" else "false"}">{t}</button>' for k,t in CATS)
-summary='<div class="cards" style="margin-bottom:0">'+''.join(f'<div class="card reveal" style="padding:22px 24px"><b style="font:700 28px Archivo,sans-serif;color:var(--navy)">{a}</b><p style="margin-top:4px">{b}</p></div>' for a,b in [('200 acres','Planned hub'),('6 typologies','From units to land'),('8 weeks','Plug-and-play move-in'),('ISO 7','Clean-room bays')])+'</div>'
+summary='<div class="cards" style="margin-bottom:0">'+''.join(f'<div class="card reveal" style="padding:22px 24px"><b style="font:700 28px Archivo,sans-serif;color:var(--navy)">{a}</b><p style="margin-top:4px">{b}</p></div>' for a,b in [('200 acres','Planned corridor'),('6 typologies','From units to land'),('8 weeks','Plug-and-play move-in'),('ISO 7','Clean-room bays')])+'</div>'
 zones='<ul class="zones">'+''.join(f'<li data-z="{z}" tabindex="0"><i style="background:{c}"></i><div><b>Zone {z} · {t}</b><span>{d}</span></div></li>' for z,c,t,d in ZONES)+'</ul>'
 SPEC_COLS=['Ready-built unit','Clean-room bay','MRO hangar','Office and R&D','Land parcel']
 SPEC=[('Size range',['5,000 to 25,000 sq ft','3,000 to 10,000 sq ft','20,000 to 60,000 sq ft','2,000 to 8,000 sq ft','2 to 50 acres']),
@@ -516,7 +515,7 @@ SPEC=[('Size range',['5,000 to 25,000 sq ft','3,000 to 10,000 sq ft','20,000 to 
       ('Environment','Ambient,ISO 7 clean room,Ambient,Air-conditioned,—'.split(',')),('Airstrip access',['Road','Road','Direct','Road','Direct (Zone C)']),
       ('Lease term',['3 to 15 years','3 to 15 years','5 to 20 years','1 to 10 years','Up to 30 years'])]
 table='<div class="tblwrap reveal"><table class="spec"><thead><tr><th scope="col">Specification</th>'+''.join(f'<th scope="col">{c}</th>' for c in SPEC_COLS)+'</tr></thead><tbody>'+''.join(f'<tr><th scope="row">{r}</th>'+''.join(f'<td>{v}</td>' for v in vals)+'</tr>' for r,vals in SPEC)+'</tbody></table></div>'
-PROC=[('Enquire','Tell us your space, power and timeline needs.','Week 1'),('Site visit','Tour the hub and shortlisted spaces.','Week 2 to 3'),('Proposal','Receive a tailored offer and layout.','Week 4'),('Agreement','Sign the lease or allotment.','Week 6'),('Move in','Fit out and start operations.','From week 8')]
+PROC=[('Enquire','Tell us your space, power and timeline needs.','Week 1'),('Site visit','Tour the corridor and shortlisted spaces.','Week 2 to 3'),('Proposal','Receive a tailored offer and layout.','Week 4'),('Agreement','Sign the lease or allotment.','Week 6'),('Move in','Fit out and start operations.','From week 8')]
 proc='<ol class="process">'+''.join(f'<li class="reveal"><h3>{t}</h3><p>{d}</p><small>{w}</small></li>' for t,d,w in PROC)+'</ol>'
 SFAQ=[('How long does it take to move into a ready-built unit?','Typically about eight weeks from enquiry for plug-and-play units, depending on fit-out.'),
       ('Can I get a custom building on a land parcel?','Yes. Land parcels can be developed to your design, with CADA supporting approvals and utilities.'),
@@ -535,53 +534,53 @@ page('find-space.html','Spaces and land | CADA','Units, clean rooms, hangars and
 # ================================================================== CONNECTIVITY
 con_cards=[('plane','Madurai Airport','About 85 km. Domestic and international flights.'),('plane','Tiruchirappalli International Airport','About 100 km by road. International connections.'),
            ('rail','Karaikudi Junction','The nearest major railway station, on the line to Tiruchirappalli and Chennai.'),('ship','V.O. Chidambaranar Port, Thoothukudi','About 200 km. Container and bulk cargo.'),
-           ('road','State and national highways','Road links to Madurai, Tiruchirappalli and the coast.'),('wifi','Digital','Fibre and 5G-ready infrastructure across the hub.')]
+           ('road','State and national highways','Road links to Madurai, Tiruchirappalli and the coast.'),('wifi','Digital','Fibre and 5G-ready infrastructure across the corridor.')]
 util=[('bolt','Power','Dedicated substation with redundant feeds.'),('drop','Water','Assured supply with treatment and reuse.'),('wifi','Fibre','Fibre to every plot and building.'),('box','Logistics','Bonded warehousing and freight services on site.')]
 con_body='\n'.join([
- hero('Connected to the world’s supply chains.','Airports, rail, port and digital links to the hub.','hero-connectivity.jpg','Logistics park beside a highway','Connectivity'),
- sec(f'<div class="visit"><div>{cards(con_cards,"c2",hov=False)}</div><div class="map2 reveal">{gmap_embed()}</div></div>',eyebrow='Getting here',title='How the hub connects.',lead='Distances are approximate.'),
- sec(cards(util,hov=False),cls='alt',eyebrow='Utilities',title='Infrastructure inside the hub.'),
+ hero('Connected to the world’s supply chains.','Airports, rail, port and digital links to the corridor.','hero-connectivity.jpg','Logistics park beside a highway','Connectivity'),
+ sec(f'<div class="visit"><div>{cards(con_cards,"c2",hov=False)}</div><div class="map2 reveal">{gmap_embed()}</div></div>',eyebrow='Getting here',title='How the corridor connects.',lead='Distances are approximate.'),
+ sec(cards(util,hov=False),cls='alt',eyebrow='Utilities',title='Infrastructure inside the corridor.'),
  cta2('Questions about logistics?','Talk to us about freight, utilities and getting your team here.')])
-page('connectivity.html','Connectivity | CADA','Airports, rail, port, road and digital links to the CADA hub.',con_body)
+page('connectivity.html','Connectivity | CADA','Airports, rail, port, road and digital links to the CADA corridor.',con_body)
 
 # ================================================================== SUSTAINABILITY
-sus_stats='<div class="stats5 s4 reveal">'+''.join(f'<div class="stat5"><b data-count="{n}" data-suf="{s}">{n}{s}</b><i>{l}</i><span>{d}</span></div>' for n,s,l,d in [('40','%','Renewable power','Share of hub power from solar and other renewables'),('100','%','Water reuse','Treated water reused across the hub'),('30','%','Green cover','Share of the hub kept green'),('0','','Liquid discharge','Zero liquid discharge from common facilities')])+'</div>'
+sus_stats='<div class="stats5 s4 reveal">'+''.join(f'<div class="stat5"><b data-count="{n}" data-suf="{s}">{n}{s}</b><i>{l}</i><span>{d}</span></div>' for n,s,l,d in [('40','%','Renewable power','Share of corridor power from solar and other renewables'),('100','%','Water reuse','Treated water reused across the corridor'),('30','%','Green cover','Share of the corridor kept green'),('0','','Liquid discharge','Zero liquid discharge from common facilities')])+'</div>'
 sus_body='\n'.join([
- hero('A hub planned to be green from the start.','Clean power, water reuse and green cover, built into the master plan.','hero-sustainability.jpg','Industrial buildings with solar panels on the roofs','Sustainability'),
+ hero('A corridor planned to be green from the start.','Clean power, water reuse and green cover, built into the master plan.','hero-sustainability.jpg','Industrial buildings with solar panels on the roofs','Sustainability'),
  sec(sus_stats,eyebrow='Targets',title='Sustainability targets.'),
- sec(cards([('sun','Clean energy','Rooftop solar and renewable power purchase.'),('drop','Water','Rainwater harvesting, treatment and reuse.'),('leaf','Green buildings','Energy-efficient, green-rated buildings.'),('tree','Green cover','Parks, buffers and planting across the hub.'),('recycle','Circular materials','Shared recycling and waste recovery.'),('bolt','EV-ready','Charging for vehicles and electric ground equipment.')],'c3',hov=False),cls='alt',eyebrow='How',title='How the hub stays green.'),
+ sec(cards([('sun','Clean energy','Rooftop solar and renewable power purchase.'),('drop','Water','Rainwater harvesting, treatment and reuse.'),('leaf','Green buildings','Energy-efficient, green-rated buildings.'),('tree','Green cover','Parks, buffers and planting across the corridor.'),('recycle','Circular materials','Shared recycling and waste recovery.'),('bolt','EV-ready','Charging for vehicles and electric ground equipment.')],'c3',hov=False),cls='alt',eyebrow='How',title='How the corridor stays green.'),
  cta2('Have a sustainability solution?','Partner with CADA on clean energy, water or materials.')])
-page('sustainability.html','Sustainability | CADA','How the CADA hub plans to be green: energy, water and green cover.',sus_body)
+page('sustainability.html','Sustainability | CADA','How the CADA corridor plans to be green: energy, water and green cover.',sus_body)
 
 # ================================================================== TALENT
 tal_stats='<div class="stats5 s3 reveal">'+''.join(f'<div class="stat5"><b data-count="{n}" data-suf="{s}">{int(n):,}{s}</b><i>{l}</i><span>{d}</span></div>' for n,s,l,d in [('40000','','Jobs','Direct and indirect, targeted at full build-out'),('12','','Training partners','Targeted universities, colleges and institutes'),('1','','Skills centre','On campus, designed with industry')])+'</div>'
 tal_body='\n'.join([
- hero('Talent from Tamil Nadu’s engineering heartland.','Skills, training and careers for the people who will build the hub.','hero-talent.jpg','Engineer working at a test bench in a lab','Talent'),
+ hero('Talent from Tamil Nadu’s engineering heartland.','Skills, training and careers for the people who will build the corridor.','hero-talent.jpg','Engineer working at a test bench in a lab','Talent'),
  sec(tal_stats,eyebrow='Talent at a glance',title='Building the workforce.'),
  sec(cards([('cap','University partnerships','Joint programmes and research with universities.'),('tools','Technician training','Industry-designed courses in machining, composites and assembly.'),('drone','Advanced training platform (AMTA)','Training for aviation, unmanned systems and MRO, against DGCA, EASA and other standards.'),('brief','Internships and placements','Pathways into alliance member companies.')],hov=False),cls='alt',eyebrow='Programmes',title='Skills programmes.'),
- sec(media('b-research.jpg','Scientist at a microscope','''<div class="eyebrow">Careers</div><h2>Build your career at the hub.</h2><p class="lead">Jobs across manufacturing, engineering, testing and operations, with alliance member companies in the hub.</p><a class="btn" href="contact.html" data-enquire data-type="general">Register your interest</a>''')),
+ sec(media('b-research.jpg','Scientist at a microscope','''<div class="eyebrow">Careers</div><h2>Build your career at the corridor.</h2><p class="lead">Jobs across manufacturing, engineering, testing and operations, with alliance member companies in the corridor.</p><a class="btn" href="contact.html" data-enquire data-type="general">Register your interest</a>''')),
  cta2('Want to partner on skills?','Universities, colleges and training providers: work with CADA.')])
-page('talent.html','Talent | CADA','Skills, training and careers in the CADA hub.',tal_body)
+page('talent.html','Talent | CADA','Skills, training and careers in the CADA corridor.',tal_body)
 
 # ================================================================== COMMUNITY
 EVENTS=[('Mar 2027','Supplier meet','Meet the anchor tenants and their supply-chain needs.'),('Jun 2027','Drone industry day','Demonstrations and talks at the airstrip.'),('Sep 2027','Skills fair','Courses, internships and jobs with alliance members.')]
 ev='<div class="cards c3">'+''.join(f'<div class="card reveal"><span class="tg">{d}</span><h3 style="margin-top:16px">{t}</h3><p>{x}</p><div class="foot"><span>Kanadukathan</span><a class="go" href="contact.html" data-enquire data-type="general">Register interest</a></div></div>' for d,t,x in EVENTS)+'</div>'
 com_body='\n'.join([
- hero('Rooted in Karaikudi, built for tomorrow.','A hub that works for the people who work in it, and for the towns around it.','hero-community.jpg','Audience at an industry event','Community'),
+ hero('Rooted in Karaikudi, built for tomorrow.','A corridor that works for the people who work in it, and for the towns around it.','hero-community.jpg','Audience at an industry event','Community'),
  sec(ev,eyebrow='Events',title='Upcoming events.'),
- sec(cards([('people','Local hiring','Priority for local people in jobs and training.'),('tree','Spaces for people','Parks, canteens and places to meet.'),('handshake','Supplier development','Helping local firms join the hub’s supply chain.'),('cal','Open days','Regular open days for families and schools.')],hov=False),cls='alt',eyebrow='Commitments',title='Our commitments to the community.'),
+ sec(cards([('people','Local hiring','Priority for local people in jobs and training.'),('tree','Spaces for people','Parks, canteens and places to meet.'),('handshake','Supplier development','Helping local firms join the corridor’s supply chain.'),('cal','Open days','Regular open days for families and schools.')],hov=False),cls='alt',eyebrow='Commitments',title='Our commitments to the community.'),
  cta2('Want to get involved?','Host an event, run a programme or partner with CADA locally.')])
 page('community.html','Community | CADA','Events, local hiring and community programmes at CADA.',com_body)
 
 # ================================================================== NEWS
 ANN=[('#','CADA announcement','Phase 1 aerospace-grade units open for expressions of interest.','sp-precision-a1.jpg','announce'),
      ('#','CADA announcement','Alliance charter signed by founding partners.','hero-about.jpg','announce')]
-featured=f'<a class="story reveal" href="business.html#stages" style="display:grid;grid-template-columns:1.3fr 1fr" data-cat="announce"><div class="si" style="aspect-ratio:auto;min-height:320px"><img src="assets/airstrip.jpg" alt="" loading="lazy"></div><div class="sb" style="padding:40px"><small>Featured · 25 November 2026</small><h3 style="font-size:clamp(24px,2.6vw,34px)">CADA and TIDCO sign an MoU to develop the Karaikudi ecosystem.</h3><p style="color:var(--grey)">Signed at the Vettri Tamil Nadu Investment and Conversion Conclave, the MoU gives the hub runway access, regulatory facilitation and an integrated testing and certification architecture.</p><span class="go" style="margin-top:24px">What this enables →</span></div></a>'
-grid=''.join(story(*n) for n in NEWS_REAL)+story('index.html#domains','Story','Air, land, sea and space: the four domains the hub is built for.','space.jpg','stories',False,'Read the story')+story('assets/cada-brochure.pdf','Resource · PDF','CADA overview brochure.','hero.jpg','resources',False,'Download')+story('talent.html','Story','How the hub will train its workforce.','hero-talent.jpg','stories',False,'Read the story')
+featured=f'<a class="story reveal" href="business.html#stages" style="display:grid;grid-template-columns:1.3fr 1fr" data-cat="announce"><div class="si" style="aspect-ratio:auto;min-height:320px"><img src="assets/airstrip.jpg" alt="" loading="lazy"></div><div class="sb" style="padding:40px"><small>Featured · 25 November 2026</small><h3 style="font-size:clamp(24px,2.6vw,34px)">CADA and TIDCO sign an MoU to develop the Karaikudi ecosystem.</h3><p style="color:var(--grey)">Signed at the Vettri Tamil Nadu Investment and Conversion Conclave, the MoU gives the corridor runway access, regulatory facilitation and an integrated testing and certification architecture.</p><span class="go" style="margin-top:24px">What this enables →</span></div></a>'
+grid=''.join(story(*n) for n in NEWS_REAL)+story('index.html#domains','Story','Air, land, sea and space: the four domains the corridor is built for.','space.jpg','stories',False,'Read the story')+story('assets/cada-brochure.pdf','Resource · PDF','CADA overview brochure.','hero.jpg','resources',False,'Download')+story('talent.html','Story','How the corridor will train its workforce.','hero-talent.jpg','stories',False,'Read the story')
 ncats=[('all','All'),('news','In the news'),('announce','Announcements'),('stories','Stories'),('resources','Resources')]
 nchips='<div class="chips-f" data-filter-group="#news-grid" role="group" aria-label="Filter">'+''.join(f'<button type="button" data-f="{k}" class="{"on" if k=="all" else ""}" aria-pressed="{"true" if k=="all" else "false"}">{t}</button>' for k,t in ncats)+'</div>'
 news_body='\n'.join([
- hero('Stories and news.','Announcements, coverage and stories from the hub.','hero-news.jpg','Team meeting in a modern office','News and stories'),
+ hero('Stories and news.','Announcements, coverage and stories from the corridor.','hero-news.jpg','Team meeting in a modern office','News and stories'),
  sec(featured+'<div style="height:40px"></div>'+nchips+f'<div class="stories" id="news-grid">{grid}</div>'),
  cta2('Media enquiry?','Contact the communications desk for interviews, images and press kits.','Contact the media desk',href='contact.html#desks',secondary=False)])
 page('news.html','News and stories | CADA','Announcements, coverage and stories from CADA.',news_body)
@@ -591,21 +590,21 @@ DESKS=[('#2D517F','Desk 01','Investment and leasing','Space, land, hangars and i
        ('#147A72','Desk 02','Alliance and partnerships','Membership, technology and research partners.',['alliance@cada.example'],'alliance','Contact the alliance team'),
        ('#AA382E','Desk 03','General enquiries','Anything else about CADA.',['info@cada.example','+91 XXXXX XXXXX'],'general','Send a message'),
        ('#b97c14','Desk 04','Media and communications','Press, interviews and images.',['media@cada.example'],'general','Contact media'),
-       ('#6b7680','Desk 05','Site visits and tours','Visit the hub and the airstrip.',['visits@cada.example'],'invest','Schedule a visit')]
+       ('#6b7680','Desk 05','Site visits and tours','Visit the corridor and the airstrip.',['visits@cada.example'],'invest','Schedule a visit')]
 desks='<div class="desks">'+''.join(f'<div class="desk reveal" style="--c:{c}"><small>{n}</small><h3>{t}</h3><p>{d}</p><ul>'+''.join(f'<li><b>{x}</b></li>' for x in li)+f'</ul><button class="go" type="button" data-enquire data-type="{ty}">{b} →</button></div>' for c,n,t,d,li,ty,b in DESKS)+f'<div class="desk reveal" style="--c:var(--navy);background:var(--ivory)"><small>Already enquired?</small><h3>Track an enquiry</h3><p>See the status of an enquiry using its reference number.</p><a class="go" href="track.html" style="margin-top:auto">Track now →</a></div></div>'
 CFAQ=[('How quickly will I hear back?','Enquiries get a reference number at once, and a desk officer responds within 2 business days.'),
-      ('Can I visit the hub?','Yes. Use the site visits desk to book a guided visit of the hub and the airstrip.'),
+      ('Can I visit the corridor?','Yes. Use the site visits desk to book a guided visit of the corridor and the airstrip.'),
       ('Do you sign NDAs before sharing details?','Yes. NDAs can be signed before detailed technical or commercial information is shared.'),
       ('Which airport should international visitors use?','Tiruchirappalli International Airport and Madurai Airport are the closest, each about 85 to 100 km away.')]
 gmaps='https://www.google.com/maps/search/?api=1&query=Chettinad+Airport+Kanadukathan'
-visit=f'''<div class="visit"><div><div class="addr reveal"><h3>Registered office</h3><p>Chettinad Aerospace Development Alliance<br>[Address to be confirmed]<br>Tamil Nadu, India</p></div><div class="addr reveal"><h3>Hub site office</h3><p>Karaikudi airstrip, Kanadukathan<br>Sivaganga district, Tamil Nadu</p><ul class="dist"><li><span>Madurai Airport</span><b>about 85 km</b></li><li><span>Tiruchirappalli International Airport</span><b>about 100 km</b></li><li><span>Karaikudi Junction</span><b>nearest railway station</b></li></ul><a class="more" href="{gmaps}" target="_blank" rel="noopener">Open in Google Maps</a></div></div><div class="map2 reveal">{gmap_embed()}</div></div>'''
+visit=f'''<div class="visit"><div><div class="addr reveal"><h3>Registered office</h3><p>Chettinad Aerospace Development Alliance<br>[Address to be confirmed]<br>Tamil Nadu, India</p></div><div class="addr reveal"><h3>Corridor site office</h3><p>Karaikudi airstrip, Kanadukathan<br>Sivaganga district, Tamil Nadu</p><ul class="dist"><li><span>Madurai Airport</span><b>about 85 km</b></li><li><span>Tiruchirappalli International Airport</span><b>about 100 km</b></li><li><span>Karaikudi Junction</span><b>nearest railway station</b></li></ul><a class="more" href="{gmaps}" target="_blank" rel="noopener">Open in Google Maps</a></div></div><div class="map2 reveal">{gmap_embed()}</div></div>'''
 con_body='\n'.join([
  hero('Let’s build together.','Whether you’re exploring a facility, a partnership or have a general question, our desks are here to help.','hero-invest.jpg','Rows of industrial buildings under a misty sky','Contact'),
  sec(desks,id_='desks',eyebrow='Get in touch',title='Choose the right desk.'),
  sec(f'<div class="inline-form reveal">{enq_form("contact-form")}</div>',id_='form',cls='alt',eyebrow='Get in touch',title='Send an enquiry.',lead='Any organisation can reach us. Share your requirement, attach your details, or both. Every enquiry gets a reference number you can track.'),
  sec(visit,id_='visit',eyebrow='Visit',title='Visit us.'),
  sec(faq(CFAQ),cls='alt',eyebrow='Questions',title='Frequently asked questions.'),
- cta2('Reserve a briefing slot.','Our team can walk you through the hub, the spaces and the timelines.')])
+ cta2('Reserve a briefing slot.','Our team can walk you through the corridor, the spaces and the timelines.')])
 page('contact.html','Contact | CADA','Contact CADA: investment, alliance, media and site-visit desks, enquiry form and address.',con_body)
 
 # ================================================================== THANK YOU
@@ -622,7 +621,7 @@ ty_body=f'''<section class="ty"><div class="wrap" id="thanks" hidden>
  </div>
  <p class="fineprint" style="margin-top:16px">Prototype: no email is sent yet. The enquiry is saved on this device only.</p>
 </div></section>
-{sec(cards([("dl","Download the brochure","The hub, spaces and incentives in one PDF.",'<div class="foot"><span class="go">Download (PDF)</span></div>',"assets/cada-brochure.pdf"),("news","Read our stories","News and announcements from the hub.",'<div class="foot"><span class="go">Stories and news →</span></div>',"news.html"),("list","Track your enquiry","See every enquiry sent from this device.",'<div class="foot"><span class="go">Track →</span></div>',"track.html")],"c3"),eyebrow="What next",title="While you wait.")}
+{sec(cards([("dl","Download the brochure","The corridor, spaces and incentives in one PDF.",'<div class="foot"><span class="go">Download (PDF)</span></div>',"assets/cada-brochure.pdf"),("news","Read our stories","News and announcements from the corridor.",'<div class="foot"><span class="go">Stories and news →</span></div>',"news.html"),("list","Track your enquiry","See every enquiry sent from this device.",'<div class="foot"><span class="go">Track →</span></div>',"track.html")],"c3"),eyebrow="What next",title="While you wait.")}
 <section class="sec alt" style="padding:50px 0"><div class="wrap" style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center"><p style="font:600 18px Archivo,sans-serif;color:var(--navy)">Need help sooner? Call the leasing desk on +91 XXXXX XXXXX (Mon to Fri, 9:30 to 18:00 IST).</p><div class="btns" style="margin:0"><a class="btn ghost" href="find-space.html">Back to spaces</a><a class="btn" href="index.html">Home</a></div></div></section>'''
 page('thank-you.html','Enquiry received | CADA','Your CADA enquiry has been received.',ty_body)
 

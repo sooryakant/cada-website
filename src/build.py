@@ -133,9 +133,10 @@ def plan_svg():
 </svg>'''
 
 def gmap_embed():
-    return ('<iframe class="gmap" title="Google Maps \u2014 Karaikudi airstrip, Kanadukathan" '
+    return ('<iframe class="gmap" title="Google Maps: Karaikudi airstrip, Kanadukathan" '
             'src="https://www.google.com/maps?q=10.1652,78.7942&z=15&t=h&output=embed" '
-            'loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>')
+            'loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>'
+            '<p class="maptip"><span aria-hidden="true">\u2199</span> Tap the satellite tile at the bottom-left of the map for the aerial view.</p>')
 
 def region_svg():
     # schematic: Tamil Nadu nodes (positions approximate, not to scale)

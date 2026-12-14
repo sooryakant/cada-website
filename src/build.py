@@ -137,6 +137,27 @@ def gmap_embed():
             'src="https://www.google.com/maps?q=Chettinad+Airport,+Kanadukathan,+Tamil+Nadu&z=13&output=embed" '
             'loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>')
 
+def leaf_map():
+    return '''<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/>
+<div id="corridormap" class="leafmap" role="img" aria-label="Map of the corridor and nearby airports, railway and port"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+(function(){function init(){if(!window.L){return setTimeout(init,120);}
+var pts=[
+{n:"Karaikudi airstrip (CADA)",s:"Kanadukathan, Sivaganga district",ll:[10.171,78.775],hub:true},
+{n:"Tiruchirappalli International Airport",s:"About 85 km by road",ll:[10.7654,78.7097]},
+{n:"Madurai Airport",s:"About 105 km by road",ll:[9.8345,78.0934]},
+{n:"Karaikudi Junction",s:"About 14 km",ll:[10.0726,78.7760]},
+{n:"V.O. Chidambaranar Port, Thoothukudi",s:"About 215 km by road",ll:[8.7536,78.2015]}];
+var map=L.map("corridormap",{scrollWheelZoom:false});
+L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"&copy; OpenStreetMap contributors"}).addTo(map);
+var b=[];pts.forEach(function(p){var m=L.circleMarker(p.ll,{radius:p.hub?9:7,weight:2,color:"#ffffff",fillColor:p.hub?"#b23a2e":"#163a5f",fillOpacity:1});m.addTo(map).bindPopup("<b>"+p.n+"</b><br>"+p.s);if(p.hub){m.openPopup();}b.push(p.ll);});
+map.fitBounds(b,{padding:[34,34]});
+setTimeout(function(){map.invalidateSize();map.fitBounds(b,{padding:[34,34]});},350);
+setTimeout(function(){map.invalidateSize();},900);}
+init();})();
+</script>'''
+
 def region_svg():
     # schematic: Tamil Nadu nodes (positions approximate, not to scale)
     return '''<svg viewBox="0 0 560 420" role="img" aria-label="Schematic map of the corridor's links to airports, rail and port">
@@ -532,13 +553,13 @@ sp_body='\n'.join([
 page('find-space.html','Spaces and land | CADA','Units, clean rooms, hangars and land at CADA, with the master plan and specifications.',sp_body)
 
 # ================================================================== CONNECTIVITY
-con_cards=[('plane','Madurai Airport','About 85 km. Domestic and international flights.'),('plane','Tiruchirappalli International Airport','About 100 km by road. International connections.'),
-           ('rail','Karaikudi Junction','The nearest major railway station, on the line to Tiruchirappalli and Chennai.'),('ship','V.O. Chidambaranar Port, Thoothukudi','About 200 km. Container and bulk cargo.'),
+con_cards=[('plane','Madurai Airport','About 105 km by road. Domestic and international flights.'),('plane','Tiruchirappalli International Airport','About 85 km by road. International connections.'),
+           ('rail','Karaikudi Junction','About 14 km. The nearest major railway station, on the line to Tiruchirappalli and Chennai.'),('ship','V.O. Chidambaranar Port, Thoothukudi','About 215 km by road. Container and bulk cargo.'),
            ('road','State and national highways','Road links to Madurai, Tiruchirappalli and the coast.'),('wifi','Digital','Fibre and 5G-ready infrastructure across the corridor.')]
 util=[('bolt','Power','Dedicated substation with redundant feeds.'),('drop','Water','Assured supply with treatment and reuse.'),('wifi','Fibre','Fibre to every plot and building.'),('box','Logistics','Bonded warehousing and freight services on site.')]
 con_body='\n'.join([
  hero('Connected to the world’s supply chains.','Airports, rail, port and digital links to the corridor.','hero-connectivity.jpg','Logistics park beside a highway','Connectivity'),
- sec(f'<div class="visit"><div>{cards(con_cards,"c2",hov=False)}</div><div class="map2 reveal">{gmap_embed()}</div></div>',eyebrow='Getting here',title='How the corridor connects.',lead='Distances are approximate.'),
+ sec(f'<div class="visit"><div>{cards(con_cards,"c2",hov=False)}</div><div class="map2 reveal">{leaf_map()}</div></div>',eyebrow='Getting here',title='How the corridor connects.',lead='Distances are approximate.'),
  sec(cards(util,hov=False),cls='alt',eyebrow='Utilities',title='Infrastructure inside the corridor.'),
  cta2('Questions about logistics?','Talk to us about freight, utilities and getting your team here.')])
 page('connectivity.html','Connectivity | CADA','Airports, rail, port, road and digital links to the CADA corridor.',con_body)
@@ -597,7 +618,7 @@ CFAQ=[('How quickly will I hear back?','Enquiries get a reference number at once
       ('Do you sign NDAs before sharing details?','Yes. NDAs can be signed before detailed technical or commercial information is shared.'),
       ('Which airport should international visitors use?','Tiruchirappalli International Airport and Madurai Airport are the closest, each about 85 to 100 km away.')]
 gmaps='https://www.google.com/maps/search/?api=1&query=Chettinad+Airport+Kanadukathan'
-visit=f'''<div class="visit"><div><div class="addr reveal"><h3>Registered office</h3><p>Chettinad Aerospace Development Alliance<br>[Address to be confirmed]<br>Tamil Nadu, India</p></div><div class="addr reveal"><h3>Corridor site office</h3><p>Karaikudi airstrip, Kanadukathan<br>Sivaganga district, Tamil Nadu</p><ul class="dist"><li><span>Madurai Airport</span><b>about 85 km</b></li><li><span>Tiruchirappalli International Airport</span><b>about 100 km</b></li><li><span>Karaikudi Junction</span><b>nearest railway station</b></li></ul><a class="more" href="{gmaps}" target="_blank" rel="noopener">Open in Google Maps</a></div></div><div class="map2 reveal">{gmap_embed()}</div></div>'''
+visit=f'''<div class="visit"><div><div class="addr reveal"><h3>Registered office</h3><p>Chettinad Aerospace Development Alliance<br>[Address to be confirmed]<br>Tamil Nadu, India</p></div><div class="addr reveal"><h3>Corridor site office</h3><p>Karaikudi airstrip, Kanadukathan<br>Sivaganga district, Tamil Nadu</p><ul class="dist"><li><span>Madurai Airport</span><b>about 105 km</b></li><li><span>Tiruchirappalli International Airport</span><b>about 85 km</b></li><li><span>Karaikudi Junction</span><b>about 14 km</b></li></ul><a class="more" href="{gmaps}" target="_blank" rel="noopener">Open in Google Maps</a></div></div><div class="map2 reveal">{gmap_embed()}</div></div>'''
 con_body='\n'.join([
  hero('Let’s build together.','Whether you’re exploring a facility, a partnership or have a general question, our desks are here to help.','hero-invest.jpg','Rows of industrial buildings under a misty sky','Contact'),
  sec(desks,id_='desks',eyebrow='Get in touch',title='Choose the right desk.'),

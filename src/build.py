@@ -532,8 +532,8 @@ sp_body='\n'.join([
 page('find-space.html','Spaces and land | CADA','Units, clean rooms, hangars and land at CADA, with the master plan and specifications.',sp_body)
 
 # ================================================================== CONNECTIVITY
-con_cards=[('plane','Madurai Airport','About 105 km by road. Domestic and international flights.'),('plane','Tiruchirappalli International Airport','About 85 km by road. International connections.'),
-           ('rail','Karaikudi Junction','About 14 km. The nearest major railway station, on the line to Tiruchirappalli and Chennai.'),('ship','V.O. Chidambaranar Port, Thoothukudi','About 215 km by road. Container and bulk cargo.'),
+con_cards=[('rail','Karaikudi Junction','About 14 km. The nearest major railway station, on the line to Tiruchirappalli and Chennai.'),('plane','Tiruchirappalli International Airport','About 85 km by road. International connections.'),
+           ('plane','Madurai Airport','About 105 km by road. Domestic and international flights.'),('ship','V.O. Chidambaranar Port, Thoothukudi','About 215 km by road. Container and bulk cargo.'),
            ('road','State and national highways','Road links to Madurai, Tiruchirappalli and the coast.'),('wifi','Digital','Fibre and 5G-ready infrastructure across the corridor.')]
 util=[('bolt','Power','Dedicated substation with redundant feeds.'),('drop','Water','Assured supply with treatment and reuse.'),('wifi','Fibre','Fibre to every plot and building.'),('box','Logistics','Bonded warehousing and freight services on site.')]
 con_body='\n'.join([

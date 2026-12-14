@@ -68,6 +68,7 @@ let lastFocus=null;
 function openDrawer(opts={}){
   if(!drawer)return;lastFocus=document.activeElement;
   const f=$('form',drawer);
+  f._shownAt=Date.now();
   if(opts.type)setType(f,opts.type);
   const chip=$('.space-chip',drawer);
   if(opts.space){chip.hidden=false;$('span',chip).textContent=opts.space;f.elements.space.value=opts.space}
@@ -90,7 +91,8 @@ const RULES={
   email:v=>/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(v.trim())?'':'Enter a valid email address, like name@company.com.',
   mobile:(v,f)=>{const d=v.replace(/[\s-]/g,'');if(!d)return 'Enter a mobile number.';const re=PHONE[f.elements.cc.value];return re&&!re.test(d)?'Enter a valid mobile number for the selected country.':''},
   company:v=>v.trim()?'':'Enter your organisation’s name.',
-  consent:(v,f)=>f.elements.consent.checked?'':'Please agree so we can contact you about this enquiry.'
+  consent:(v,f)=>f.elements.consent.checked?'':'Please agree so we can contact you about this enquiry.',
+  human:(v,f)=>f.elements.human&&f.elements.human.checked?'':'Please confirm you are a human so we can accept your enquiry.'
 };
 function fieldErr(f,name,msg){
   const el=f.elements[name];if(!el)return;const wrap=el.closest('.fld');const box=wrap&&$('.err',wrap);
@@ -99,6 +101,7 @@ function fieldErr(f,name,msg){
 }
 function validate(f,name){const v=f.elements[name].value||'';const m=RULES[name](v,f);fieldErr(f,name,m);return m}
 function initForm(f){
+  f._shownAt=Date.now();
   setType(f,f.elements.type.value||'invest');
   $$('.etype button',f).forEach(b=>b.addEventListener('click',()=>setType(f,b.dataset.t)));
   Object.keys(RULES).forEach(n=>{const el=f.elements[n];if(!el)return;
@@ -135,6 +138,10 @@ function initForm(f){
   }
   f.addEventListener('submit',e=>{
     e.preventDefault();
+    /* Bot gate (no backend); replace with Cloudflare Turnstile or reCAPTCHA once the form posts to the CADA Zoho mailbox. */
+    const hp=f.elements.company_website;
+    if(hp&&hp.value.trim())return; // honeypot filled => bot; reject silently, no store, no success
+    if(f._shownAt&&Date.now()-f._shownAt<2500){const s0=$('.err-sum',f);if(s0){s0.hidden=false;$('h3',s0).textContent='Please take a couple of seconds and try again';$('ul',s0).innerHTML='<li>For security we block instant submissions. Wait a moment, then send.</li>';s0.scrollIntoView({behavior:reduce?'auto':'smooth',block:'nearest'});s0.focus();}return;}
     const errs=Object.keys(RULES).filter(n=>f.elements[n]).map(n=>[n,validate(f,n)]).filter(x=>x[1]);
     const sum=$('.err-sum',f);
     if(errs.length){sum.hidden=false;$('h3',sum).textContent=errs.length===1?'There is 1 error in your submission':'There are '+errs.length+' errors in your submission';

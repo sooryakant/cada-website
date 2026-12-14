@@ -135,8 +135,7 @@ def plan_svg():
 def gmap_embed():
     return ('<iframe class="gmap" title="Google Maps: Karaikudi airstrip, Kanadukathan" '
             'src="https://www.google.com/maps?q=10.1652,78.7942&z=15&t=h&output=embed" '
-            'loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>'
-            '<p class="maptip"><span aria-hidden="true">\u2199</span> Tap the satellite tile at the bottom-left of the map for the aerial view.</p>')
+            'loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>')
 
 def region_svg():
     # schematic: Tamil Nadu nodes (positions approximate, not to scale)
@@ -227,6 +226,7 @@ def field(name,label,typ='text',req=True,half=False,ph='',auto='',hint='',option
 def enq_form(fid):
     f=f'''<form class="enq" id="{fid}" novalidate>
  <input type="hidden" name="type" value="invest"><input type="hidden" name="space" value="">
+ <div class="hp" aria-hidden="true"><label>Company website (leave blank)<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>
  <div class="etype" role="group" aria-label="Type of enquiry"><button type="button" data-t="invest" aria-pressed="true">Investment / leasing</button><button type="button" data-t="alliance" aria-pressed="false">Alliance / partnership</button><button type="button" data-t="general" aria-pressed="false">General</button></div>
  <div class="space-chip" hidden>{svg(IC['build'],'ico')}<span></span><button type="button" aria-label="Remove space">{svg(IC['x'],'ico')}</button></div>
  <div class="draft-note" hidden><span></span></div>
@@ -252,6 +252,7 @@ def enq_form(fid):
    <div class="file-chip" hidden><span class="fc-i">{svg(IC['doc'],'ico')}</span><span class="fc-n"></span><span class="fc-s"></span><button type="button" class="fc-x" aria-label="Remove file">{svg(IC['x'],'ico')}</button></div>
    <div class="err" id="{{fid}}-file-e" hidden></div></div>
   <label class="chk"><input type="checkbox" name="consent" aria-describedby="{{fid}}-consent-e"><span>I agree that CADA may contact me about this enquiry. <span class="req">*</span></span></label><div class="err" id="{{fid}}-consent-e" hidden></div>
+  <label class="chk"><input type="checkbox" name="human" aria-describedby="{{fid}}-human-e"><span>I confirm I’m a human, not an automated system. <span class="req">*</span></span></label><div class="err" id="{{fid}}-human-e" hidden></div>
  </fieldset>
  <div class="factions"><button class="btn" type="submit"><span>Send enquiry</span>{ARROW}</button><button class="linkbtn" type="button" data-save-draft>Save draft and continue later</button></div>
  <p class="fineprint">Prototype: enquiries are saved on this device and shown on the tracking page. Nothing is sent yet, and an attached file is recorded by name only.</p>

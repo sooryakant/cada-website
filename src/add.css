@@ -520,7 +520,3 @@ footer .bars4 i{width:22px;height:4px}
 
 /* Google Maps embed in the location card */
 .map2 .gmap{width:100%;aspect-ratio:4/3;border:0;border-radius:3px;display:block}
-
-/* Leaflet corridor map */
-.map2 .leafmap{width:100%;height:440px;border-radius:3px}
-@media (max-width:900px){.map2 .leafmap{height:360px}}

@@ -134,29 +134,8 @@ def plan_svg():
 
 def gmap_embed():
     return ('<iframe class="gmap" title="Google Maps \u2014 Karaikudi airstrip, Kanadukathan" '
-            'src="https://www.google.com/maps?q=Chettinad+Airport,+Kanadukathan,+Tamil+Nadu&z=13&output=embed" '
+            'src="https://www.google.com/maps?q=10.1652,78.7942&z=15&output=embed" '
             'loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>')
-
-def leaf_map():
-    return '''<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/>
-<div id="corridormap" class="leafmap" role="img" aria-label="Map of the corridor and nearby airports, railway and port"></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-<script>
-(function(){function init(){if(!window.L){return setTimeout(init,120);}
-var pts=[
-{n:"Karaikudi airstrip (CADA)",s:"Kanadukathan, Sivaganga district",ll:[10.171,78.775],hub:true},
-{n:"Tiruchirappalli International Airport",s:"About 85 km by road",ll:[10.7654,78.7097]},
-{n:"Madurai Airport",s:"About 105 km by road",ll:[9.8345,78.0934]},
-{n:"Karaikudi Junction",s:"About 14 km",ll:[10.0726,78.7760]},
-{n:"V.O. Chidambaranar Port, Thoothukudi",s:"About 215 km by road",ll:[8.7536,78.2015]}];
-var map=L.map("corridormap",{scrollWheelZoom:false});
-L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"&copy; OpenStreetMap contributors"}).addTo(map);
-var b=[];pts.forEach(function(p){var m=L.circleMarker(p.ll,{radius:p.hub?9:7,weight:2,color:"#ffffff",fillColor:p.hub?"#b23a2e":"#163a5f",fillOpacity:1});m.addTo(map).bindPopup("<b>"+p.n+"</b><br>"+p.s);if(p.hub){m.openPopup();}b.push(p.ll);});
-map.fitBounds(b,{padding:[34,34]});
-setTimeout(function(){map.invalidateSize();map.fitBounds(b,{padding:[34,34]});},350);
-setTimeout(function(){map.invalidateSize();},900);}
-init();})();
-</script>'''
 
 def region_svg():
     # schematic: Tamil Nadu nodes (positions approximate, not to scale)
@@ -559,7 +538,7 @@ con_cards=[('plane','Madurai Airport','About 105 km by road. Domestic and intern
 util=[('bolt','Power','Dedicated substation with redundant feeds.'),('drop','Water','Assured supply with treatment and reuse.'),('wifi','Fibre','Fibre to every plot and building.'),('box','Logistics','Bonded warehousing and freight services on site.')]
 con_body='\n'.join([
  hero('Connected to the world’s supply chains.','Airports, rail, port and digital links to the corridor.','hero-connectivity.jpg','Logistics park beside a highway','Connectivity'),
- sec(f'<div class="visit"><div>{cards(con_cards,"c2",hov=False)}</div><div class="map2 reveal">{leaf_map()}</div></div>',eyebrow='Getting here',title='How the corridor connects.',lead='Distances are approximate.'),
+ sec(f'<div class="visit"><div>{cards(con_cards,"c2",hov=False)}</div><div class="map2 reveal">{gmap_embed()}</div></div>',eyebrow='Getting here',title='How the corridor connects.',lead='Distances are approximate.'),
  sec(cards(util,hov=False),cls='alt',eyebrow='Utilities',title='Infrastructure inside the corridor.'),
  cta2('Questions about logistics?','Talk to us about freight, utilities and getting your team here.')])
 page('connectivity.html','Connectivity | CADA','Airports, rail, port, road and digital links to the CADA corridor.',con_body)

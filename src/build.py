@@ -456,9 +456,9 @@ h_help=re.sub(r'<form id="f".*?</form>','''<div class="inline-form reveal"><div 
 for t,k in [('Setting up a company','invest'),('Research collaboration','alliance'),('Government and institutions','general'),('Investment','invest')]:
     h_help=h_help.replace(f'data-topic="{t}"',f'data-type="{k}"')
 h_cta=cta2('Ready to build with CADA?','Talk to the investment desk about space, incentives and timelines.')
-LEADERS=[('Co-Founder and Chairman of the Board','Ampa Palaniappan','Chairs the board and sets the alliance’s direction.','leader-chairman.jpg?v=3'),
- ('Founder and Executive Director','Maj Gen M. Indrabalan (Retd.)','Leads day-to-day delivery of the corridor. Kargil War veteran with 37 years in the Indian Army; MBA, IIT Kharagpur.','leader-executive-director.jpg?v=4'),
- ('Co-Founder and Managing Partner','Krishna Kumar','Leads partnerships, investment and the alliance.','leader-managing-partner.jpg?v=1')]
+LEADERS=[('Co-Founder and Chairman of the Board','Ampa Palaniappan','Chairs the board and sets the alliance’s direction.','leader-chairman.jpg?v=4'),
+ ('Founder and Executive Director','Maj Gen M. Indrabalan (Retd.)','Leads day-to-day delivery of the corridor. Kargil War veteran with 37 years in the Indian Army; MBA, IIT Kharagpur.','leader-executive-director.jpg?v=5'),
+ ('Co-Founder and Managing Partner','Krishna Kumar','Leads partnerships, investment and the alliance.','leader-managing-partner.jpg?v=2')]
 leaders=''.join(f'<div class="leader reveal"><div class="ph{" has" if img else ""}">'+(f'<img src="assets/{img}" alt="{n}, {r}" loading="lazy">' if img else lead_ph)+f'</div><h3>{n}</h3><span class="role">{r}</span></div>' for r,n,d,img in LEADERS)
 h_leaders=sec('<div class="leaders">'+leaders+'</div>',eyebrow='Leadership',title='Leadership.',link='<a class="more" href="about.html#leadership">More on leadership</a>')
 home=head("CADA | Tamil Nadu's Advanced Manufacturing Ecosystem","CADA is an integrated aerospace and drone park and industry alliance at the Karaikudi airstrip in Tamil Nadu.")+'\n<body data-page="index.html">\n'+header('index.html')+'\n<main id="main">\n'+'\n'.join([h_hero,quick,domains,h_about,h_stats,eco,h_spaces,h_members,h_stories,h_help,h_cta])+'\n</main>\n'+footer(None)

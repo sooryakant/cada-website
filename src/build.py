@@ -133,8 +133,8 @@ def plan_svg():
 </svg>'''
 
 def gmap_embed():
-    return ('<iframe class="gmap" title="Google Maps: Karaikudi airstrip, Kanadukathan" '
-            'src="https://www.google.com/maps?q=10.1652,78.7942&z=15&t=h&output=embed" '
+    return ('<iframe class="gmap" title="Google Maps: CADA site, Kanadukathan" '
+            'src="https://www.google.com/maps?q=10.1600,78.7870&z=15&t=h&output=embed" '
             'loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>')
 
 def region_svg():

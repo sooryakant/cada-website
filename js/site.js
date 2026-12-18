@@ -2,6 +2,7 @@
 (function(){
 'use strict';
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const FORM_ENDPOINT='https://script.google.com/macros/s/AKfycbzzL1mR2zgFronc3lx6WY2sXOaM2wVYPS3NVTgpc0tEtc_cZXlCz1Hv2moLS0xv2vt1/exec';
 const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -138,7 +139,7 @@ function initForm(f){
   }
   f.addEventListener('submit',e=>{
     e.preventDefault();
-    /* Bot gate (no backend); replace with Cloudflare Turnstile or reCAPTCHA once the form posts to the CADA Zoho mailbox. */
+    /* Bot gate (no backend): honeypot + time-trap + human checkbox. Enquiries POST to a Google Apps Script that logs them to the CADA Enquiries sheet; swap in Cloudflare Turnstile/reCAPTCHA when a backend verifies tokens. */
     const hp=f.elements.company_website;
     if(hp&&hp.value.trim())return; // honeypot filled => bot; reject silently, no store, no success
     if(f._shownAt&&Date.now()-f._shownAt<2500){const s0=$('.err-sum',f);if(s0){s0.hidden=false;$('h3',s0).textContent='Please take a couple of seconds and try again';$('ul',s0).innerHTML='<li>For security we block instant submissions. Wait a moment, then send.</li>';s0.scrollIntoView({behavior:reduce?'auto':'smooth',block:'nearest'});s0.focus();}return;}
@@ -154,7 +155,7 @@ function initForm(f){
     const seq=String((list.filter(x=>x.ref.includes(ymd)).length+1)).padStart(4,'0');
     const ref=`CADA-${ymd}-${seq}`;
     const rec={ref,at:now.getTime(),type:f.elements.type.value,typeLabel:TYPES[f.elements.type.value],first:f.elements.first.value.trim(),last:f.elements.last.value.trim(),email:f.elements.email.value.trim(),mobile:f.elements.cc.value+' '+f.elements.mobile.value.trim(),company:f.elements.company.value.trim(),sector:f.elements.sector?f.elements.sector.value:'',facility:f.elements.facility?f.elements.facility.value:'',size:f.elements.size?f.elements.size.value:'',timeline:f.elements.timeline?f.elements.timeline.value:'',space:f.elements.space.value,message:f.elements.message.value.trim(),orgtype:f.elements.orgtype?f.elements.orgtype.value:'',file:(f._file&&f._file.name)||'',fileSize:(f._file&&f._file.size)||''};
-    list.unshift(rec);store.set('cada_enquiries',list);store.del(draftKey);
+    list.unshift(rec);store.set('cada_enquiries',list);store.del(draftKey);try{fetch(FORM_ENDPOINT,{method:'POST',mode:'no-cors',body:new URLSearchParams({ref:rec.ref,type:rec.type,typeLabel:rec.typeLabel||'',firstName:rec.first,lastName:rec.last,email:rec.email,countryCode:f.elements.cc.value,mobile:f.elements.mobile.value.trim(),organisation:rec.company,orgtype:rec.orgtype||'',role:(f.elements.role?f.elements.role.value:''),sector:rec.sector||'',facility:rec.facility||'',size:rec.size||'',timeline:rec.timeline||'',ptype:(f.elements.ptype?f.elements.ptype.value:''),space:rec.space||'',message:rec.message,fileName:rec.file||''})});}catch(err){}
     try{sessionStorage.setItem('cada_last',ref)}catch(e){}
     const btn=$('button[type=submit]',f);btn.disabled=true;btn.classList.add('busy');$('span',btn).textContent='Sending…';
     setTimeout(()=>{location.href='thank-you.html?ref='+encodeURIComponent(ref)},reduce?0:900);

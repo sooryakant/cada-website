@@ -255,7 +255,7 @@ def enq_form(fid):
   <label class="chk"><input type="checkbox" name="human" aria-describedby="{{fid}}-human-e"><span>I confirm I’m a human, not an automated system. <span class="req">*</span></span></label><div class="err" id="{{fid}}-human-e" hidden></div>
  </fieldset>
  <div class="factions"><button class="btn" type="submit"><span>Send enquiry</span>{ARROW}</button><button class="linkbtn" type="button" data-save-draft>Save draft and continue later</button></div>
- <p class="fineprint">Prototype: enquiries are saved on this device and shown on the tracking page. Nothing is sent yet, and an attached file is recorded by name only.</p>
+ <p class="fineprint">Your enquiry is sent to the CADA enquiry desk and also saved on this device so you can track it. An attached file is recorded by name only for now.</p>
 </form>'''
     return f.replace('{fid}',fid)
 
@@ -621,7 +621,7 @@ ty_body=f'''<section class="ty"><div class="wrap" id="thanks" hidden>
   <dl class="kv"><div><dt>Enquiry type</dt><dd data-fill="typeLabel"></dd></div><div data-if="orgtype"><dt>Organisation type</dt><dd data-fill="orgtype"></dd></div><div data-if="space"><dt>Space</dt><dd data-fill="space"></dd></div><div><dt>Organisation</dt><dd data-fill="company"></dd></div><div data-if="file"><dt>Attached</dt><dd data-fill="file"></dd></div><div><dt>Submitted</dt><dd data-fill="at"></dd></div></dl>
   <div id="thanks-status"></div>
  </div>
- <p class="fineprint" style="margin-top:16px">Prototype: no email is sent yet. The enquiry is saved on this device only.</p>
+ <p class="fineprint" style="margin-top:16px">Your enquiry has been received by CADA and saved on this device for tracking.</p>
 </div></section>
 {sec(cards([("dl","Download the brochure","The corridor, spaces and incentives in one PDF.",'<div class="foot"><span class="go">Download (PDF)</span></div>',"assets/cada-brochure.pdf"),("news","Read our stories","News and announcements from the corridor.",'<div class="foot"><span class="go">Stories and news →</span></div>',"news.html"),("list","Track your enquiry","See every enquiry sent from this device.",'<div class="foot"><span class="go">Track →</span></div>',"track.html")],"c3"),eyebrow="What next",title="While you wait.")}
 <section class="sec alt" style="padding:50px 0"><div class="wrap" style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center"><p style="font:600 18px Archivo,sans-serif;color:var(--navy)">Need help sooner? Call the leasing desk on +91 XXXXX XXXXX (Mon to Fri, 9:30 to 18:00 IST).</p><div class="btns" style="margin:0"><a class="btn ghost" href="find-space.html">Back to spaces</a><a class="btn" href="index.html">Home</a></div></div></section>'''

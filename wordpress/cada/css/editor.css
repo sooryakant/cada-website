@@ -1,0 +1,5 @@
+/* Editor preview only: show animated blocks and give the canvas some room. */
+html,body.mce-content-body{background:#fff}
+body.mce-content-body{padding:18px 22px;max-width:none}
+.mce-content-body .reveal{opacity:1!important;transform:none!important}
+.mce-content-body .btns{margin-top:18px}

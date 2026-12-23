@@ -1,0 +1,23 @@
+<svg viewBox="0 0 640 440" role="img" aria-label="Corridor master plan with five zones around the airstrip">
+ <rect width="640" height="440" fill="#f8f6f1"/>
+ <path d="M20 400 C140 380 260 420 380 395 S560 380 620 400" fill="none" stroke="#c9c2b4" stroke-width="10"/>
+ <path d="M20 400 C140 380 260 420 380 395 S560 380 620 400" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="10 10"/>
+ <g class="z" data-z="A"><rect x="30" y="30" width="190" height="160" rx="6" fill="#2D517F" fill-opacity=".16" stroke="#2D517F" stroke-width="2"/>
+  <g fill="#2D517F" fill-opacity=".55"><rect x="48" y="50" width="62" height="34"/><rect x="122" y="50" width="80" height="34"/><rect x="48" y="96" width="62" height="34"/><rect x="122" y="96" width="80" height="34"/><rect x="48" y="142" width="154" height="30"/></g>
+  <text x="38" y="24" font-family="Archivo,sans-serif" font-weight="700" font-size="13" fill="#2D517F">ZONE A</text></g>
+ <g class="z" data-z="B"><rect x="30" y="215" width="190" height="150" rx="6" fill="#AA382E" fill-opacity=".14" stroke="#AA382E" stroke-width="2"/>
+  <g fill="#AA382E" fill-opacity=".5"><rect x="48" y="235" width="70" height="50"/><rect x="130" y="235" width="72" height="50"/><rect x="48" y="297" width="154" height="50"/></g>
+  <text x="38" y="380" font-family="Archivo,sans-serif" font-weight="700" font-size="13" fill="#AA382E">ZONE B</text></g>
+ <g class="z" data-z="C"><rect x="245" y="30" width="220" height="335" rx="6" fill="#147A72" fill-opacity=".12" stroke="#147A72" stroke-width="2"/>
+  <rect x="345" y="45" width="22" height="300" fill="#3d4650"/><path d="M356 55v280" stroke="#fff" stroke-width="2" stroke-dasharray="12 10"/>
+  <rect x="262" y="170" width="186" height="20" fill="#3d4650"/><path d="M270 180h170" stroke="#fff" stroke-width="2" stroke-dasharray="12 10"/>
+  <g fill="#147A72" fill-opacity=".55"><path d="M262 60h66v40c0-14-14-24-33-24s-33 10-33 24z" transform="translate(0 6)"/><rect x="262" y="250" width="66" height="44"/><rect x="384" y="250" width="66" height="44"/></g>
+  <text x="253" y="24" font-family="Archivo,sans-serif" font-weight="700" font-size="13" fill="#147A72">ZONE C · AIRSTRIP</text></g>
+ <g class="z" data-z="D"><rect x="490" y="30" width="125" height="160" rx="6" fill="#b97c14" fill-opacity=".14" stroke="#b97c14" stroke-width="2"/>
+  <g fill="#b97c14" fill-opacity=".55"><circle cx="552" cy="80" r="26"/><rect x="508" y="124" width="90" height="46"/></g>
+  <text x="498" y="24" font-family="Archivo,sans-serif" font-weight="700" font-size="13" fill="#8a5a06">ZONE D</text></g>
+ <g class="z" data-z="E"><rect x="490" y="215" width="125" height="150" rx="6" fill="#6b7680" fill-opacity=".14" stroke="#6b7680" stroke-width="2"/>
+  <g fill="#6b7680" fill-opacity=".55"><rect x="508" y="235" width="90" height="44"/><rect x="508" y="291" width="40" height="54"/><rect x="558" y="291" width="40" height="54"/></g>
+  <text x="498" y="380" font-family="Archivo,sans-serif" font-weight="700" font-size="13" fill="#4e5862">ZONE E</text></g>
+ <g font-family="IBM Plex Sans,sans-serif" font-size="11" fill="#646a70"><path d="M590 405 l8 -14 l8 14 z" fill="#646a70"/><text x="594" y="422" text-anchor="middle">N</text></g>
+</svg>

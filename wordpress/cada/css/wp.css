@@ -1,0 +1,5 @@
+/* Small WordPress-only adjustments. The design itself is css/site.css. */
+.admin-bar header.top{top:32px}
+@media (max-width:782px){.admin-bar header.top{top:46px}}
+@media (max-width:600px){.admin-bar header.top{top:0}}
+.cada-extra{padding:60px 0}

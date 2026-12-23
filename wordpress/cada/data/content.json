@@ -1,0 +1,2376 @@
+{
+ "version": 1,
+ "pages": [
+  {
+   "slug": "home",
+   "name": "Home",
+   "title": "CADA | Tamil Nadu's Advanced Manufacturing Ecosystem",
+   "desc": "CADA is an integrated aerospace and drone park and industry alliance at the Karaikudi airstrip in Tamil Nadu.",
+   "order": 0,
+   "front": 1
+  },
+  {
+   "slug": "about",
+   "name": "About",
+   "title": "About CADA | Chettinad Aerospace Development Alliance",
+   "desc": "Who CADA is: the alliance, its purpose, members, roadmap and leadership.",
+   "teaser": "Who CADA is, the alliance and its leadership.",
+   "order": 1
+  },
+  {
+   "slug": "business",
+   "name": "Business",
+   "title": "Business | CADA",
+   "desc": "Why CADA: sectors, shared facilities, testing and incentives.",
+   "teaser": "Why CADA, sectors, shared facilities and testing.",
+   "order": 2
+  },
+  {
+   "slug": "find-space",
+   "name": "Spaces and land",
+   "title": "Spaces and land | CADA",
+   "desc": "Units, clean rooms, hangars and land at CADA, with the master plan and specifications.",
+   "teaser": "Units, hangars, land and the master plan.",
+   "order": 3
+  },
+  {
+   "slug": "connectivity",
+   "name": "Connectivity",
+   "title": "Connectivity | CADA",
+   "desc": "Airports, rail, port, road and digital links to the CADA corridor.",
+   "teaser": "Airports, rail, port and digital links.",
+   "order": 4
+  },
+  {
+   "slug": "sustainability",
+   "name": "Sustainability",
+   "title": "Sustainability | CADA",
+   "desc": "How the CADA corridor plans to be green: energy, water and green cover.",
+   "teaser": "How the corridor is planned to be green.",
+   "order": 5
+  },
+  {
+   "slug": "talent",
+   "name": "Talent",
+   "title": "Talent | CADA",
+   "desc": "Skills, training and careers in the CADA corridor.",
+   "teaser": "Skills, training and careers.",
+   "order": 6
+  },
+  {
+   "slug": "community",
+   "name": "Community",
+   "title": "Community | CADA",
+   "desc": "Events, local hiring and community programmes at CADA.",
+   "teaser": "Events and the people around the corridor.",
+   "order": 7
+  },
+  {
+   "slug": "news",
+   "name": "News and stories",
+   "title": "News and stories | CADA",
+   "desc": "Announcements, coverage and stories from CADA.",
+   "teaser": "The latest from CADA.",
+   "order": 8
+  },
+  {
+   "slug": "contact",
+   "name": "Contact",
+   "title": "Contact | CADA",
+   "desc": "Contact CADA: enquiry form, email and address.",
+   "teaser": "Every way to reach the alliance.",
+   "order": 9
+  },
+  {
+   "slug": "thank-you",
+   "name": "Enquiry received",
+   "title": "Enquiry received | CADA",
+   "desc": "Your CADA enquiry has been received.",
+   "teaser": "",
+   "order": 0
+  },
+  {
+   "slug": "track",
+   "name": "Track an enquiry",
+   "title": "Track an enquiry | CADA",
+   "desc": "Check the status of an enquiry sent to CADA.",
+   "teaser": "",
+   "order": 0
+  }
+ ],
+ "sections": [
+  {
+   "layout": "hero",
+   "cls": "",
+   "crumb": "",
+   "image": "hero.jpg",
+   "alt": "Aerial view of an industrial corridor",
+   "title": "Building India's next <span>aerospace and drone corridor</span> in Tamil&nbsp;Nadu.",
+   "lead": "An integrated industrial park at the Karaikudi airstrip, for air, land, sea and space.",
+   "body": "<div class=\"btns\"><a class=\"btn light\" href=\"/business/\">Explore investment</a><a class=\"btn line-light\" href=\"/find-space/\">Find space</a></div>",
+   "page": "home",
+   "order": 10
+  },
+  {
+   "layout": "bare",
+   "body": "[cada_quick]",
+   "name": "Quick links",
+   "page": "home",
+   "order": 20
+  },
+  {
+   "layout": "domains",
+   "id": "domains",
+   "title": "Four domains of autonomy.",
+   "body": "<p class=\"note\">A statement of vision. Not a claim of current certification or operational capability.</p>",
+   "page": "home",
+   "order": 30
+  },
+  {
+   "layout": "connect",
+   "id": "about",
+   "image": "airstrip.jpg",
+   "alt": "",
+   "title": "Everything you need, in one place.",
+   "lead": "One site where an idea can travel from the drawing board to the runway.",
+   "body": "<a class=\"more\" href=\"/about/\">About the alliance</a>",
+   "page": "home",
+   "order": 40
+  },
+  {
+   "layout": "section",
+   "body": "[cada_stats group=\"home\"]",
+   "id": "",
+   "cls": "alt",
+   "eyebrow": "",
+   "title": "The numbers.",
+   "lead": "Targets at full build-out.",
+   "page": "home",
+   "order": 50,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "ecosystem",
+   "id": "ecosystem",
+   "title": "Access to the best minds and institutions.",
+   "lead": "Four communities. One corridor. Every stage from first design to full-scale production, in one place.",
+   "page": "home",
+   "order": 60
+  },
+  {
+   "layout": "media",
+   "body": "<h2>Units, hangars and land, under development.</h2><p class=\"lead\">Six types of space are planned across five zones, from precision units to serviced land beside the runway.</p><div class=\"btns\"><a class=\"btn\" href=\"/find-space/\">See planned spaces</a><a class=\"btn ghost\" href=\"/find-space/#plan\">See the master plan</a></div>",
+   "id": "",
+   "cls": "alt spaces-intro",
+   "eyebrow": "",
+   "title": "Our spaces.",
+   "lead": "",
+   "page": "home",
+   "order": 70,
+   "link_text": "",
+   "link_url": "",
+   "link_style": "",
+   "image": "hero-find-space.jpg",
+   "alt": "Modern industrial buildings from above",
+   "flip": 1,
+   "badge_big": "200 acres",
+   "badge_small": "Planned corridor"
+  },
+  {
+   "layout": "section",
+   "body": "[cada_partners limit=\"6\" filters=\"0\"]",
+   "id": "",
+   "cls": "",
+   "eyebrow": "",
+   "title": "Our partners.",
+   "lead": "Government, industry, research and investment partners building the corridor together.",
+   "page": "home",
+   "order": 80,
+   "link_text": "See all partners",
+   "link_url": "/about/#members",
+   "link_style": "more"
+  },
+  {
+   "layout": "section",
+   "body": "[cada_stories kind=\"news\" limit=\"3\"]",
+   "id": "",
+   "cls": "alt",
+   "eyebrow": "",
+   "title": "Latest from CADA.",
+   "lead": "",
+   "page": "home",
+   "order": 90,
+   "link_text": "View all",
+   "link_url": "/news/",
+   "link_style": "more"
+  },
+  {
+   "layout": "help",
+   "id": "help",
+   "title": "Get help",
+   "lead": "Tell us who you are and we'll point you to the right person.",
+   "body": "<div class=\"eyebrow\">Already enquired?</div><h3 style=\"font-size:24px\">Track your enquiry</h3><p style=\"color:var(--grey);margin:8px 0 18px\">Every enquiry gets a reference number. See where yours stands.</p><a class=\"btn ghost\" href=\"/track/\">Track an enquiry</a><hr style=\"border:0;border-top:1px solid var(--line);margin:26px 0\"><h3 style=\"font-size:20px\">Prefer to talk?</h3><p style=\"color:var(--grey);margin-top:6px\">See our address and how to reach us.</p><a class=\"more\" href=\"/contact/\">Contact CADA</a>",
+   "page": "home",
+   "order": 100
+  },
+  {
+   "layout": "cta",
+   "title": "Ready to build with CADA?",
+   "lead": "Talk to our team about space, incentives and timelines.",
+   "link_text": "Enquire now",
+   "etype": "",
+   "link_url": "",
+   "brochure": 1,
+   "page": "home",
+   "order": 110
+  },
+  {
+   "layout": "hero",
+   "title": "An alliance to transform India’s aerospace and drone landscape.",
+   "lead": "Brought together by experts in aerospace and drone, real estate and finance.",
+   "image": "hero-about.jpg",
+   "alt": "Industrial corridor among trees, seen from above",
+   "crumb": "About",
+   "cls": "page",
+   "body": "",
+   "page": "about",
+   "order": 10
+  },
+  {
+   "layout": "section",
+   "body": "<ul class=\"ticks\"><li>Plan the corridor and its five zones</li><li>Build shared facilities and the test airstrip</li><li>Bring members, suppliers and skills partners together</li></ul><div style=\"margin-top:44px\">[cada_pillars]</div>",
+   "id": "who",
+   "cls": "",
+   "eyebrow": "Who we are",
+   "title": "The whole value chain.",
+   "lead": "CADA is an alliance of industry, research and government building an aerospace and drone corridor in Tamil Nadu. It plans the land, builds the shared infrastructure and brings the partners together, so companies can set up and scale faster.",
+   "page": "about",
+   "order": 20,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "section",
+   "body": "[cada_cards set=\"purpose\" cols=\"c3\" hover=\"0\"]",
+   "id": "purpose",
+   "cls": "alt",
+   "eyebrow": "Purpose",
+   "title": "Purpose-built for sovereign scale.",
+   "lead": "",
+   "page": "about",
+   "order": 30,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "section",
+   "body": "[cada_partners]",
+   "id": "members",
+   "cls": "",
+   "eyebrow": "Our partners",
+   "title": "Our partners.",
+   "lead": "",
+   "page": "about",
+   "order": 40,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "section",
+   "body": "[cada_roadmap]",
+   "id": "roadmap",
+   "cls": "alt",
+   "eyebrow": "Roadmap",
+   "title": "Alliance roadmap.",
+   "lead": "Milestones from charter to full build-out.",
+   "page": "about",
+   "order": 50,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "section",
+   "body": "[cada_leaders]<div class=\"gov\">[cada_cards set=\"governance\" cols=\"c2\" hover=\"0\"]</div>",
+   "id": "leadership",
+   "cls": "",
+   "eyebrow": "Leadership",
+   "title": "Leadership.",
+   "lead": "",
+   "page": "about",
+   "order": 60,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "cta",
+   "title": "Partner with CADA.",
+   "lead": "Join the alliance as a member, technology partner or research partner.",
+   "link_text": "Become a partner",
+   "etype": "alliance",
+   "link_url": "",
+   "brochure": 1,
+   "page": "about",
+   "order": 70
+  },
+  {
+   "layout": "hero",
+   "title": "Everything your company needs to grow, in one place.",
+   "lead": "Space, shared facilities, testing and support, from your first unit to full-scale production.",
+   "image": "hero-business.jpg",
+   "alt": "Dense industrial park with hills behind",
+   "crumb": "Business",
+   "cls": "page",
+   "body": "<div class=\"btns\"><a class=\"btn light\" href=\"/contact/\" data-enquire data-type=\"invest\">Enquire now</a><a class=\"btn line-light\" href=\"#brochure\" download>[cada_icon name=\"dl\" class=\"ico\"] Download brochure</a></div>",
+   "page": "business",
+   "order": 10
+  },
+  {
+   "layout": "section",
+   "body": "[cada_cards set=\"why\" cols=\"c3\" hover=\"0\"]",
+   "id": "why",
+   "cls": "",
+   "eyebrow": "Why CADA",
+   "title": "Why aerospace and drone companies choose CADA.",
+   "lead": "",
+   "page": "business",
+   "order": 20,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "section",
+   "body": "[cada_cards set=\"stages\" hover=\"0\"]",
+   "id": "stages",
+   "cls": "alt",
+   "eyebrow": "One site, every stage",
+   "title": "From a drawing to an inducted capability, on one site.",
+   "lead": "The seven stages that stand between an unmanned system and a fielded capability.",
+   "page": "business",
+   "order": 30,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "section",
+   "body": "[cada_cards set=\"sectors\"]",
+   "id": "sectors",
+   "cls": "alt",
+   "eyebrow": "Sectors",
+   "title": "Sectors we serve.",
+   "lead": "",
+   "page": "business",
+   "order": 40,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "section",
+   "body": "[cada_cards set=\"facilities\" cols=\"c3\"]",
+   "id": "facilities",
+   "cls": "",
+   "eyebrow": "Shared facilities",
+   "title": "Shared facilities and services.",
+   "lead": "Built once, used by every tenant.",
+   "page": "business",
+   "order": 50,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "media",
+   "body": "<div class=\"eyebrow\">Test and certify</div><h2>Test, prove, certify.</h2><p class=\"lead\">Under the TIDCO MoU, the corridor is planned around an integrated testing, trials and certification architecture, with a Common Facility Centre, telemetry and validation, extending to BVLOS where the authorities permit.</p><a class=\"btn\" href=\"/contact/\" data-enquire data-type=\"invest\">Plan a test campaign</a>",
+   "id": "testing",
+   "cls": "",
+   "eyebrow": "",
+   "title": "",
+   "lead": "",
+   "page": "business",
+   "order": 60,
+   "link_text": "",
+   "link_url": "",
+   "link_style": "",
+   "image": "airstrip.jpg",
+   "alt": "Runway through open country",
+   "flip": 0
+  },
+  {
+   "layout": "bare",
+   "body": "<section class=\"sec alt\" style=\"padding:56px 0\"><div class=\"wrap\" style=\"display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap\"><div><div class=\"eyebrow\">Now open</div><h2 style=\"font-size:clamp(24px,2.6vw,34px)\">Expressions of interest for Phase 1.</h2><p style=\"color:var(--grey);margin-top:6px\">Lock in early access to Phase 1 units, hangars and land.</p></div><div class=\"btns\" style=\"margin:0\"><a class=\"btn\" href=\"/contact/\" data-enquire data-type=\"invest\">Express interest</a><a class=\"btn ghost\" href=\"/find-space/\">View spaces</a></div></div></section>",
+   "page": "business",
+   "order": 70
+  },
+  {
+   "layout": "section",
+   "body": "[cada_cards set=\"incentives\" cols=\"c3\" hover=\"0\"]",
+   "id": "incentives",
+   "cls": "",
+   "eyebrow": "Support",
+   "title": "Support and incentives.",
+   "lead": "",
+   "page": "business",
+   "order": 80,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "cta",
+   "title": "Planning a facility?",
+   "lead": "Our team can walk you through space, incentives and timelines.",
+   "link_text": "Enquire now",
+   "etype": "",
+   "link_url": "",
+   "brochure": 1,
+   "page": "business",
+   "order": 90
+  },
+  {
+   "layout": "hero",
+   "title": "Find the right space for your startup.",
+   "lead": "Six types of space across five zones, from precision units to serviced land.",
+   "image": "hero-find-space.jpg",
+   "alt": "Modern industrial building complex from above",
+   "crumb": "Spaces and land",
+   "cls": "page",
+   "body": "",
+   "page": "find-space",
+   "order": 10
+  },
+  {
+   "layout": "section",
+   "body": "[cada_cards set=\"space-summary\" style=\"summary\"]",
+   "id": "summary",
+   "cls": "",
+   "eyebrow": "",
+   "title": "",
+   "lead": "",
+   "page": "find-space",
+   "order": 20,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "section",
+   "body": "[cada_spaces]",
+   "id": "listings",
+   "cls": "alt",
+   "eyebrow": "In development",
+   "title": "Spaces in development.",
+   "lead": "Filter by type. Every listing can be enquired about directly.",
+   "page": "find-space",
+   "order": 30,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "section",
+   "body": "[cada_plan]",
+   "id": "plan",
+   "cls": "",
+   "eyebrow": "Master plan",
+   "title": "Campus zoning and master plan.",
+   "lead": "Five zones around the airstrip, each for a different part of the value chain.",
+   "page": "find-space",
+   "order": 40,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "section",
+   "body": "[cada_cards set=\"process\" style=\"process\"]",
+   "id": "process",
+   "cls": "",
+   "eyebrow": "Process",
+   "title": "How to secure space at CADA.",
+   "lead": "",
+   "page": "find-space",
+   "order": 50,
+   "link_text": "Book a site visit",
+   "link_url": "/contact/",
+   "link_style": "enquire-invest"
+  },
+  {
+   "layout": "section",
+   "body": "[cada_faq group=\"spaces\"]",
+   "id": "faq",
+   "cls": "alt",
+   "eyebrow": "Questions",
+   "title": "Frequently asked questions.",
+   "lead": "",
+   "page": "find-space",
+   "order": 60,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "cta",
+   "title": "Want a closer look at the plans?",
+   "lead": "Book a site visit or request detailed floor plans and specifications.",
+   "link_text": "Enquire now",
+   "etype": "",
+   "link_url": "",
+   "brochure": 1,
+   "page": "find-space",
+   "order": 70
+  },
+  {
+   "layout": "hero",
+   "title": "Connected to the world’s supply chains.",
+   "lead": "Airports, rail, port and digital links to the corridor.",
+   "image": "hero-connectivity.jpg",
+   "alt": "Logistics park beside a highway",
+   "crumb": "Connectivity",
+   "cls": "page",
+   "body": "",
+   "page": "connectivity",
+   "order": 10
+  },
+  {
+   "layout": "section",
+   "body": "<div class=\"visit\"><div>[cada_cards set=\"connectivity\" cols=\"c2\" hover=\"0\"]</div><div class=\"map2 reveal\">[cada_map]</div></div>",
+   "id": "",
+   "cls": "",
+   "eyebrow": "Getting here",
+   "title": "How the corridor connects.",
+   "lead": "Distances are approximate.",
+   "page": "connectivity",
+   "order": 20,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "section",
+   "body": "[cada_cards set=\"utilities\" hover=\"0\"]",
+   "id": "",
+   "cls": "alt",
+   "eyebrow": "Utilities",
+   "title": "Infrastructure inside the corridor.",
+   "lead": "",
+   "page": "connectivity",
+   "order": 30,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "cta",
+   "title": "Questions about logistics?",
+   "lead": "Talk to us about freight, utilities and getting your team here.",
+   "link_text": "Enquire now",
+   "etype": "",
+   "link_url": "",
+   "brochure": 1,
+   "page": "connectivity",
+   "order": 40
+  },
+  {
+   "layout": "hero",
+   "title": "A corridor planned to be green from the start.",
+   "lead": "Clean power, water reuse and green cover, built into the master plan.",
+   "image": "hero-sustainability.jpg",
+   "alt": "Industrial buildings with solar panels on the roofs",
+   "crumb": "Sustainability",
+   "cls": "page",
+   "body": "",
+   "page": "sustainability",
+   "order": 10
+  },
+  {
+   "layout": "section",
+   "body": "[cada_stats group=\"sustainability\" class=\"s4\"]",
+   "id": "",
+   "cls": "",
+   "eyebrow": "Targets",
+   "title": "Sustainability targets.",
+   "lead": "",
+   "page": "sustainability",
+   "order": 20,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "section",
+   "body": "[cada_cards set=\"sustainability\" cols=\"c3\" hover=\"0\"]",
+   "id": "",
+   "cls": "alt",
+   "eyebrow": "How",
+   "title": "How the corridor stays green.",
+   "lead": "",
+   "page": "sustainability",
+   "order": 30,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "cta",
+   "title": "Have a sustainability solution?",
+   "lead": "Partner with CADA on clean energy, water or materials.",
+   "link_text": "Enquire now",
+   "etype": "",
+   "link_url": "",
+   "brochure": 1,
+   "page": "sustainability",
+   "order": 40
+  },
+  {
+   "layout": "hero",
+   "title": "Talent from Tamil Nadu’s engineering heartland.",
+   "lead": "Skills, training and careers for the people who will build the corridor.",
+   "image": "hero-talent.jpg",
+   "alt": "Engineer working at a test bench in a lab",
+   "crumb": "Talent",
+   "cls": "page",
+   "body": "",
+   "page": "talent",
+   "order": 10
+  },
+  {
+   "layout": "section",
+   "body": "[cada_stats group=\"talent\" class=\"s3\"]",
+   "id": "",
+   "cls": "",
+   "eyebrow": "Talent at a glance",
+   "title": "Building the workforce.",
+   "lead": "",
+   "page": "talent",
+   "order": 20,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "section",
+   "body": "[cada_cards set=\"skills\" hover=\"0\"]",
+   "id": "",
+   "cls": "alt",
+   "eyebrow": "Programmes",
+   "title": "Skills programmes.",
+   "lead": "",
+   "page": "talent",
+   "order": 30,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "media",
+   "body": "<div class=\"eyebrow\">Careers</div><h2>Build your career at the corridor.</h2><p class=\"lead\">Jobs across manufacturing, engineering, testing and operations, with alliance member companies in the corridor.</p><a class=\"btn\" href=\"/contact/\" data-enquire data-type=\"general\">Register your interest</a>",
+   "id": "",
+   "cls": "",
+   "eyebrow": "",
+   "title": "",
+   "lead": "",
+   "page": "talent",
+   "order": 40,
+   "link_text": "",
+   "link_url": "",
+   "link_style": "",
+   "image": "b-research.jpg",
+   "alt": "Scientist at a microscope",
+   "flip": 0
+  },
+  {
+   "layout": "cta",
+   "title": "Want to partner on skills?",
+   "lead": "Universities, colleges and training providers: work with CADA.",
+   "link_text": "Enquire now",
+   "etype": "",
+   "link_url": "",
+   "brochure": 1,
+   "page": "talent",
+   "order": 50
+  },
+  {
+   "layout": "hero",
+   "title": "Rooted in Karaikudi, built for tomorrow.",
+   "lead": "A corridor that works for the people who work in it, and for the towns around it.",
+   "image": "hero-community.jpg",
+   "alt": "Audience at an industry event",
+   "crumb": "Community",
+   "cls": "page",
+   "body": "",
+   "page": "community",
+   "order": 10
+  },
+  {
+   "layout": "section",
+   "body": "[cada_cards set=\"events\" style=\"event\" cols=\"c3\"]",
+   "id": "",
+   "cls": "",
+   "eyebrow": "Events",
+   "title": "Upcoming events.",
+   "lead": "",
+   "page": "community",
+   "order": 20,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "section",
+   "body": "[cada_cards set=\"community\" hover=\"0\"]",
+   "id": "",
+   "cls": "alt",
+   "eyebrow": "Commitments",
+   "title": "Our commitments to the community.",
+   "lead": "",
+   "page": "community",
+   "order": 30,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "cta",
+   "title": "Want to get involved?",
+   "lead": "Host an event, run a programme or partner with CADA locally.",
+   "link_text": "Enquire now",
+   "etype": "",
+   "link_url": "",
+   "brochure": 1,
+   "page": "community",
+   "order": 40
+  },
+  {
+   "layout": "hero",
+   "title": "Stories and news.",
+   "lead": "Announcements, coverage and stories from the corridor.",
+   "image": "hero-news.jpg",
+   "alt": "Team meeting in a modern office",
+   "crumb": "News and stories",
+   "cls": "page",
+   "body": "",
+   "page": "news",
+   "order": 10
+  },
+  {
+   "layout": "section",
+   "body": "[cada_news]",
+   "id": "",
+   "cls": "",
+   "eyebrow": "",
+   "title": "",
+   "lead": "",
+   "page": "news",
+   "order": 20,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "cta",
+   "title": "Media enquiry?",
+   "lead": "Get in touch for interviews, images and press kits.",
+   "link_text": "Contact us",
+   "etype": "",
+   "link_url": "/contact/",
+   "brochure": 0,
+   "page": "news",
+   "order": 30
+  },
+  {
+   "layout": "hero",
+   "title": "Let’s build together.",
+   "lead": "Whether you’re exploring a facility, a partnership or have a general question, send us a note and we’ll get back to you.",
+   "image": "hero-invest.jpg",
+   "alt": "Rows of industrial buildings under a misty sky",
+   "crumb": "Contact",
+   "cls": "page",
+   "body": "",
+   "page": "contact",
+   "order": 10
+  },
+  {
+   "layout": "section",
+   "body": "<div class=\"inline-form reveal\">[cada_enquiry_form id=\"contact-form\"]</div>",
+   "id": "form",
+   "cls": "alt",
+   "eyebrow": "Get in touch",
+   "title": "Send an enquiry.",
+   "lead": "Any organisation can reach us. Share your requirement, attach your details, or both. Every enquiry gets a reference number you can track.",
+   "page": "contact",
+   "order": 20,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "section",
+   "body": "<div class=\"visit\"><div><div class=\"addr reveal\"><h3>Email</h3><p>[cada_email link=\"1\"]</p></div><div class=\"addr reveal\"><h3>Registered office</h3><p>Chettinad Aerospace Development Alliance<br>[Address to be confirmed]<br>Tamil Nadu, India</p></div><div class=\"addr reveal\"><h3>Corridor site office</h3><p>Karaikudi airstrip, Kanadukathan<br>Sivaganga district, Tamil Nadu</p><ul class=\"dist\"><li><span>Madurai Airport</span><b>about 105 km</b></li><li><span>Tiruchirappalli International Airport</span><b>about 85 km</b></li><li><span>Karaikudi Junction</span><b>about 14 km</b></li></ul><a class=\"more\" href=\"https://www.google.com/maps/search/?api=1&query=Chettinad+Airport+Kanadukathan\" target=\"_blank\" rel=\"noopener\">Open in Google Maps</a></div></div><div class=\"map2 reveal\">[cada_map]</div></div>",
+   "id": "visit",
+   "cls": "",
+   "eyebrow": "Visit",
+   "title": "Visit us.",
+   "lead": "",
+   "page": "contact",
+   "order": 30,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "section",
+   "body": "[cada_faq group=\"contact\"]",
+   "id": "",
+   "cls": "alt",
+   "eyebrow": "Questions",
+   "title": "Frequently asked questions.",
+   "lead": "",
+   "page": "contact",
+   "order": 40,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "cta",
+   "title": "Reserve a briefing slot.",
+   "lead": "Our team can walk you through the corridor, the spaces and the timelines.",
+   "link_text": "Enquire now",
+   "etype": "",
+   "link_url": "",
+   "brochure": 1,
+   "page": "contact",
+   "order": 50
+  },
+  {
+   "layout": "bare",
+   "body": "[cada_thanks]",
+   "page": "thank-you",
+   "order": 10
+  },
+  {
+   "layout": "section",
+   "body": "[cada_cards set=\"thanks-next\" cols=\"c3\"]",
+   "id": "",
+   "cls": "",
+   "eyebrow": "What next",
+   "title": "While you wait.",
+   "lead": "",
+   "page": "thank-you",
+   "order": 20,
+   "link_text": "",
+   "link_url": "",
+   "link_style": ""
+  },
+  {
+   "layout": "bare",
+   "body": "<section class=\"sec alt\" style=\"padding:50px 0\"><div class=\"wrap\" style=\"display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center\"><p style=\"font:600 18px Archivo,sans-serif;color:var(--navy)\">Need help sooner? Email [cada_email] and we’ll get back to you.</p><div class=\"btns\" style=\"margin:0\"><a class=\"btn ghost\" href=\"/find-space/\">Back to spaces</a><a class=\"btn\" href=\"/\">Home</a></div></div></section>",
+   "page": "thank-you",
+   "order": 30
+  },
+  {
+   "layout": "bare",
+   "body": "[cada_track]",
+   "page": "track",
+   "order": 10
+  }
+ ],
+ "cards": [
+  {
+   "set": "sectors",
+   "title": "Aerostructures and components",
+   "text": "Fuselage sections, wing parts and precision machined components.",
+   "icon": "wing",
+   "href": "",
+   "feature": 0,
+   "foot": "Typical space: <b>Ready-built units</b>",
+   "order": 10
+  },
+  {
+   "set": "sectors",
+   "title": "Propulsion and engine parts",
+   "text": "Engine components, castings, forgings and special processes.",
+   "icon": "engine",
+   "href": "",
+   "feature": 0,
+   "foot": "Typical space: <b>Ready-built units, land</b>",
+   "order": 20
+  },
+  {
+   "set": "sectors",
+   "title": "Avionics and electronics",
+   "text": "Flight systems, sensors, harnesses and electronic assemblies.",
+   "icon": "chip",
+   "href": "",
+   "feature": 0,
+   "foot": "Typical space: <b>Clean-room bays</b>",
+   "order": 30
+  },
+  {
+   "set": "sectors",
+   "title": "MRO and overhaul",
+   "text": "Maintenance, repair and overhaul for aircraft and drones.",
+   "icon": "wrench",
+   "href": "",
+   "feature": 0,
+   "foot": "Typical space: <b>Hangars</b>",
+   "order": 40
+  },
+  {
+   "set": "sectors",
+   "title": "Drones and unmanned systems",
+   "text": "Design, assembly and flight testing of unmanned aircraft.",
+   "icon": "drone",
+   "href": "",
+   "feature": 0,
+   "foot": "Typical space: <b>Hangars, airstrip access</b>",
+   "order": 50
+  },
+  {
+   "set": "sectors",
+   "title": "Space tech and payloads",
+   "text": "Satellite subsystems, payloads and ground equipment.",
+   "icon": "sat",
+   "href": "",
+   "feature": 0,
+   "foot": "Typical space: <b>Clean-room bays</b>",
+   "order": 60
+  },
+  {
+   "set": "sectors",
+   "title": "Testing and certification",
+   "text": "Test, inspection and certification support for every sector.",
+   "icon": "check",
+   "href": "",
+   "feature": 0,
+   "foot": "Typical space: <b>Shared facilities</b>",
+   "order": 70
+  },
+  {
+   "set": "purpose",
+   "title": "Vision",
+   "text": "Tamil Nadu as a home for advanced aerospace, drone and autonomous systems, across air, land, sea and space.",
+   "icon": "eye",
+   "href": "",
+   "feature": 1,
+   "order": 10
+  },
+  {
+   "set": "purpose",
+   "title": "Mission",
+   "text": "Give companies everything they need in one corridor, and grow the skills to match.",
+   "icon": "arrow",
+   "href": "",
+   "feature": 0,
+   "order": 20
+  },
+  {
+   "set": "purpose",
+   "title": "How we work",
+   "text": "Open to every partner, fair to every tenant, and built to the standards global programmes expect.",
+   "icon": "handshake",
+   "href": "",
+   "feature": 0,
+   "order": 30
+  },
+  {
+   "set": "governance",
+   "title": "Board of directors",
+   "text": "Further board members to be announced.",
+   "icon": "people",
+   "href": "",
+   "feature": 0,
+   "order": 10
+  },
+  {
+   "set": "governance",
+   "title": "Advisory council",
+   "text": "Industry and academic advisers to be announced.",
+   "icon": "doc",
+   "href": "",
+   "feature": 0,
+   "order": 20
+  },
+  {
+   "set": "stages",
+   "title": "Fly",
+   "text": "Runway access for ground runs, taxi trials and flight testing.",
+   "icon": "wing",
+   "href": "",
+   "feature": 0,
+   "order": 10
+  },
+  {
+   "set": "stages",
+   "title": "Trial",
+   "text": "Acceptance trials, demonstrations and user trials on the same site.",
+   "icon": "check",
+   "href": "",
+   "feature": 0,
+   "order": 20
+  },
+  {
+   "set": "stages",
+   "title": "Test",
+   "text": "Integrated testing and certification, a Common Facility Centre and telemetry, extending to BVLOS.",
+   "icon": "flask",
+   "href": "",
+   "feature": 0,
+   "order": 30
+  },
+  {
+   "set": "stages",
+   "title": "Train",
+   "text": "An advanced training platform (AMTA) for aerospace, unmanned systems and MRO.",
+   "icon": "cap",
+   "href": "",
+   "feature": 0,
+   "order": 40
+  },
+  {
+   "set": "stages",
+   "title": "Certify",
+   "text": "Certification-support infrastructure on site, with TIDCO facilitating approvals.",
+   "icon": "shield",
+   "href": "",
+   "feature": 0,
+   "order": 50
+  },
+  {
+   "set": "stages",
+   "title": "Manufacture",
+   "text": "Manufacturing, assembly and system integration, from avionics to propulsion.",
+   "icon": "build",
+   "href": "",
+   "feature": 0,
+   "order": 60
+  },
+  {
+   "set": "stages",
+   "title": "Maintain",
+   "text": "MRO, hangars and final assembly and integration.",
+   "icon": "wrench",
+   "href": "",
+   "feature": 0,
+   "order": 70
+  },
+  {
+   "set": "why",
+   "title": "Built to specification",
+   "text": "Units, clean rooms and hangars designed for precision work.",
+   "icon": "build",
+   "href": "",
+   "feature": 0,
+   "order": 10
+  },
+  {
+   "set": "why",
+   "title": "Faster set-up",
+   "text": "Ready-built units and single-window help, from enquiry to move-in.",
+   "icon": "clock",
+   "href": "",
+   "feature": 0,
+   "order": 20
+  },
+  {
+   "set": "why",
+   "title": "Shared facilities",
+   "text": "Labs, tool rooms and warehousing you don’t have to build yourself.",
+   "icon": "share",
+   "href": "",
+   "feature": 0,
+   "order": 30
+  },
+  {
+   "set": "why",
+   "title": "Certification support",
+   "text": "Help preparing for Indian and international approvals.",
+   "icon": "check",
+   "href": "",
+   "feature": 0,
+   "order": 40
+  },
+  {
+   "set": "why",
+   "title": "Supply chain on site",
+   "text": "Suppliers and integrators in the same corridor.",
+   "icon": "box",
+   "href": "",
+   "feature": 0,
+   "order": 50
+  },
+  {
+   "set": "why",
+   "title": "Cost-competitive location",
+   "text": "Competitive land and lease rates in Tamil Nadu.",
+   "icon": "coin",
+   "href": "",
+   "feature": 0,
+   "order": 60
+  },
+  {
+   "set": "facilities",
+   "title": "NDT and inspection lab",
+   "text": "Non-destructive testing for parts and assemblies.",
+   "icon": "flask",
+   "href": "",
+   "feature": 0,
+   "tagc": "amber",
+   "tag": "Phase 1",
+   "go": "Enquire",
+   "order": 10
+  },
+  {
+   "set": "facilities",
+   "title": "Metrology and calibration",
+   "text": "Precision measurement and calibration services.",
+   "icon": "ruler",
+   "href": "",
+   "feature": 0,
+   "tagc": "amber",
+   "tag": "Phase 1",
+   "go": "Enquire",
+   "order": 20
+  },
+  {
+   "set": "facilities",
+   "title": "Test and certification cell",
+   "text": "Support for test plans and approvals.",
+   "icon": "check",
+   "href": "",
+   "feature": 0,
+   "tagc": "amber",
+   "tag": "Phase 1",
+   "go": "Enquire",
+   "order": 30
+  },
+  {
+   "set": "facilities",
+   "title": "Tool room and prototyping",
+   "text": "Shared machines for prototypes and short runs.",
+   "icon": "tools",
+   "href": "",
+   "feature": 0,
+   "tagc": "amber",
+   "tag": "Phase 1",
+   "go": "Enquire",
+   "order": 40
+  },
+  {
+   "set": "facilities",
+   "title": "Heat treatment and finishing",
+   "text": "Common special-process facilities.",
+   "icon": "flame",
+   "href": "",
+   "feature": 0,
+   "tagc": "red",
+   "tag": "Phase 2",
+   "go": "Enquire",
+   "order": 50
+  },
+  {
+   "set": "facilities",
+   "title": "Secure bonded warehouse",
+   "text": "Bonded storage for imported parts and materials.",
+   "icon": "lock",
+   "href": "",
+   "feature": 0,
+   "tagc": "red",
+   "tag": "Phase 2",
+   "go": "Enquire",
+   "order": 60
+  },
+  {
+   "set": "incentives",
+   "title": "Investment facilitation",
+   "text": "A single point of contact for approvals, land and utilities.",
+   "icon": "handshake",
+   "href": "",
+   "feature": 0,
+   "order": 10
+  },
+  {
+   "set": "incentives",
+   "title": "Policy support",
+   "text": "Guidance on state and central policies.",
+   "icon": "doc",
+   "href": "",
+   "feature": 0,
+   "order": 20
+  },
+  {
+   "set": "incentives",
+   "title": "Early-tenant benefits",
+   "text": "Preferential rates and terms for Phase 1 tenants.",
+   "icon": "coin",
+   "href": "",
+   "feature": 1,
+   "order": 30
+  },
+  {
+   "set": "connectivity",
+   "title": "Karaikudi Junction",
+   "text": "About 14 km. The nearest major railway station, on the line to Tiruchirappalli and Chennai.",
+   "icon": "rail",
+   "href": "",
+   "feature": 0,
+   "order": 10
+  },
+  {
+   "set": "connectivity",
+   "title": "Tiruchirappalli International Airport",
+   "text": "About 85 km by road. International connections.",
+   "icon": "plane",
+   "href": "",
+   "feature": 0,
+   "order": 20
+  },
+  {
+   "set": "connectivity",
+   "title": "Madurai Airport",
+   "text": "About 105 km by road. Domestic and international flights.",
+   "icon": "plane",
+   "href": "",
+   "feature": 0,
+   "order": 30
+  },
+  {
+   "set": "connectivity",
+   "title": "V.O. Chidambaranar Port, Thoothukudi",
+   "text": "About 215 km by road. Container and bulk cargo.",
+   "icon": "ship",
+   "href": "",
+   "feature": 0,
+   "order": 40
+  },
+  {
+   "set": "connectivity",
+   "title": "State and national highways",
+   "text": "Road links to Madurai, Tiruchirappalli and the coast.",
+   "icon": "road",
+   "href": "",
+   "feature": 0,
+   "order": 50
+  },
+  {
+   "set": "connectivity",
+   "title": "Digital",
+   "text": "Fibre and 5G-ready infrastructure across the corridor.",
+   "icon": "wifi",
+   "href": "",
+   "feature": 0,
+   "order": 60
+  },
+  {
+   "set": "utilities",
+   "title": "Power",
+   "text": "Dedicated substation with redundant feeds.",
+   "icon": "bolt",
+   "href": "",
+   "feature": 0,
+   "order": 10
+  },
+  {
+   "set": "utilities",
+   "title": "Water",
+   "text": "Assured supply with treatment and reuse.",
+   "icon": "drop",
+   "href": "",
+   "feature": 0,
+   "order": 20
+  },
+  {
+   "set": "utilities",
+   "title": "Fibre",
+   "text": "Fibre to every plot and building.",
+   "icon": "wifi",
+   "href": "",
+   "feature": 0,
+   "order": 30
+  },
+  {
+   "set": "utilities",
+   "title": "Logistics",
+   "text": "Bonded warehousing and freight services on site.",
+   "icon": "box",
+   "href": "",
+   "feature": 0,
+   "order": 40
+  },
+  {
+   "set": "sustainability",
+   "title": "Clean energy",
+   "text": "Rooftop solar and renewable power purchase.",
+   "icon": "sun",
+   "href": "",
+   "feature": 0,
+   "order": 10
+  },
+  {
+   "set": "sustainability",
+   "title": "Water",
+   "text": "Rainwater harvesting, treatment and reuse.",
+   "icon": "drop",
+   "href": "",
+   "feature": 0,
+   "order": 20
+  },
+  {
+   "set": "sustainability",
+   "title": "Green buildings",
+   "text": "Energy-efficient, green-rated buildings.",
+   "icon": "leaf",
+   "href": "",
+   "feature": 0,
+   "order": 30
+  },
+  {
+   "set": "sustainability",
+   "title": "Green cover",
+   "text": "Parks, buffers and planting across the corridor.",
+   "icon": "tree",
+   "href": "",
+   "feature": 0,
+   "order": 40
+  },
+  {
+   "set": "sustainability",
+   "title": "Circular materials",
+   "text": "Shared recycling and waste recovery.",
+   "icon": "recycle",
+   "href": "",
+   "feature": 0,
+   "order": 50
+  },
+  {
+   "set": "sustainability",
+   "title": "EV-ready",
+   "text": "Charging for vehicles and electric ground equipment.",
+   "icon": "bolt",
+   "href": "",
+   "feature": 0,
+   "order": 60
+  },
+  {
+   "set": "skills",
+   "title": "University partnerships",
+   "text": "Joint programmes and research with universities.",
+   "icon": "cap",
+   "href": "",
+   "feature": 0,
+   "order": 10
+  },
+  {
+   "set": "skills",
+   "title": "Technician training",
+   "text": "Industry-designed courses in machining, composites and assembly.",
+   "icon": "tools",
+   "href": "",
+   "feature": 0,
+   "order": 20
+  },
+  {
+   "set": "skills",
+   "title": "Advanced training platform (AMTA)",
+   "text": "Training for aerospace, unmanned systems and MRO, against DGCA, EASA and other standards.",
+   "icon": "drone",
+   "href": "",
+   "feature": 0,
+   "order": 30
+  },
+  {
+   "set": "skills",
+   "title": "Internships and placements",
+   "text": "Pathways into alliance member companies.",
+   "icon": "brief",
+   "href": "",
+   "feature": 0,
+   "order": 40
+  },
+  {
+   "set": "community",
+   "title": "Local hiring",
+   "text": "Priority for local people in jobs and training.",
+   "icon": "people",
+   "href": "",
+   "feature": 0,
+   "order": 10
+  },
+  {
+   "set": "community",
+   "title": "Spaces for people",
+   "text": "Parks, canteens and places to meet.",
+   "icon": "tree",
+   "href": "",
+   "feature": 0,
+   "order": 20
+  },
+  {
+   "set": "community",
+   "title": "Supplier development",
+   "text": "Helping local firms join the corridor’s supply chain.",
+   "icon": "handshake",
+   "href": "",
+   "feature": 0,
+   "order": 30
+  },
+  {
+   "set": "community",
+   "title": "Open days",
+   "text": "Regular open days for families and schools.",
+   "icon": "cal",
+   "href": "",
+   "feature": 0,
+   "order": 40
+  },
+  {
+   "set": "thanks-next",
+   "title": "Download the brochure",
+   "text": "The corridor, spaces and incentives in one PDF.",
+   "icon": "dl",
+   "href": "#brochure",
+   "feature": 0,
+   "go": "Download (PDF)",
+   "order": 10
+  },
+  {
+   "set": "thanks-next",
+   "title": "Read our stories",
+   "text": "News and announcements from the corridor.",
+   "icon": "news",
+   "href": "/news/",
+   "feature": 0,
+   "go": "Stories and news →",
+   "order": 20
+  },
+  {
+   "set": "thanks-next",
+   "title": "Track your enquiry",
+   "text": "See every enquiry sent from this device.",
+   "icon": "list",
+   "href": "/track/",
+   "feature": 0,
+   "go": "Track →",
+   "order": 30
+  },
+  {
+   "set": "quick",
+   "href": "/find-space/",
+   "icon": "build",
+   "title": "Find space",
+   "text": "Units, hangars and land",
+   "order": 10
+  },
+  {
+   "set": "quick",
+   "href": "/business/#incentives",
+   "icon": "coin",
+   "title": "Invest",
+   "text": "Support and incentives",
+   "order": 20
+  },
+  {
+   "set": "quick",
+   "href": "/business/#testing",
+   "icon": "check",
+   "title": "Test and certify",
+   "text": "From prototype to approval",
+   "order": 30
+  },
+  {
+   "set": "quick",
+   "href": "/contact/",
+   "icon": "phone",
+   "title": "Get help",
+   "text": "Talk to our team",
+   "order": 40
+  },
+  {
+   "set": "domains",
+   "title": "Air",
+   "text": "Unmanned aircraft, test operations and aerial mobility.",
+   "cls": "",
+   "image": "air.jpg",
+   "alt": "Unmanned combat aircraft",
+   "imgpos": "",
+   "order": 10
+  },
+  {
+   "set": "domains",
+   "title": "Land",
+   "text": "Ground robotics, sensing and autonomous navigation.",
+   "cls": "",
+   "image": "land.jpg",
+   "alt": "Exploration rover on desert terrain",
+   "imgpos": "center top",
+   "order": 20
+  },
+  {
+   "set": "domains",
+   "title": "Sea",
+   "text": "Uncrewed surface platforms and underwater systems.",
+   "cls": "",
+   "image": "sea.jpg",
+   "alt": "Unmanned underwater vehicle in deep water",
+   "imgpos": "center 78%",
+   "order": 30
+  },
+  {
+   "set": "domains",
+   "title": "Space",
+   "text": "Space autonomy, sensing and remote operation.",
+   "cls": "space",
+   "image": "space.jpg",
+   "alt": "Space telescope in orbit above Earth",
+   "imgpos": "center 12%",
+   "order": 40
+  },
+  {
+   "set": "connect",
+   "icon": "build",
+   "title": "Manufacturers",
+   "order": 10
+  },
+  {
+   "set": "connect",
+   "icon": "box",
+   "title": "Suppliers",
+   "order": 20
+  },
+  {
+   "set": "connect",
+   "icon": "flask",
+   "title": "Researchers",
+   "order": 30
+  },
+  {
+   "set": "connect",
+   "icon": "shield",
+   "title": "Government",
+   "order": 40
+  },
+  {
+   "set": "ecosystem",
+   "title": "Technologists",
+   "text": "Startups and engineers designing airframes, payloads and autonomy software.",
+   "image": "b-tech.jpg",
+   "alt": "",
+   "order": 10
+  },
+  {
+   "set": "ecosystem",
+   "title": "Researchers",
+   "text": "Universities and labs turning research into flight-ready systems.",
+   "image": "eco-research.jpg",
+   "alt": "",
+   "order": 20
+  },
+  {
+   "set": "ecosystem",
+   "title": "Industry",
+   "text": "Manufacturers and suppliers building at scale, from components to complete platforms.",
+   "image": "b-industry.jpg",
+   "alt": "",
+   "order": 30
+  },
+  {
+   "set": "ecosystem",
+   "title": "Institutions",
+   "text": "Government and regulators setting the path from testing to deployment.",
+   "image": "eco-inst.jpg",
+   "alt": "",
+   "order": 40
+  },
+  {
+   "set": "help-routes",
+   "etype": "invest",
+   "title": "I'm a company",
+   "order": 10
+  },
+  {
+   "set": "help-routes",
+   "etype": "alliance",
+   "title": "I'm a researcher",
+   "order": 20
+  },
+  {
+   "set": "help-routes",
+   "etype": "general",
+   "title": "I represent government",
+   "order": 30
+  },
+  {
+   "set": "help-routes",
+   "etype": "invest",
+   "title": "I'm an investor",
+   "order": 40
+  },
+  {
+   "set": "pillars",
+   "title": "Manufacture",
+   "text": "Precision-grade space to build components, systems and complete platforms.",
+   "href": "/find-space/",
+   "go": "Find space",
+   "order": 10
+  },
+  {
+   "set": "pillars",
+   "title": "Innovate",
+   "text": "R&amp;D labs, prototyping and a test airstrip for new ideas.",
+   "href": "/business/#testing",
+   "go": "Test and certify",
+   "order": 20
+  },
+  {
+   "set": "pillars",
+   "title": "Skill",
+   "text": "A skills centre and partners training the workforce the corridor needs.",
+   "href": "/talent/",
+   "go": "Talent",
+   "order": 30
+  },
+  {
+   "set": "pillars",
+   "title": "Sustain",
+   "text": "Clean power, water reuse and green cover, planned in from day one.",
+   "href": "/sustainability/",
+   "go": "Sustainability",
+   "order": 40
+  },
+  {
+   "set": "space-summary",
+   "title": "200 acres",
+   "text": "Planned corridor",
+   "order": 10
+  },
+  {
+   "set": "space-summary",
+   "title": "6 typologies",
+   "text": "From units to land",
+   "order": 20
+  },
+  {
+   "set": "space-summary",
+   "title": "8 weeks",
+   "text": "Plug-and-play move-in",
+   "order": 30
+  },
+  {
+   "set": "space-summary",
+   "title": "ISO 7",
+   "text": "Clean-room bays",
+   "order": 40
+  },
+  {
+   "set": "zones",
+   "tag": "A",
+   "tagc": "#2D517F",
+   "title": "Aerostructures and components",
+   "text": "Precision units and land for structures and machining.",
+   "order": 10
+  },
+  {
+   "set": "zones",
+   "tag": "B",
+   "tagc": "#AA382E",
+   "title": "Propulsion and systems",
+   "text": "Clean-room bays for engines, avionics and space hardware.",
+   "order": 20
+  },
+  {
+   "set": "zones",
+   "tag": "C",
+   "tagc": "#147A72",
+   "title": "MRO and testing",
+   "text": "Hangars and test areas around the airstrip.",
+   "order": 30
+  },
+  {
+   "set": "zones",
+   "tag": "D",
+   "tagc": "#b97c14",
+   "title": "Innovation and skills campus",
+   "text": "Offices, R&D labs and the skills centre.",
+   "order": 40
+  },
+  {
+   "set": "zones",
+   "tag": "E",
+   "tagc": "#6b7680",
+   "title": "Common facilities and logistics",
+   "text": "Utilities, bonded warehousing and services.",
+   "order": 50
+  },
+  {
+   "set": "process",
+   "title": "Enquire",
+   "text": "Tell us your space, power and timeline needs.",
+   "tag": "Week 1",
+   "order": 10
+  },
+  {
+   "set": "process",
+   "title": "Site visit",
+   "text": "Tour the corridor and shortlisted spaces.",
+   "tag": "Week 2 to 3",
+   "order": 20
+  },
+  {
+   "set": "process",
+   "title": "Proposal",
+   "text": "Receive a tailored offer and layout.",
+   "tag": "Week 4",
+   "order": 30
+  },
+  {
+   "set": "process",
+   "title": "Agreement",
+   "text": "Sign the lease or allotment.",
+   "tag": "Week 6",
+   "order": 40
+  },
+  {
+   "set": "process",
+   "title": "Move in",
+   "text": "Fit out and start operations.",
+   "tag": "From week 8",
+   "order": 50
+  },
+  {
+   "set": "events",
+   "tag": "Mar 2027",
+   "title": "Supplier meet",
+   "text": "Meet the anchor tenants and their supply-chain needs.",
+   "foot": "Kanadukathan",
+   "go": "Register interest",
+   "etype": "general",
+   "order": 10
+  },
+  {
+   "set": "events",
+   "tag": "Jun 2027",
+   "title": "Drone industry day",
+   "text": "Demonstrations and talks at the airstrip.",
+   "foot": "Kanadukathan",
+   "go": "Register interest",
+   "etype": "general",
+   "order": 20
+  },
+  {
+   "set": "events",
+   "tag": "Sep 2027",
+   "title": "Skills fair",
+   "text": "Courses, internships and jobs with alliance members.",
+   "foot": "Kanadukathan",
+   "go": "Register interest",
+   "etype": "general",
+   "order": 30
+  }
+ ],
+ "stats": [
+  {
+   "group": "home",
+   "num": "200",
+   "pre": "",
+   "suf": "",
+   "label": "acres",
+   "desc": "Planned around the Karaikudi airstrip"
+  },
+  {
+   "group": "home",
+   "num": "40000",
+   "pre": "",
+   "suf": "",
+   "label": "jobs",
+   "desc": "Direct and indirect jobs targeted at full build-out"
+  },
+  {
+   "group": "home",
+   "num": "100",
+   "pre": "",
+   "suf": "+",
+   "label": "companies",
+   "desc": "Manufacturers, suppliers and research partners targeted"
+  },
+  {
+   "group": "home",
+   "num": "2000",
+   "pre": "₹",
+   "suf": " cr",
+   "label": "investment",
+   "desc": "Public and private investment targeted"
+  },
+  {
+   "group": "home",
+   "num": "18",
+   "pre": "",
+   "suf": " months",
+   "label": "to Phase 1",
+   "desc": "From land handover to first tenants"
+  },
+  {
+   "group": "sustainability",
+   "num": "40",
+   "pre": "",
+   "suf": "%",
+   "label": "Renewable power",
+   "desc": "Share of corridor power from solar and other renewables"
+  },
+  {
+   "group": "sustainability",
+   "num": "100",
+   "pre": "",
+   "suf": "%",
+   "label": "Water reuse",
+   "desc": "Treated water reused across the corridor"
+  },
+  {
+   "group": "sustainability",
+   "num": "30",
+   "pre": "",
+   "suf": "%",
+   "label": "Green cover",
+   "desc": "Share of the corridor kept green"
+  },
+  {
+   "group": "sustainability",
+   "num": "0",
+   "pre": "",
+   "suf": "",
+   "label": "Liquid discharge",
+   "desc": "Zero liquid discharge from common facilities"
+  },
+  {
+   "group": "talent",
+   "num": "40000",
+   "pre": "",
+   "suf": "",
+   "label": "Jobs",
+   "desc": "Direct and indirect, targeted at full build-out"
+  },
+  {
+   "group": "talent",
+   "num": "12",
+   "pre": "",
+   "suf": "",
+   "label": "Training partners",
+   "desc": "Targeted universities, colleges and institutes"
+  },
+  {
+   "group": "talent",
+   "num": "1",
+   "pre": "",
+   "suf": "",
+   "label": "Skills centre",
+   "desc": "On campus, designed with industry"
+  }
+ ],
+ "leaders": [
+  {
+   "role": "Co-Founder and Chairman of the Board",
+   "name": "Ampa Palaniappan",
+   "bio": "Chairs the board and sets the alliance’s direction.",
+   "image": "leader-chairman.jpg"
+  },
+  {
+   "role": "Founder and Executive Director",
+   "name": "Maj Gen M. Indrabalan (Retd.)",
+   "bio": "Leads day-to-day delivery of the corridor. Kargil War veteran with 37 years in the Indian Army; MBA, IIT Kharagpur.",
+   "image": "leader-executive-director.jpg"
+  },
+  {
+   "role": "Co-Founder and Managing Partner",
+   "name": "Krishna Kumar",
+   "bio": "Leads partnerships, investment and the alliance.",
+   "image": "leader-managing-partner.jpg"
+  }
+ ],
+ "milestones": [
+  {
+   "year": "2026",
+   "title": "TIDCO MoU signed",
+   "text": "CADA and TIDCO sign the MoU for the ecosystem, 25 November 2026.",
+   "state": "done"
+  },
+  {
+   "year": "2027",
+   "title": "Master plan approved",
+   "text": "Land, zoning and infrastructure plan finalised.",
+   "state": "now"
+  },
+  {
+   "year": "2027",
+   "title": "Phase 1 groundbreaking",
+   "text": "Roads, utilities and the first ready-built units.",
+   "state": ""
+  },
+  {
+   "year": "2028",
+   "title": "First tenants",
+   "text": "Phase 1 units and hangars open.",
+   "state": ""
+  },
+  {
+   "year": "2030",
+   "title": "Phase 2",
+   "text": "Expansion to the full corridor.",
+   "state": ""
+  }
+ ],
+ "spaces": [
+  {
+   "cat": "ready",
+   "type": "Ready-built precision unit",
+   "name": "Precision Block A, Unit 1",
+   "zone": "Zone A · Aerostructures",
+   "image": "sp-precision-a1.jpg",
+   "size": "12,500 sq ft",
+   "price": "₹42 / sq ft / month",
+   "status": "Under development"
+  },
+  {
+   "cat": "ready",
+   "type": "Ready-built precision unit",
+   "name": "Precision Block A, Unit 4",
+   "zone": "Zone A · Aerostructures",
+   "image": "sp-precision-a4.jpg",
+   "size": "18,000 sq ft",
+   "price": "₹40 / sq ft / month",
+   "status": "Under development"
+  },
+  {
+   "cat": "clean",
+   "type": "Clean-room bay (ISO 7)",
+   "name": "Clean Bay C-2",
+   "zone": "Zone B · Propulsion and systems",
+   "image": "sp-clean-c2.jpg",
+   "size": "6,000 sq ft",
+   "price": "₹65 / sq ft / month",
+   "status": "Under development"
+  },
+  {
+   "cat": "hangar",
+   "type": "MRO hangar",
+   "name": "Hangar H-1, MRO Bay",
+   "zone": "Zone C · MRO and testing",
+   "image": "sp-hangar-h1.jpg",
+   "size": "45,000 sq ft",
+   "price": "₹38 / sq ft / month",
+   "status": "Under development"
+  },
+  {
+   "cat": "land",
+   "type": "Industrial land parcel",
+   "name": "Plot L-07",
+   "zone": "Zone A · Aerostructures",
+   "image": "sp-plot-l07.jpg",
+   "size": "5 acres",
+   "price": "₹85 lakh / acre, 30-year lease",
+   "status": "Under development"
+  },
+  {
+   "cat": "land",
+   "type": "Anchor land parcel",
+   "name": "Plot L-15",
+   "zone": "Zone C · Beside the airstrip",
+   "image": "sp-plot-l15.jpg",
+   "size": "25 acres",
+   "price": "On request",
+   "status": "Under development"
+  },
+  {
+   "cat": "office",
+   "type": "Office and R&D",
+   "name": "Innovation Centre, Level 2",
+   "zone": "Zone D · Innovation and skills",
+   "image": "sp-innovation.jpg",
+   "size": "2,000 to 8,000 sq ft",
+   "price": "₹55 / sq ft / month",
+   "status": "Under development"
+  },
+  {
+   "cat": "warehouse",
+   "type": "Bonded warehouse",
+   "name": "Logistics Warehouse W-1",
+   "zone": "Zone E · Common facilities",
+   "image": "sp-warehouse-w1.jpg",
+   "size": "30,000 sq ft",
+   "price": "₹28 / sq ft / month",
+   "status": "Under development"
+  }
+ ],
+ "partners": [
+  {
+   "cat": "partner",
+   "name": "VDUT-AI",
+   "label": "Development partner",
+   "image": "logo-vdut.png"
+  },
+  {
+   "cat": "partner",
+   "name": "Alpha Investment Capital",
+   "label": "Investment partner",
+   "image": "logo-alpha.png"
+  },
+  {
+   "cat": "gov",
+   "name": "Government of Tamil Nadu",
+   "label": "Partnerships",
+   "image": "logo-gotn.png"
+  },
+  {
+   "cat": "gov",
+   "name": "TIDCO",
+   "label": "Industry body",
+   "image": "logo-tidco.png"
+  },
+  {
+   "cat": "gov",
+   "name": "Guidance Tamil Nadu",
+   "label": "State agency",
+   "image": "logo-guidance-tn.png"
+  }
+ ],
+ "stories": [
+  {
+   "kind": "announce",
+   "featured": 1,
+   "url": "/business/#stages",
+   "image": "airstrip.jpg",
+   "source": "Featured · 25 November 2026",
+   "title": "CADA and TIDCO sign an MoU to develop the Karaikudi ecosystem.",
+   "summary": "Signed at the Vettri Tamil Nadu Investment and Conversion Conclave, the MoU gives the corridor runway access, regulatory facilitation and an integrated testing and certification architecture.",
+   "cta": "What this enables",
+   "external": 0
+  },
+  {
+   "kind": "news",
+   "url": "https://en.channeliam.com/?p=127509",
+   "source": "Channel iAM",
+   "title": "TIDCO agreement reported for a Drone Industrial Cluster at Kanadukathan.",
+   "image": "news-drone.jpg",
+   "external": 1,
+   "cta": "Read the report"
+  },
+  {
+   "kind": "news",
+   "url": "https://www.dtnext.in/news/tamilnadu/tamil-nadu-government-floats-rs-397-cr-tender-to-revive-chettinad-airstrip-as-aviation-hub",
+   "source": "DT Next",
+   "title": "Tamil Nadu floats a tender to revive the Karaikudi airstrip as an aviation hub.",
+   "image": "airstrip.jpg",
+   "external": 1,
+   "cta": "Read the report"
+  },
+  {
+   "kind": "news",
+   "url": "https://swarajyamag.com/amp/story/news-brief/tamil-nadu-moves-to-revive-historic-chettinad-airport-as-aviation-and-training-hub-report",
+   "source": "Swarajya · December 2025",
+   "title": "Airstrip considered for flying training and drone testing.",
+   "image": "b-tech.jpg",
+   "external": 1,
+   "cta": "Read the report"
+  },
+  {
+   "kind": "stories",
+   "url": "/#domains",
+   "source": "Story",
+   "title": "Air, land, sea and space: the four domains the corridor is built for.",
+   "image": "space.jpg",
+   "external": 0,
+   "cta": "Read the story"
+  },
+  {
+   "kind": "resources",
+   "url": "#brochure",
+   "source": "Resource · PDF",
+   "title": "CADA overview brochure.",
+   "image": "hero.jpg",
+   "external": 0,
+   "cta": "Download"
+  },
+  {
+   "kind": "stories",
+   "url": "/talent/",
+   "source": "Story",
+   "title": "How the corridor will train its workforce.",
+   "image": "hero-talent.jpg",
+   "external": 0,
+   "cta": "Read the story"
+  }
+ ],
+ "faqs": [
+  {
+   "group": "spaces",
+   "q": "How long does it take to move into a ready-built unit?",
+   "a": "Typically about eight weeks from enquiry for plug-and-play units, depending on fit-out."
+  },
+  {
+   "group": "spaces",
+   "q": "Can I get a custom building on a land parcel?",
+   "a": "Yes. Land parcels can be developed to your design, with CADA supporting approvals and utilities."
+  },
+  {
+   "group": "spaces",
+   "q": "Which spaces have direct airstrip access?",
+   "a": "Hangars and land in Zone C sit beside the airstrip. Other zones connect by internal road."
+  },
+  {
+   "group": "spaces",
+   "q": "Are the clean-room bays certified?",
+   "a": "Clean-room bays are designed to ISO 7. Validation reports are shared during the proposal stage."
+  },
+  {
+   "group": "spaces",
+   "q": "Do you offer short-term or flexible space?",
+   "a": "Innovation Centre offices and some units will be offered on shorter terms. Send an enquiry to ask."
+  },
+  {
+   "group": "contact",
+   "q": "How quickly will I hear back?",
+   "a": "Enquiries get a reference number at once, and our team responds within 2 business days."
+  },
+  {
+   "group": "contact",
+   "q": "Can I visit the corridor?",
+   "a": "Yes. Send an enquiry to book a guided visit of the corridor and the airstrip."
+  },
+  {
+   "group": "contact",
+   "q": "Do you sign NDAs before sharing details?",
+   "a": "Yes. NDAs can be signed before detailed technical or commercial information is shared."
+  },
+  {
+   "group": "contact",
+   "q": "Which airport should international visitors use?",
+   "a": "Tiruchirappalli International Airport and Madurai Airport are the closest, each about 85 to 100 km away."
+  }
+ ],
+ "menus": {
+  "primary": [
+   {
+    "label": "About",
+    "url": "#",
+    "children": [
+     {
+      "label": "About CADA",
+      "url": "/about/",
+      "desc": "Who we are and what we do"
+     },
+     {
+      "label": "Our partners",
+      "url": "/about/#members",
+      "desc": "Government, industry and institutions"
+     },
+     {
+      "label": "Roadmap",
+      "url": "/about/#roadmap",
+      "desc": "Milestones to full build-out"
+     },
+     {
+      "label": "Leadership",
+      "url": "/about/#leadership",
+      "desc": "Ampa Palaniappan, Maj Gen M. Indrabalan, Krishna Kumar"
+     }
+    ]
+   },
+   {
+    "label": "Business",
+    "url": "#",
+    "children": [
+     {
+      "label": "Why CADA",
+      "url": "/business/",
+      "desc": "What the corridor offers companies"
+     },
+     {
+      "label": "Sectors we serve",
+      "url": "/business/#sectors",
+      "desc": ""
+     },
+     {
+      "label": "Shared facilities",
+      "url": "/business/#facilities",
+      "desc": ""
+     },
+     {
+      "label": "Test and certify",
+      "url": "/business/#testing",
+      "desc": ""
+     },
+     {
+      "label": "Support and incentives",
+      "url": "/business/#incentives",
+      "desc": ""
+     }
+    ]
+   },
+   {
+    "label": "Spaces and land",
+    "url": "/find-space/",
+    "desc": ""
+   },
+   {
+    "label": "The corridor",
+    "url": "#",
+    "children": [
+     {
+      "label": "Connectivity",
+      "url": "/connectivity/",
+      "desc": "Airports, rail, port, digital"
+     },
+     {
+      "label": "Sustainability",
+      "url": "/sustainability/",
+      "desc": "A greener corridor"
+     },
+     {
+      "label": "Talent",
+      "url": "/talent/",
+      "desc": "Skills and careers"
+     },
+     {
+      "label": "Community",
+      "url": "/community/",
+      "desc": "Events and people"
+     }
+    ]
+   },
+   {
+    "label": "News",
+    "url": "/news/",
+    "desc": ""
+   },
+   {
+    "label": "Contact",
+    "url": "/contact/",
+    "desc": ""
+   }
+  ],
+  "footer-explore": [
+   {
+    "label": "About",
+    "url": "/about/",
+    "desc": ""
+   },
+   {
+    "label": "Business",
+    "url": "/business/",
+    "desc": ""
+   },
+   {
+    "label": "Spaces and land",
+    "url": "/find-space/",
+    "desc": ""
+   },
+   {
+    "label": "Connectivity",
+    "url": "/connectivity/",
+    "desc": ""
+   },
+   {
+    "label": "Sustainability",
+    "url": "/sustainability/",
+    "desc": ""
+   }
+  ],
+  "footer-more": [
+   {
+    "label": "Talent",
+    "url": "/talent/",
+    "desc": ""
+   },
+   {
+    "label": "Community",
+    "url": "/community/",
+    "desc": ""
+   },
+   {
+    "label": "News and stories",
+    "url": "/news/",
+    "desc": ""
+   },
+   {
+    "label": "Contact",
+    "url": "/contact/",
+    "desc": ""
+   },
+   {
+    "label": "Track an enquiry",
+    "url": "/track/",
+    "desc": ""
+   }
+  ]
+ },
+ "options": {
+  "email": "info@cada-india.com",
+  "address": "Kanadukathan, Sivaganga district, Tamil Nadu",
+  "announce_text": "CADA and TIDCO have signed an MoU to develop the Karaikudi airstrip.",
+  "announce_link_text": "Read more →",
+  "announce_link_url": "/news/",
+  "footer_name": "Chettinad Aerospace<br>Development Alliance",
+  "footer_desc": "An integrated aerospace and drone corridor and industry alliance at the Karaikudi airstrip, Tamil Nadu.",
+  "footer_copy": "© 2026 Chettinad Aerospace Development Alliance.",
+  "footer_note": "Prototype for discussion. Figures, listings and contact details are illustrative.",
+  "form_endpoint": "https://script.google.com/macros/s/AKfycbzzL1mR2zgFronc3lx6WY2sXOaM2wVYPS3NVTgpc0tEtc_cZXlCz1Hv2moLS0xv2vt1/exec",
+  "map_lat": "10.1600",
+  "map_lng": "78.7870",
+  "map_zoom": "15",
+  "map_type": "h",
+  "map_title": "Google Maps: CADA site, Kanadukathan",
+  "drawer_eyebrow": "Leasing and alliance enquiries",
+  "drawer_title": "Get in touch",
+  "drawer_intro": "Government body, company, institution or investor: tell us what you need or attach your details. Our team replies within 2 business days.",
+  "partner_cats": "partner | Partners\ngov | Government",
+  "space_cats": "ready | Ready-built\nclean | Clean room\nhangar | Hangars\nland | Land\noffice | Office and R&D\nwarehouse | Warehouses",
+  "search_index": "Spaces and land | Ready-built units, clean rooms, hangars and land parcels | /find-space/ | space unit factory hangar land plot lease rent | top\nMaster plan and zones | Five zones around the airstrip | /find-space/#plan | zone map layout campus\nSpecifications by space type | Clear heights, floor loading, power | /find-space/#specs | specs height loading power crane\nHow to secure space | Five steps from enquiry to move-in | /find-space/#process | process steps lease apply\nWhy CADA | What the corridor offers companies | /business/ | business invest benefits | top\nSectors we serve | Aerostructures, propulsion, avionics, MRO, drones, space | /business/#sectors | sector drone space mro avionics\nShared facilities | NDT lab, metrology, tool room, bonded warehouse | /business/#facilities | facility lab testing ndt\nTest and certify | Flight testing and certification support at the airstrip | /business/#testing | test certify flight bvlos drone | top\nSupport and incentives | Facilitation, policy support and early-tenant benefits | /business/#incentives | incentive subsidy policy invest\nAbout CADA | Who we are, purpose and the four pillars | /about/ | about vision mission | top\nLeadership | Ampa Palaniappan, Maj Gen M. Indrabalan, Krishna Kumar | /about/#leadership | leadership board chairman director partner palaniappan indrabalan krishna kumar\nOur partners | VDUT-AI, Alpha Investment Capital, Government of Tamil Nadu, TIDCO, Guidance Tamil Nadu | /about/#members | members partners alliance tidco guidance government tamil nadu vdut alpha\nRoadmap | Milestones to full build-out | /about/#roadmap | timeline phase roadmap\nConnectivity | Airports, rail, port and digital links | /connectivity/ | airport madurai trichy rail port road distance\nSustainability | Renewable power, water and green cover | /sustainability/ | green solar water\nTalent | Skills, training and careers | /talent/ | jobs careers skills training university\nCommunity | Events and the people around the corridor | /community/ | events community\nNews and stories | The latest from CADA | /news/ | news media press\nContact | Email, address and enquiry form | /contact/ | contact email address visit | top\nTrack an enquiry | See the status of an enquiry you sent | /track/ | track status reference\nDownload brochure | CADA overview (PDF) | #brochure | brochure pdf download"
+ },
+ "images": [
+  "air.jpg",
+  "airstrip.jpg",
+  "b-industry.jpg",
+  "b-research.jpg",
+  "b-tech.jpg",
+  "cada-brochure.pdf",
+  "eco-inst.jpg",
+  "eco-research.jpg",
+  "hero-about.jpg",
+  "hero-business.jpg",
+  "hero-community.jpg",
+  "hero-connectivity.jpg",
+  "hero-find-space.jpg",
+  "hero-invest.jpg",
+  "hero-news.jpg",
+  "hero-sustainability.jpg",
+  "hero-talent.jpg",
+  "hero.jpg",
+  "land.jpg",
+  "leader-chairman.jpg",
+  "leader-executive-director.jpg",
+  "leader-managing-partner.jpg",
+  "logo-alpha.png",
+  "logo-gotn.png",
+  "logo-guidance-tn.png",
+  "logo-tidco.png",
+  "logo-vdut.png",
+  "news-drone.jpg",
+  "sea.jpg",
+  "sp-clean-c2.jpg",
+  "sp-hangar-h1.jpg",
+  "sp-innovation.jpg",
+  "sp-plot-l07.jpg",
+  "sp-plot-l15.jpg",
+  "sp-precision-a1.jpg",
+  "sp-precision-a4.jpg",
+  "sp-warehouse-w1.jpg",
+  "space.jpg"
+ ]
+}

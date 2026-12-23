@@ -502,7 +502,7 @@ bus_body='\n'.join([
  sec(cards(fac,'c3'),id_='facilities',eyebrow='Shared facilities',title='Shared facilities and services.',lead='Built once, used by every tenant.'),
  sec(media('airstrip.jpg','Runway through open country','''<div class="eyebrow">Test and certify</div><h2>Test, prove, certify.</h2><p class="lead">Under the TIDCO MoU, the corridor is planned around an integrated testing, trials and certification architecture, with a Common Facility Centre, telemetry and validation, extending to BVLOS where the authorities permit.</p><a class="btn" href="contact.html" data-enquire data-type="invest">Plan a test campaign</a>'''),id_='testing'),
  '<section class="sec alt" style="padding:56px 0"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap"><div><div class="eyebrow">Now open</div><h2 style="font-size:clamp(24px,2.6vw,34px)">Expressions of interest for Phase 1.</h2><p style="color:var(--grey);margin-top:6px">Lock in early access to Phase 1 units, hangars and land.</p></div><div class="btns" style="margin:0"><a class="btn" href="contact.html" data-enquire data-type="invest">Express interest</a><a class="btn ghost" href="find-space.html">View spaces</a></div></div></section>',
- sec(cards([('handshake','Investment facilitation','A single desk for approvals, land and utilities.'),('doc','Policy support','Guidance on state and central policies.'),('coin','Early-tenant benefits','Preferential rates and terms for Phase 1 tenants.','','','feature')],'c3',hov=False),id_='incentives',eyebrow='Support',title='Support and incentives.'),
+ sec(cards([('handshake','Investment facilitation','A single point of contact for approvals, land and utilities.'),('doc','Policy support','Guidance on state and central policies.'),('coin','Early-tenant benefits','Preferential rates and terms for Phase 1 tenants.','','','feature')],'c3',hov=False),id_='incentives',eyebrow='Support',title='Support and incentives.'),
  cta2('Planning a facility?','Our team can walk you through space, incentives and timelines.')])
 page('business.html','Business | CADA','Why CADA: sectors, shared facilities, testing and incentives.',bus_body)
 
@@ -584,7 +584,7 @@ nchips='<div class="chips-f" data-filter-group="#news-grid" role="group" aria-la
 news_body='\n'.join([
  hero('Stories and news.','Announcements, coverage and stories from the corridor.','hero-news.jpg','Team meeting in a modern office','News and stories'),
  sec(featured+'<div style="height:40px"></div>'+nchips+f'<div class="stories" id="news-grid">{grid}</div>'),
- cta2('Media enquiry?','Contact the communications desk for interviews, images and press kits.','Contact the media desk',href='contact.html#desks',secondary=False)])
+ cta2('Media enquiry?','Get in touch for interviews, images and press kits.','Contact us',href='contact.html',secondary=False)])
 page('news.html','News and stories | CADA','Announcements, coverage and stories from CADA.',news_body)
 
 # ================================================================== CONTACT

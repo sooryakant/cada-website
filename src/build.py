@@ -255,14 +255,14 @@ def enq_form(fid):
   <label class="chk"><input type="checkbox" name="human" aria-describedby="{{fid}}-human-e"><span>I confirm I’m a human, not an automated system. <span class="req">*</span></span></label><div class="err" id="{{fid}}-human-e" hidden></div>
  </fieldset>
  <div class="factions"><button class="btn" type="submit"><span>Send enquiry</span>{ARROW}</button><button class="linkbtn" type="button" data-save-draft>Save draft and continue later</button></div>
- <p class="fineprint">Your enquiry is sent to the CADA enquiry desk and also saved on this device so you can track it. An attached file is recorded by name only for now.</p>
+ <p class="fineprint">Your enquiry is sent to CADA and also saved on this device so you can track it. An attached file is recorded by name only for now.</p>
 </form>'''
     return f.replace('{fid}',fid)
 
 DRAWER=f'''<div class="drawer" id="drawer" hidden role="dialog" aria-modal="true" aria-labelledby="drawer-title">
  <div class="scrim" data-close-drawer></div>
  <div class="sheet">
-  <div class="dh"><div class="eyebrow">Leasing and alliance desk</div><h2 id="drawer-title">Get in touch</h2><p>Government body, company, institution or investor: tell us what you need or attach your details. A desk officer replies within 2 business days.</p>
+  <div class="dh"><div class="eyebrow">Leasing and alliance enquiries</div><h2 id="drawer-title">Get in touch</h2><p>Government body, company, institution or investor: tell us what you need or attach your details. Our team replies within 2 business days.</p>
    <button class="x" type="button" data-close-drawer aria-label="Close">{svg(IC['x'])}</button></div>
   <div class="db">
 {enq_form('drawer-form')}
@@ -426,7 +426,7 @@ quick=f'''<section class="quick" aria-label="Quick links"><div class="wrap"><div
  <a class="q q1" href="find-space.html"><span class="qi">{svg(IC['build'])}</span><span class="qt"><b>Find space</b><span>Units, hangars and land</span></span><span class="qa">{svg(IC['arrow'])}</span></a>
  <a class="q q2" href="business.html#incentives"><span class="qi">{svg(IC['coin'])}</span><span class="qt"><b>Invest</b><span>Support and incentives</span></span><span class="qa">{svg(IC['arrow'])}</span></a>
  <a class="q q3" href="business.html#testing"><span class="qi">{svg(IC['check'])}</span><span class="qt"><b>Test and certify</b><span>From prototype to approval</span></span><span class="qa">{svg(IC['arrow'])}</span></a>
- <a class="q q4" href="contact.html"><span class="qi">{svg(IC['phone'])}</span><span class="qt"><b>Get help</b><span>Talk to the right desk</span></span><span class="qa">{svg(IC['arrow'])}</span></a>
+ <a class="q q4" href="contact.html"><span class="qi">{svg(IC['phone'])}</span><span class="qt"><b>Get help</b><span>Talk to our team</span></span><span class="qa">{svg(IC['arrow'])}</span></a>
 </div></div></section>'''
 h_about=f'''<section class="sec connect2" id="about">
 <img class="c2-bg" src="assets/airstrip.jpg" alt="">
@@ -452,7 +452,7 @@ h_talent=sec(media('hero-talent.jpg','Engineer at a test bench','''<div class="e
 h_quote=sec('''<div class="quote2 reveal"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c0-10 5-18 14-22l2 4c-5 3-8 7-8 11h7v12H8zm22 0c0-10 5-18 14-22l2 4c-5 3-8 7-8 11h7v12H30z"/></svg><div><blockquote>We are building the place where India's next generation of aircraft, drones and space systems will be designed, tested and made.</blockquote><cite>Chettinad Aerospace Development Alliance</cite></div></div>''',cls='alt')
 h_stories=sec('<div class="stories">'+''.join(story(*n) for n in NEWS_REAL)+'</div>',cls='alt',title='Latest from CADA.',link='<a class="more" href="news.html">View all</a>')
 h_help=section('help')
-h_help=re.sub(r'<form id="f".*?</form>','''<div class="inline-form reveal"><div class="eyebrow">Already enquired?</div><h3 style="font-size:24px">Track your enquiry</h3><p style="color:var(--grey);margin:8px 0 18px">Every enquiry gets a reference number. See where yours stands.</p><a class="btn ghost" href="track.html">Track an enquiry</a><hr style="border:0;border-top:1px solid var(--line);margin:26px 0"><h3 style="font-size:20px">Prefer to talk?</h3><p style="color:var(--grey);margin-top:6px">See every desk, phone line and our address.</p><a class="more" href="contact.html">Contact CADA</a></div>''',h_help,flags=re.S)
+h_help=re.sub(r'<form id="f".*?</form>','''<div class="inline-form reveal"><div class="eyebrow">Already enquired?</div><h3 style="font-size:24px">Track your enquiry</h3><p style="color:var(--grey);margin:8px 0 18px">Every enquiry gets a reference number. See where yours stands.</p><a class="btn ghost" href="track.html">Track an enquiry</a><hr style="border:0;border-top:1px solid var(--line);margin:26px 0"><h3 style="font-size:20px">Prefer to talk?</h3><p style="color:var(--grey);margin-top:6px">See our address and how to reach us.</p><a class="more" href="contact.html">Contact CADA</a></div>''',h_help,flags=re.S)
 for t,k in [('Setting up a company','invest'),('Research collaboration','alliance'),('Government and institutions','general'),('Investment','invest')]:
     h_help=h_help.replace(f'data-topic="{t}"',f'data-type="{k}"')
 h_cta=cta2('Ready to build with CADA?','Talk to our team about space, incentives and timelines.')
@@ -594,7 +594,7 @@ DESKS=[('#2D517F','Desk 01','Investment and leasing','Space, land, hangars and i
        ('#b97c14','Desk 04','Media and communications','Press, interviews and images.',['media@cada.example'],'general','Contact media'),
        ('#6b7680','Desk 05','Site visits and tours','Visit the corridor and the airstrip.',['visits@cada.example'],'invest','Schedule a visit')]
 desks='<div class="desks">'+''.join(f'<div class="desk reveal" style="--c:{c}"><small>{n}</small><h3>{t}</h3><p>{d}</p><ul>'+''.join(f'<li><b>{x}</b></li>' for x in li)+f'</ul><button class="go" type="button" data-enquire data-type="{ty}">{b} →</button></div>' for c,n,t,d,li,ty,b in DESKS)+f'<div class="desk reveal" style="--c:var(--navy);background:var(--ivory)"><small>Already enquired?</small><h3>Track an enquiry</h3><p>See the status of an enquiry using its reference number.</p><a class="go" href="track.html" style="margin-top:auto">Track now →</a></div></div>'
-CFAQ=[('How quickly will I hear back?','Enquiries get a reference number at once, and a desk officer responds within 2 business days.'),
+CFAQ=[('How quickly will I hear back?','Enquiries get a reference number at once, and our team responds within 2 business days.'),
       ('Can I visit the corridor?','Yes. Send an enquiry to book a guided visit of the corridor and the airstrip.'),
       ('Do you sign NDAs before sharing details?','Yes. NDAs can be signed before detailed technical or commercial information is shared.'),
       ('Which airport should international visitors use?','Tiruchirappalli International Airport and Madurai Airport are the closest, each about 85 to 100 km away.')]
@@ -616,7 +616,7 @@ ty_body=f'''<section class="ty"><div class="wrap" id="thanks" hidden>
  <p class="lead">Your enquiry has been logged with the Chettinad Aerospace Development Alliance.</p>
  <div class="refbox">
   <div class="refhead"><div><small>Reference number</small><b data-fill="ref"></b></div><span class="sent">{svg(IC['mail'],'ico')} Confirmation to <b data-fill="email"></b></span></div>
-  <p class="note">A desk officer will review your requirement and contact you by <b data-fill="due"></b>. Quote your reference number in any follow-up.</p>
+  <p class="note">Our team will review your requirement and contact you by <b data-fill="due"></b>. Quote your reference number in any follow-up.</p>
   <dl class="kv"><div><dt>Enquiry type</dt><dd data-fill="typeLabel"></dd></div><div data-if="orgtype"><dt>Organisation type</dt><dd data-fill="orgtype"></dd></div><div data-if="space"><dt>Space</dt><dd data-fill="space"></dd></div><div><dt>Organisation</dt><dd data-fill="company"></dd></div><div data-if="file"><dt>Attached</dt><dd data-fill="file"></dd></div><div><dt>Submitted</dt><dd data-fill="at"></dd></div></dl>
   <div id="thanks-status"></div>
  </div>

@@ -289,7 +289,7 @@ SEARCH_IDX=[
  {'t':'Talent','d':'Skills, training and careers','u':'talent.html','k':'jobs careers skills training university'},
  {'t':'Community','d':'Events and the people around the corridor','u':'community.html','k':'events community'},
  {'t':'News and stories','d':'The latest from CADA','u':'news.html','k':'news media press'},
- {'t':'Contact','d':'Desks, address and enquiry form','u':'contact.html','k':'contact phone email address visit','top':1},
+ {'t':'Contact','d':'Email, address and enquiry form','u':'contact.html','k':'contact email address visit','top':1},
  {'t':'Track an enquiry','d':'See the status of an enquiry you sent','u':'track.html','k':'track status reference'},
  {'t':'Download brochure','d':'CADA overview (PDF)','u':'assets/cada-brochure.pdf','k':'brochure pdf download'},
 ]
@@ -314,7 +314,7 @@ def footer(page):
    </div>
    <div><h4>Explore</h4><a href="about.html">About</a><a href="business.html">Business</a><a href="find-space.html">Spaces and land</a><a href="connectivity.html">Connectivity</a><a href="sustainability.html">Sustainability</a></div>
    <div><h4>More</h4><a href="talent.html">Talent</a><a href="community.html">Community</a><a href="news.html">News and stories</a><a href="contact.html">Contact</a><a href="track.html">Track an enquiry</a></div>
-   <div class="fcontact"><h4>Get in touch</h4><p>invest@cada.example</p><p>+91 XXXXX XXXXX<br><small>Mon to Fri, 9:30 to 18:00 IST</small></p><p>Kanadukathan, Sivaganga district, Tamil Nadu</p>
+   <div class="fcontact"><h4>Get in touch</h4><p><a href="mailto:info@cada-india.com">info@cada-india.com</a></p><p>Kanadukathan, Sivaganga district, Tamil Nadu</p>
     <a class="btn light" href="assets/cada-brochure.pdf" download>{svg(IC['dl'],'ico')} Download brochure</a></div>
   </div>
   <div class="fine">
@@ -455,7 +455,7 @@ h_help=section('help')
 h_help=re.sub(r'<form id="f".*?</form>','''<div class="inline-form reveal"><div class="eyebrow">Already enquired?</div><h3 style="font-size:24px">Track your enquiry</h3><p style="color:var(--grey);margin:8px 0 18px">Every enquiry gets a reference number. See where yours stands.</p><a class="btn ghost" href="track.html">Track an enquiry</a><hr style="border:0;border-top:1px solid var(--line);margin:26px 0"><h3 style="font-size:20px">Prefer to talk?</h3><p style="color:var(--grey);margin-top:6px">See every desk, phone line and our address.</p><a class="more" href="contact.html">Contact CADA</a></div>''',h_help,flags=re.S)
 for t,k in [('Setting up a company','invest'),('Research collaboration','alliance'),('Government and institutions','general'),('Investment','invest')]:
     h_help=h_help.replace(f'data-topic="{t}"',f'data-type="{k}"')
-h_cta=cta2('Ready to build with CADA?','Talk to the investment desk about space, incentives and timelines.')
+h_cta=cta2('Ready to build with CADA?','Talk to our team about space, incentives and timelines.')
 LEADERS=[('Co-Founder and Chairman of the Board','Ampa Palaniappan','Chairs the board and sets the alliance’s direction.','leader-chairman.jpg?v=4'),
  ('Founder and Executive Director','Maj Gen M. Indrabalan (Retd.)','Leads day-to-day delivery of the corridor. Kargil War veteran with 37 years in the Indian Army; MBA, IIT Kharagpur.','leader-executive-director.jpg?v=5'),
  ('Co-Founder and Managing Partner','Krishna Kumar','Leads partnerships, investment and the alliance.','leader-managing-partner.jpg?v=2')]
@@ -503,7 +503,7 @@ bus_body='\n'.join([
  sec(media('airstrip.jpg','Runway through open country','''<div class="eyebrow">Test and certify</div><h2>Test, prove, certify.</h2><p class="lead">Under the TIDCO MoU, the corridor is planned around an integrated testing, trials and certification architecture, with a Common Facility Centre, telemetry and validation, extending to BVLOS where the authorities permit.</p><a class="btn" href="contact.html" data-enquire data-type="invest">Plan a test campaign</a>'''),id_='testing'),
  '<section class="sec alt" style="padding:56px 0"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap"><div><div class="eyebrow">Now open</div><h2 style="font-size:clamp(24px,2.6vw,34px)">Expressions of interest for Phase 1.</h2><p style="color:var(--grey);margin-top:6px">Lock in early access to Phase 1 units, hangars and land.</p></div><div class="btns" style="margin:0"><a class="btn" href="contact.html" data-enquire data-type="invest">Express interest</a><a class="btn ghost" href="find-space.html">View spaces</a></div></div></section>',
  sec(cards([('handshake','Investment facilitation','A single desk for approvals, land and utilities.'),('doc','Policy support','Guidance on state and central policies.'),('coin','Early-tenant benefits','Preferential rates and terms for Phase 1 tenants.','','','feature')],'c3',hov=False),id_='incentives',eyebrow='Support',title='Support and incentives.'),
- cta2('Planning a facility?','The investment desk can walk you through space, incentives and timelines.')])
+ cta2('Planning a facility?','Our team can walk you through space, incentives and timelines.')])
 page('business.html','Business | CADA','Why CADA: sectors, shared facilities, testing and incentives.',bus_body)
 
 # ================================================================== SPACES
@@ -523,7 +523,7 @@ SFAQ=[('How long does it take to move into a ready-built unit?','Typically about
       ('Can I get a custom building on a land parcel?','Yes. Land parcels can be developed to your design, with CADA supporting approvals and utilities.'),
       ('Which spaces have direct airstrip access?','Hangars and land in Zone C sit beside the airstrip. Other zones connect by internal road.'),
       ('Are the clean-room bays certified?','Clean-room bays are designed to ISO 7. Validation reports are shared during the proposal stage.'),
-      ('Do you offer short-term or flexible space?','Innovation Centre offices and some units will be offered on shorter terms. Ask the leasing desk.')]
+      ('Do you offer short-term or flexible space?','Innovation Centre offices and some units will be offered on shorter terms. Send an enquiry to ask.')]
 sp_body='\n'.join([
  hero('Find the right space for your startup.','Six types of space across five zones, from precision units to serviced land.','hero-find-space.jpg','Modern industrial building complex from above','Spaces and land'),
  sec(summary,cls='',id_='summary'),
@@ -595,19 +595,18 @@ DESKS=[('#2D517F','Desk 01','Investment and leasing','Space, land, hangars and i
        ('#6b7680','Desk 05','Site visits and tours','Visit the corridor and the airstrip.',['visits@cada.example'],'invest','Schedule a visit')]
 desks='<div class="desks">'+''.join(f'<div class="desk reveal" style="--c:{c}"><small>{n}</small><h3>{t}</h3><p>{d}</p><ul>'+''.join(f'<li><b>{x}</b></li>' for x in li)+f'</ul><button class="go" type="button" data-enquire data-type="{ty}">{b} →</button></div>' for c,n,t,d,li,ty,b in DESKS)+f'<div class="desk reveal" style="--c:var(--navy);background:var(--ivory)"><small>Already enquired?</small><h3>Track an enquiry</h3><p>See the status of an enquiry using its reference number.</p><a class="go" href="track.html" style="margin-top:auto">Track now →</a></div></div>'
 CFAQ=[('How quickly will I hear back?','Enquiries get a reference number at once, and a desk officer responds within 2 business days.'),
-      ('Can I visit the corridor?','Yes. Use the site visits desk to book a guided visit of the corridor and the airstrip.'),
+      ('Can I visit the corridor?','Yes. Send an enquiry to book a guided visit of the corridor and the airstrip.'),
       ('Do you sign NDAs before sharing details?','Yes. NDAs can be signed before detailed technical or commercial information is shared.'),
       ('Which airport should international visitors use?','Tiruchirappalli International Airport and Madurai Airport are the closest, each about 85 to 100 km away.')]
 gmaps='https://www.google.com/maps/search/?api=1&query=Chettinad+Airport+Kanadukathan'
-visit=f'''<div class="visit"><div><div class="addr reveal"><h3>Registered office</h3><p>Chettinad Aerospace Development Alliance<br>[Address to be confirmed]<br>Tamil Nadu, India</p></div><div class="addr reveal"><h3>Corridor site office</h3><p>Karaikudi airstrip, Kanadukathan<br>Sivaganga district, Tamil Nadu</p><ul class="dist"><li><span>Madurai Airport</span><b>about 105 km</b></li><li><span>Tiruchirappalli International Airport</span><b>about 85 km</b></li><li><span>Karaikudi Junction</span><b>about 14 km</b></li></ul><a class="more" href="{gmaps}" target="_blank" rel="noopener">Open in Google Maps</a></div></div><div class="map2 reveal">{gmap_embed()}</div></div>'''
+visit=f'''<div class="visit"><div><div class="addr reveal"><h3>Email</h3><p><a href="mailto:info@cada-india.com">info@cada-india.com</a></p></div><div class="addr reveal"><h3>Registered office</h3><p>Chettinad Aerospace Development Alliance<br>[Address to be confirmed]<br>Tamil Nadu, India</p></div><div class="addr reveal"><h3>Corridor site office</h3><p>Karaikudi airstrip, Kanadukathan<br>Sivaganga district, Tamil Nadu</p><ul class="dist"><li><span>Madurai Airport</span><b>about 105 km</b></li><li><span>Tiruchirappalli International Airport</span><b>about 85 km</b></li><li><span>Karaikudi Junction</span><b>about 14 km</b></li></ul><a class="more" href="{gmaps}" target="_blank" rel="noopener">Open in Google Maps</a></div></div><div class="map2 reveal">{gmap_embed()}</div></div>'''
 con_body='\n'.join([
- hero('Let’s build together.','Whether you’re exploring a facility, a partnership or have a general question, our desks are here to help.','hero-invest.jpg','Rows of industrial buildings under a misty sky','Contact'),
- sec(desks,id_='desks',eyebrow='Get in touch',title='Choose the right desk.'),
+ hero('Let’s build together.','Whether you’re exploring a facility, a partnership or have a general question, send us a note and we’ll get back to you.','hero-invest.jpg','Rows of industrial buildings under a misty sky','Contact'),
  sec(f'<div class="inline-form reveal">{enq_form("contact-form")}</div>',id_='form',cls='alt',eyebrow='Get in touch',title='Send an enquiry.',lead='Any organisation can reach us. Share your requirement, attach your details, or both. Every enquiry gets a reference number you can track.'),
  sec(visit,id_='visit',eyebrow='Visit',title='Visit us.'),
  sec(faq(CFAQ),cls='alt',eyebrow='Questions',title='Frequently asked questions.'),
  cta2('Reserve a briefing slot.','Our team can walk you through the corridor, the spaces and the timelines.')])
-page('contact.html','Contact | CADA','Contact CADA: investment, alliance, media and site-visit desks, enquiry form and address.',con_body)
+page('contact.html','Contact | CADA','Contact CADA: enquiry form, email and address.',con_body)
 
 # ================================================================== THANK YOU
 ty_body=f'''<section class="ty"><div class="wrap" id="thanks" hidden>
@@ -624,7 +623,7 @@ ty_body=f'''<section class="ty"><div class="wrap" id="thanks" hidden>
  <p class="fineprint" style="margin-top:16px">Your enquiry has been received by CADA and saved on this device for tracking.</p>
 </div></section>
 {sec(cards([("dl","Download the brochure","The corridor, spaces and incentives in one PDF.",'<div class="foot"><span class="go">Download (PDF)</span></div>',"assets/cada-brochure.pdf"),("news","Read our stories","News and announcements from the corridor.",'<div class="foot"><span class="go">Stories and news →</span></div>',"news.html"),("list","Track your enquiry","See every enquiry sent from this device.",'<div class="foot"><span class="go">Track →</span></div>',"track.html")],"c3"),eyebrow="What next",title="While you wait.")}
-<section class="sec alt" style="padding:50px 0"><div class="wrap" style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center"><p style="font:600 18px Archivo,sans-serif;color:var(--navy)">Need help sooner? Call the leasing desk on +91 XXXXX XXXXX (Mon to Fri, 9:30 to 18:00 IST).</p><div class="btns" style="margin:0"><a class="btn ghost" href="find-space.html">Back to spaces</a><a class="btn" href="index.html">Home</a></div></div></section>'''
+<section class="sec alt" style="padding:50px 0"><div class="wrap" style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center"><p style="font:600 18px Archivo,sans-serif;color:var(--navy)">Need help sooner? Email info@cada-india.com and we’ll get back to you.</p><div class="btns" style="margin:0"><a class="btn ghost" href="find-space.html">Back to spaces</a><a class="btn" href="index.html">Home</a></div></div></section>'''
 page('thank-you.html','Enquiry received | CADA','Your CADA enquiry has been received.',ty_body)
 
 # ================================================================== TRACK

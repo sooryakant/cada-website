@@ -38,7 +38,6 @@ add_action( 'wp_enqueue_scripts', function () {
 	wp_add_inline_script( 'cada-site', 'window.CADA_WP=' . wp_json_encode( array(
 		'endpoint' => cada_opt( 'form_endpoint' ),
 		'thanks'   => cada_page_url( 'thank-you' ),
-		'track'    => cada_page_url( 'track' ),
 		'contact'  => cada_page_url( 'contact' ),
 	) ) . ';window.CADA_SEARCH=' . wp_json_encode( cada_search_index() ) . ';', 'before' );
 	// Sections carry their own markup; core block styles are only needed when a page also has block content.
@@ -62,11 +61,33 @@ add_filter( 'pre_get_document_title', function ( $title ) {
 	return $title;
 } );
 add_action( 'wp_head', function () {
-	if ( is_singular( 'page' ) ) {
-		$d = get_post_meta( get_queried_object_id(), '_cada_seo_desc', true );
-		if ( $d ) { echo '<meta name="description" content="' . esc_attr( $d ) . "\">\n"; }
+	$desc = '';
+	if ( is_singular( 'page' ) ) { $desc = (string) get_post_meta( get_queried_object_id(), '_cada_seo_desc', true ); }
+	if ( '' === $desc ) { $desc = (string) get_bloginfo( 'description' ); }
+	if ( '' !== $desc ) { echo '<meta name="description" content="' . esc_attr( $desc ) . "\">\n"; }
+	$url   = is_singular() ? get_permalink() : home_url( '/' );
+	$title = wp_get_document_title();
+	$img   = CADA_URI . '/assets/og-share.jpg';
+	echo '<link rel="canonical" href="' . esc_url( $url ) . "\">\n";
+	echo '<meta property="og:type" content="website">' . "\n";
+	echo '<meta property="og:site_name" content="CADA">' . "\n";
+	echo '<meta property="og:title" content="' . esc_attr( $title ) . "\">\n";
+	echo '<meta property="og:description" content="' . esc_attr( $desc ) . "\">\n";
+	echo '<meta property="og:url" content="' . esc_url( $url ) . "\">\n";
+	echo '<meta property="og:image" content="' . esc_url( $img ) . "\">\n";
+	echo '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">' . "\n";
+	echo '<meta name="twitter:card" content="summary_large_image">' . "\n";
+	echo '<meta name="twitter:title" content="' . esc_attr( $title ) . "\">\n";
+	echo '<meta name="twitter:description" content="' . esc_attr( $desc ) . "\">\n";
+	echo '<meta name="twitter:image" content="' . esc_url( $img ) . "\">\n";
+	echo '<meta name="theme-color" content="#1c3657">' . "\n";
+	if ( ! has_site_icon() ) {
+		echo '<link rel="icon" href="' . esc_url( CADA_URI . '/assets/cada-logo.svg' ) . "\" type=\"image/svg+xml\">\n";
+		echo '<link rel="icon" href="' . esc_url( CADA_URI . '/assets/favicon-32.png' ) . "\" sizes=\"32x32\" type=\"image/png\">\n";
+		echo '<link rel="icon" href="' . esc_url( CADA_URI . '/assets/favicon-16.png' ) . "\" sizes=\"16x16\" type=\"image/png\">\n";
+		echo '<link rel="shortcut icon" href="' . esc_url( CADA_URI . '/assets/favicon.ico' ) . "\">\n";
+		echo '<link rel="apple-touch-icon" href="' . esc_url( CADA_URI . '/assets/apple-touch-icon.png' ) . "\">\n";
 	}
-	if ( ! has_site_icon() ) { echo '<link rel="icon" href="' . esc_url( CADA_URI . '/assets/cada-logo.svg' ) . "\" type=\"image/svg+xml\">\n"; }
 	echo "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n";
 }, 1 );
 

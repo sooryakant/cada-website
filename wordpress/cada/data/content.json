@@ -90,10 +90,10 @@
    "order": 0
   },
   {
-   "slug": "track",
-   "name": "Track an enquiry",
-   "title": "Track an enquiry | CADA",
-   "desc": "Check the status of an enquiry sent to CADA.",
+   "slug": "privacy",
+   "name": "Privacy policy",
+   "title": "Privacy policy | CADA",
+   "desc": "How CADA collects, uses and protects the information you share through this website.",
    "teaser": "",
    "order": 0
   }
@@ -211,7 +211,7 @@
    "id": "help",
    "title": "Get help",
    "lead": "Tell us who you are and we'll point you to the right person.",
-   "body": "<div class=\"eyebrow\">Already enquired?</div><h3 style=\"font-size:24px\">Track your enquiry</h3><p style=\"color:var(--grey);margin:8px 0 18px\">Every enquiry gets a reference number. See where yours stands.</p><a class=\"btn ghost\" href=\"/track/\">Track an enquiry</a><hr style=\"border:0;border-top:1px solid var(--line);margin:26px 0\"><h3 style=\"font-size:20px\">Prefer to talk?</h3><p style=\"color:var(--grey);margin-top:6px\">See our address and how to reach us.</p><a class=\"more\" href=\"/contact/\">Contact CADA</a>",
+   "body": "<div class=\"eyebrow\">Ready to talk?</div><h3 style=\"font-size:24px\">Enquire about space</h3><p style=\"color:var(--grey);margin:8px 0 18px\">Tell us what you need and our team will get back to you within 2 business days.</p><a class=\"btn\" href=\"/contact/\" data-enquire>Enquire now</a><hr style=\"border:0;border-top:1px solid var(--line);margin:26px 0\"><h3 style=\"font-size:20px\">Prefer to talk?</h3><p style=\"color:var(--grey);margin-top:6px\">See our address and how to reach us.</p><a class=\"more\" href=\"/contact/\">Contact CADA</a>",
    "page": "home",
    "order": 100
   },
@@ -805,7 +805,7 @@
    "cls": "alt",
    "eyebrow": "Get in touch",
    "title": "Send an enquiry.",
-   "lead": "Any organisation can reach us. Share your requirement, attach your details, or both. Every enquiry gets a reference number you can track.",
+   "lead": "Any organisation can reach us. Share your requirement, attach your details, or both, and our team will get back to you within 2 business days.",
    "page": "contact",
    "order": 20,
    "link_text": "",
@@ -814,7 +814,7 @@
   },
   {
    "layout": "section",
-   "body": "<div class=\"visit\"><div><div class=\"addr reveal\"><h3>Email</h3><p>[cada_email link=\"1\"]</p></div><div class=\"addr reveal\"><h3>Registered office</h3><p>Chettinad Aerospace Development Alliance<br>[Address to be confirmed]<br>Tamil Nadu, India</p></div><div class=\"addr reveal\"><h3>Corridor site office</h3><p>Karaikudi airstrip, Kanadukathan<br>Sivaganga district, Tamil Nadu</p><ul class=\"dist\"><li><span>Madurai Airport</span><b>about 105 km</b></li><li><span>Tiruchirappalli International Airport</span><b>about 85 km</b></li><li><span>Karaikudi Junction</span><b>about 14 km</b></li></ul><a class=\"more\" href=\"https://www.google.com/maps/search/?api=1&query=Chettinad+Airport+Kanadukathan\" target=\"_blank\" rel=\"noopener\">Open in Google Maps</a></div></div><div class=\"map2 reveal\">[cada_map]</div></div>",
+   "body": "<div class=\"visit\"><div><div class=\"addr reveal\"><h3>Email</h3><p>[cada_email link=\"1\"]</p></div><div class=\"addr reveal\"><h3>Corridor site office</h3><p>Karaikudi airstrip, Kanadukathan<br>Sivaganga district, Tamil Nadu</p><ul class=\"dist\"><li><span>Madurai Airport</span><b>about 105 km</b></li><li><span>Tiruchirappalli International Airport</span><b>about 85 km</b></li><li><span>Karaikudi Junction</span><b>about 14 km</b></li></ul><a class=\"more\" href=\"https://www.google.com/maps/search/?api=1&query=Chettinad+Airport+Kanadukathan\" target=\"_blank\" rel=\"noopener\">Open in Google Maps</a></div></div><div class=\"map2 reveal\">[cada_map]</div></div>",
    "id": "visit",
    "cls": "",
    "eyebrow": "Visit",
@@ -878,10 +878,22 @@
    "order": 30
   },
   {
-   "layout": "bare",
-   "body": "[cada_track]",
-   "page": "track",
+   "layout": "hero",
+   "title": "Privacy policy.",
+   "lead": "How the Chettinad Aerospace Development Alliance collects, uses and protects the information you share with us.",
+   "image": "hero-invest.jpg",
+   "alt": "Industrial buildings under a misty sky",
+   "crumb": "Privacy",
+   "cls": "page",
+   "body": "",
+   "page": "privacy",
    "order": 10
+  },
+  {
+   "layout": "bare",
+   "body": "<section class=\"sec\"><div class=\"wrap narrow\" style=\"max-width:820px\">\n <p style=\"color:var(--grey)\">Last updated 25 December 2026.</p>\n <p>This policy explains how the Chettinad Aerospace Development Alliance (“CADA”, “we”) handles the personal information you share through this website, mainly through our enquiry form. By sending an enquiry, you agree to the use of your information as set out below.</p>\n <h2 style=\"font-size:20px;color:var(--navy);margin:34px 0 10px\">What we collect</h2>\n <p>When you send an enquiry, we collect the details you provide: your name, work email, mobile number, organisation, designation, the nature of your requirement, and any file you choose to attach. We also record the date and type of your enquiry.</p>\n <h2 style=\"font-size:20px;color:var(--navy);margin:34px 0 10px\">How we use it</h2>\n <p>We use your information only to respond to your enquiry and to follow up with you about the facilities, partnership or information you asked about. We do not use it for unrelated marketing, and we do not sell or rent it to anyone.</p>\n <h2 style=\"font-size:20px;color:var(--navy);margin:34px 0 10px\">How it is stored and who sees it</h2>\n <p>Enquiries are recorded securely and made available to the CADA team and the facilitation partner handling your request. Attachments are recorded by name. Access is limited to the people who need it to respond to you.</p>\n <h2 style=\"font-size:20px;color:var(--navy);margin:34px 0 10px\">Sharing</h2>\n <p>We share your details only with people within CADA and its alliance and government partners who need them to respond to your enquiry, and only for that purpose. We do not sell or rent your information or use it for advertising.</p>\n <h2 style=\"font-size:20px;color:var(--navy);margin:34px 0 10px\">Cookies</h2>\n <p>This website does not use advertising or tracking cookies. If you choose “save draft” on the enquiry form, a copy of your draft is stored on your own device only, so you can finish later; it is not sent to us until you submit.</p>\n <h2 style=\"font-size:20px;color:var(--navy);margin:34px 0 10px\">Keeping and deleting your information</h2>\n <p>We keep enquiry records for as long as we need them to respond to you and to maintain our records. You can ask us to tell you what information we hold about you, to correct it, or to delete it, by emailing [cada_email link=\"1\"]. We will act on reasonable requests.</p>\n <h2 style=\"font-size:20px;color:var(--navy);margin:34px 0 10px\">Contact</h2>\n <p>For any question about this policy or your information, write to [cada_email link=\"1\"].</p>\n <h2 style=\"font-size:20px;color:var(--navy);margin:34px 0 10px\">Changes to this policy</h2>\n <p>We may update this policy from time to time. The date at the top shows when it was last changed.</p>\n</div></section>",
+   "page": "privacy",
+   "order": 20
   }
  ],
  "cards": [
@@ -1454,12 +1466,12 @@
   },
   {
    "set": "thanks-next",
-   "title": "Track your enquiry",
-   "text": "See every enquiry sent from this device.",
-   "icon": "list",
-   "href": "/track/",
+   "title": "Explore spaces and land",
+   "text": "Units, hangars and land parcels at the corridor.",
+   "icon": "pin",
+   "href": "/find-space/",
    "feature": 0,
-   "go": "Track →",
+   "go": "See spaces →",
    "order": 30
   },
   {
@@ -2136,7 +2148,7 @@
   {
    "group": "contact",
    "q": "How quickly will I hear back?",
-   "a": "Enquiries get a reference number at once, and our team responds within 2 business days."
+   "a": "Our team responds to every enquiry within 2 business days."
   },
   {
    "group": "contact",
@@ -2304,8 +2316,8 @@
     "desc": ""
    },
    {
-    "label": "Track an enquiry",
-    "url": "/track/",
+    "label": "Privacy policy",
+    "url": "/privacy/",
     "desc": ""
    }
   ]
@@ -2319,7 +2331,7 @@
   "footer_name": "Chettinad Aerospace<br>Development Alliance",
   "footer_desc": "An integrated aerospace and drone corridor and industry alliance at the Karaikudi airstrip, Tamil Nadu.",
   "footer_copy": "© 2026 Chettinad Aerospace Development Alliance.",
-  "footer_note": "Prototype for discussion. Figures, listings and contact details are illustrative.",
+  "footer_note": "<a href=\"/privacy/\">Privacy policy</a>",
   "form_endpoint": "https://script.google.com/macros/s/AKfycbzzL1mR2zgFronc3lx6WY2sXOaM2wVYPS3NVTgpc0tEtc_cZXlCz1Hv2moLS0xv2vt1/exec",
   "map_lat": "10.1600",
   "map_lng": "78.7870",
@@ -2331,7 +2343,7 @@
   "drawer_intro": "Government body, company, institution or investor: tell us what you need or attach your details. Our team replies within 2 business days.",
   "partner_cats": "partner | Partners\ngov | Government",
   "space_cats": "ready | Ready-built\nclean | Clean room\nhangar | Hangars\nland | Land\noffice | Office and R&D\nwarehouse | Warehouses",
-  "search_index": "Spaces and land | Ready-built units, clean rooms, hangars and land parcels | /find-space/ | space unit factory hangar land plot lease rent | top\nMaster plan and zones | Five zones around the airstrip | /find-space/#plan | zone map layout campus\nSpecifications by space type | Clear heights, floor loading, power | /find-space/#specs | specs height loading power crane\nHow to secure space | Five steps from enquiry to move-in | /find-space/#process | process steps lease apply\nWhy CADA | What the corridor offers companies | /business/ | business invest benefits | top\nSectors we serve | Aerostructures, propulsion, avionics, MRO, drones, space | /business/#sectors | sector drone space mro avionics\nShared facilities | NDT lab, metrology, tool room, bonded warehouse | /business/#facilities | facility lab testing ndt\nTest and certify | Flight testing and certification support at the airstrip | /business/#testing | test certify flight bvlos drone | top\nSupport and incentives | Facilitation, policy support and early-tenant benefits | /business/#incentives | incentive subsidy policy invest\nAbout CADA | Who we are, purpose and the four pillars | /about/ | about vision mission | top\nLeadership | Ampa Palaniappan, Maj Gen M. Indrabalan, Krishna Kumar | /about/#leadership | leadership board chairman director partner palaniappan indrabalan krishna kumar\nOur partners | VDUT-AI, Alpha Investment Capital, Government of Tamil Nadu, TIDCO, Guidance Tamil Nadu | /about/#members | members partners alliance tidco guidance government tamil nadu vdut alpha\nRoadmap | Milestones to full build-out | /about/#roadmap | timeline phase roadmap\nConnectivity | Airports, rail, port and digital links | /connectivity/ | airport madurai trichy rail port road distance\nSustainability | Renewable power, water and green cover | /sustainability/ | green solar water\nTalent | Skills, training and careers | /talent/ | jobs careers skills training university\nCommunity | Events and the people around the corridor | /community/ | events community\nNews and stories | The latest from CADA | /news/ | news media press\nContact | Email, address and enquiry form | /contact/ | contact email address visit | top\nTrack an enquiry | See the status of an enquiry you sent | /track/ | track status reference\nDownload brochure | CADA overview (PDF) | #brochure | brochure pdf download"
+  "search_index": "Spaces and land | Ready-built units, clean rooms, hangars and land parcels | /find-space/ | space unit factory hangar land plot lease rent | top\nMaster plan and zones | Five zones around the airstrip | /find-space/#plan | zone map layout campus\nSpecifications by space type | Clear heights, floor loading, power | /find-space/#specs | specs height loading power crane\nHow to secure space | Five steps from enquiry to move-in | /find-space/#process | process steps lease apply\nWhy CADA | What the corridor offers companies | /business/ | business invest benefits | top\nSectors we serve | Aerostructures, propulsion, avionics, MRO, drones, space | /business/#sectors | sector drone space mro avionics\nShared facilities | NDT lab, metrology, tool room, bonded warehouse | /business/#facilities | facility lab testing ndt\nTest and certify | Flight testing and certification support at the airstrip | /business/#testing | test certify flight bvlos drone | top\nSupport and incentives | Facilitation, policy support and early-tenant benefits | /business/#incentives | incentive subsidy policy invest\nAbout CADA | Who we are, purpose and the four pillars | /about/ | about vision mission | top\nLeadership | Ampa Palaniappan, Maj Gen M. Indrabalan, Krishna Kumar | /about/#leadership | leadership board chairman director partner palaniappan indrabalan krishna kumar\nOur partners | VDUT-AI, Alpha Investment Capital, Government of Tamil Nadu, TIDCO, Guidance Tamil Nadu | /about/#members | members partners alliance tidco guidance government tamil nadu vdut alpha\nRoadmap | Milestones to full build-out | /about/#roadmap | timeline phase roadmap\nConnectivity | Airports, rail, port and digital links | /connectivity/ | airport madurai trichy rail port road distance\nSustainability | Renewable power, water and green cover | /sustainability/ | green solar water\nTalent | Skills, training and careers | /talent/ | jobs careers skills training university\nCommunity | Events and the people around the corridor | /community/ | events community\nNews and stories | The latest from CADA | /news/ | news media press\nContact | Email, address and enquiry form | /contact/ | contact email address visit | top\nDownload brochure | CADA overview (PDF) | #brochure | brochure pdf download"
  },
  "images": [
   "air.jpg",

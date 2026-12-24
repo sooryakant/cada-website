@@ -61,7 +61,7 @@ function cada_header() {
 			$mob[] = ' <a class="item' . ( $on ? ' on' : '' ) . '" href="' . esc_url( $item['url'] ) . '">' . esc_html( $item['label'] ) . '</a>';
 		}
 	}
-	$track = esc_url( cada_page_url( 'track' ) ); $contact = esc_url( cada_page_url( 'contact' ) ); $root = esc_url( home_url( '/' ) );
+	$contact = esc_url( cada_page_url( 'contact' ) ); $root = esc_url( home_url( '/' ) );
 	$announce = '';
 	if ( cada_opt( 'announce_text' ) ) {
 		$more = cada_opt( 'announce_link_text' ) ? ' <a href="' . esc_url( cada_link( cada_opt( 'announce_link_url' ) ) ) . '">' . esc_html( cada_opt( 'announce_link_text' ) ) . '</a>' : '';
@@ -77,7 +77,6 @@ function cada_header() {
   </nav>
   <div class="tools">
    <button class="tool" type="button" data-open-search aria-label="Search the site">' . cada_icon( 'search' ) . '</button>
-   <a class="tool s-hide" href="' . $track . '" aria-label="Track your enquiries">' . cada_icon( 'list' ) . '<span class="trk-count" hidden>0</span></a>
    <a class="btn" href="' . $contact . '" data-enquire>Enquire now</a>
    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
   </div>
@@ -86,7 +85,6 @@ function cada_header() {
 <nav class="mnav" id="mnav" aria-label="Menu">
  <a class="item' . ( $home ? ' on' : '' ) . '" href="' . $root . '">Home</a>
 ' . implode( "\n", $mob ) . '
- <a class="item" href="' . $track . '">Track an enquiry</a>
  <a class="btn" href="' . $contact . '" data-enquire>Enquire now</a>
 </nav>
 ';

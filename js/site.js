@@ -166,32 +166,17 @@ $$('form.enq').forEach(initForm);
 /* home routes open the drawer with a type */
 $$('.route[data-type]').forEach(b=>b.addEventListener('click',()=>openDrawer({type:b.dataset.type})));
 
-/* ---------- enquiry status (thank-you + track) ---------- */
-const STEPS=[['Received','Logged in CADA’s enquiry register.'],['Under review','Checked by the facilitation desk.'],['Response sent','A desk officer replies by email or phone.'],['Site visit','Optional visit to the hub.']];
-function stage(rec){const mins=(Date.now()-rec.at)/60000;return mins<2?0:mins<60*24*2?1:2}
+/* ---------- enquiry confirmation (thank-you) ---------- */
 function fmtDate(t){return new Date(t).toLocaleString('en-IN',{dateStyle:'medium',timeStyle:'short'})}
 function due(t){const d=new Date(t);let n=0;while(n<2){d.setDate(d.getDate()+1);if(d.getDay()%6)n++}return d.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long'})}
-function esc(s){return String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
-function timeline(rec){const s=stage(rec);return `<ol class="status">${STEPS.map((x,i)=>`<li class="${i<s?'done':i===s?'now':''}"><b>${x[0]}</b><span>${i===0?fmtDate(rec.at):x[1]}</span></li>`).join('')}</ol>`}
 (function thanks(){
   const box=$('#thanks');if(!box)return;
   const ref=new URLSearchParams(location.search).get('ref')||(()=>{try{return sessionStorage.getItem('cada_last')}catch(e){return null}})();
   const rec=store.get('cada_enquiries',[]).find(x=>x.ref===ref);
-  if(!rec){box.innerHTML=`<div class="wrap narrow"><h1>We couldn’t find that enquiry.</h1><p class="lead">It may have been sent from another browser or device. You can <a href="track.html">look it up</a> or <a href="contact.html">send a new one</a>.</p></div>`;box.hidden=false;return}
+  if(!rec){box.innerHTML=`<div class="wrap narrow"><h1>Thank you.</h1><p class="lead">Your enquiry has been sent to CADA and our team will get back to you within 2 business days. You can also email <a href="mailto:info@cada-india.com">info@cada-india.com</a>, or <a href="contact.html">send another enquiry</a>.</p></div>`;box.hidden=false;return}
   $$('[data-fill]',box).forEach(el=>{const k=el.dataset.fill;el.textContent=k==='at'?fmtDate(rec.at):k==='due'?due(rec.at):(rec[k]||'—')});
-  $('#thanks-status').innerHTML=timeline(rec);
   $$('[data-if]',box).forEach(el=>{if(!rec[el.dataset.if])el.remove()});
   box.hidden=false;
-})();
-(function track(){
-  const root=$('#track');if(!root)return;
-  const listEl=$('#track-list'),form=$('#track-form'),out=$('#track-result');
-  function card(r){return `<article class="trk"><div class="th"><div><small>${esc(r.typeLabel)}</small><h3>${esc(r.ref)}</h3></div><span class="pill p${stage(r)}">${STEPS[stage(r)][0]}</span></div><dl><div><dt>Submitted</dt><dd>${fmtDate(r.at)}</dd></div><div><dt>Organisation</dt><dd>${esc(r.company)}</dd></div>${r.space?`<div><dt>Space</dt><dd>${esc(r.space)}</dd></div>`:''}${r.file?`<div><dt>Attached</dt><dd>${esc(r.file)}</dd></div>`:''}<div><dt>Contact</dt><dd>${esc(r.first)} ${esc(r.last)}</dd></div></dl>${timeline(r)}<div class="tf"><a href="thank-you.html?ref=${encodeURIComponent(r.ref)}">View confirmation</a><button type="button" data-del="${esc(r.ref)}">Remove from this device</button></div></article>`}
-  function render(){const list=store.get('cada_enquiries',[]);listEl.innerHTML=list.length?list.map(card).join(''):'<p class="empty">No enquiries saved on this device yet. <a href="#" data-enquire-js>Send one</a> and it will appear here.</p>';
-    $$('[data-del]',listEl).forEach(b=>b.addEventListener('click',()=>{store.set('cada_enquiries',store.get('cada_enquiries',[]).filter(x=>x.ref!==b.dataset.del));render()}));
-    const ej=$('[data-enquire-js]',listEl);ej&&ej.addEventListener('click',e=>{e.preventDefault();openDrawer({})})}
-  form.addEventListener('submit',e=>{e.preventDefault();const q=form.elements.ref.value.trim().toUpperCase();const r=store.get('cada_enquiries',[]).find(x=>x.ref===q);out.innerHTML=r?card(r):`<p class="empty">No enquiry with reference <b>${esc(q)}</b> on this device. Enquiries made on another device won’t show here.</p>`;$$('[data-del]',out).forEach(b=>b.addEventListener('click',()=>{store.set('cada_enquiries',store.get('cada_enquiries',[]).filter(x=>x.ref!==b.dataset.del));out.innerHTML='';render()}))});
-  render();
 })();
 /* master plan: zone highlight */
 (function(){const map=$('#planmap');if(!map)return;const lis=$$('.zones li');
@@ -199,6 +184,4 @@ function timeline(rec){const s=stage(rec);return `<ol class="status">${STEPS.map
   lis.forEach(l=>{['mouseenter','focus'].forEach(ev=>l.addEventListener(ev,()=>hl(l.dataset.z)));['mouseleave','blur'].forEach(ev=>l.addEventListener(ev,()=>hl(null)))});
   $$('g.z',map).forEach(g=>{g.addEventListener('mouseenter',()=>hl(g.dataset.z));g.addEventListener('mouseleave',()=>hl(null))});
 })();
-/* header badge: number of saved enquiries */
-(function(){const n=store.get('cada_enquiries',[]).length;$$('.trk-count').forEach(el=>{el.textContent=n;el.hidden=!n})})();
 })();

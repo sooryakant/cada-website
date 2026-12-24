@@ -126,7 +126,7 @@ function cada_guide_page() {
 	echo '<li><strong>Links.</strong> Write links to your own pages as <code>/about/</code> or <code>/business/#testing</code>. Use <code>#brochure</code> to link to the brochure file.</li>';
 	echo '<li><strong>Adding a page.</strong> Pages &gt; Add New, give it a title, publish, then add sections to it from the "Sections on this page" box and add it to a menu.</li>';
 	echo '<li><strong>Undo.</strong> Sections keep their history: open a section and use "Revisions" to go back to an earlier version.</li>';
-	echo '<li><strong>Do not rename</strong> the web addresses (slugs) of the Contact, Track and Enquiry received pages. The enquiry form relies on them.</li>';
+	echo '<li><strong>Do not rename</strong> the web addresses (slugs) of the Contact and Enquiry received pages. The enquiry form relies on them.</li>';
 	echo '</ul>';
 	echo '<h2>Square-bracket codes</h2><p><code>[cada_cards set="…" cols="c2|c3" hover="0" style="summary|process|event"]</code>, <code>[cada_stats group="home|sustainability|talent"]</code>, <code>[cada_leaders]</code>, <code>[cada_roadmap]</code>, <code>[cada_spaces]</code>, <code>[cada_plan]</code>, <code>[cada_partners limit="6" filters="0"]</code>, <code>[cada_stories kind="news" limit="3"]</code>, <code>[cada_news]</code>, <code>[cada_faq group="spaces|contact"]</code>, <code>[cada_map]</code>, <code>[cada_email link="1"]</code>, <code>[cada_enquiry_form id="contact-form"]</code>, <code>[cada_pillars]</code>, <code>[cada_quick]</code>, <code>[cada_icon name="arrow" class="ico"]</code>.</p>';
 	cada_import_panel();

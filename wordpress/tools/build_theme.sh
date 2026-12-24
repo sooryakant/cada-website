@@ -10,7 +10,7 @@ rm -rf wordpress/cada/assets && mkdir -p wordpress/cada/assets
 python3 - <<'PY'
 import json, re, shutil, pathlib
 d = json.load(open('wordpress/cada/data/content.json'))
-need = set(d['images']) | {'cada-logo.svg'} | set(re.findall(r'url\(\.\./assets/([^)]+)\)', open('wordpress/cada/css/site.css').read()))
+need = set(d['images']) | {'cada-logo.svg', 'favicon.ico', 'favicon-16.png', 'favicon-32.png', 'apple-touch-icon.png', 'og-share.jpg'} | set(re.findall(r'url\(\.\./assets/([^)]+)\)', open('wordpress/cada/css/site.css').read()))
 for f in sorted(need): shutil.copy2(pathlib.Path('assets') / f, pathlib.Path('wordpress/cada/assets') / f)
 print(len(need), 'assets copied')
 PY

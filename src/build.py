@@ -1,6 +1,7 @@
 """CADA website v3 builder. Run from anywhere; writes into the repo."""
 import re, os, json, html
 R='/home/claude/cada-website'
+SITE='https://www.cada-india.com'
 V='/home/claude/pdfwork/v3'
 SRC=open('/home/claude/pdfwork/index.single.html').read()
 def section(id_): return re.search(r'<section[^>]*id="%s"[^>]*>.*?</section>'%re.escape(id_),SRC,re.S).group(0)
@@ -198,7 +199,6 @@ def header(page):
   </nav>
   <div class="tools">
    <button class="tool" type="button" data-open-search aria-label="Search the site">{svg(IC['search'])}</button>
-   <a class="tool s-hide" href="track.html" aria-label="Track your enquiries">{svg(IC['list'])}<span class="trk-count" hidden>0</span></a>
    <a class="btn" href="contact.html" data-enquire>Enquire now</a>
    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
   </div>
@@ -207,7 +207,6 @@ def header(page):
 <nav class="mnav" id="mnav" aria-label="Menu">
  <a class="item{' on' if home else ''}" href="index.html">Home</a>
 {chr(10).join(mob)}
- <a class="item" href="track.html">Track an enquiry</a>
  <a class="btn" href="contact.html" data-enquire>Enquire now</a>
 </nav>'''
 
@@ -251,11 +250,11 @@ def enq_form(fid):
    <label class="drop" for="{{fid}}-file"><input id="{{fid}}-file" name="file" type="file" accept=".pdf,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.png,.jpg,.jpeg" aria-describedby="{{fid}}-file-e">{svg(IC['dl'],'dzi')}<span class="dz-t">Drag a file here or <b>browse</b></span></label>
    <div class="file-chip" hidden><span class="fc-i">{svg(IC['doc'],'ico')}</span><span class="fc-n"></span><span class="fc-s"></span><button type="button" class="fc-x" aria-label="Remove file">{svg(IC['x'],'ico')}</button></div>
    <div class="err" id="{{fid}}-file-e" hidden></div></div>
-  <label class="chk"><input type="checkbox" name="consent" aria-describedby="{{fid}}-consent-e"><span>I agree that CADA may contact me about this enquiry. <span class="req">*</span></span></label><div class="err" id="{{fid}}-consent-e" hidden></div>
+  <label class="chk"><input type="checkbox" name="consent" aria-describedby="{{fid}}-consent-e"><span>I agree that CADA may contact me about this enquiry, in line with the <a href="privacy.html" target="_blank" rel="noopener">privacy policy</a>. <span class="req">*</span></span></label><div class="err" id="{{fid}}-consent-e" hidden></div>
   <label class="chk"><input type="checkbox" name="human" aria-describedby="{{fid}}-human-e"><span>I confirm I’m a human, not an automated system. <span class="req">*</span></span></label><div class="err" id="{{fid}}-human-e" hidden></div>
  </fieldset>
  <div class="factions"><button class="btn" type="submit"><span>Send enquiry</span>{ARROW}</button><button class="linkbtn" type="button" data-save-draft>Save draft and continue later</button></div>
- <p class="fineprint">Your enquiry is sent to CADA and also saved on this device so you can track it. An attached file is recorded by name only for now.</p>
+ <p class="fineprint">Your enquiry is sent to CADA and our team will get back to you within 2 business days. An attached file is recorded by name only for now.</p>
 </form>'''
     return f.replace('{fid}',fid)
 
@@ -290,7 +289,6 @@ SEARCH_IDX=[
  {'t':'Community','d':'Events and the people around the corridor','u':'community.html','k':'events community'},
  {'t':'News and stories','d':'The latest from CADA','u':'news.html','k':'news media press'},
  {'t':'Contact','d':'Email, address and enquiry form','u':'contact.html','k':'contact email address visit','top':1},
- {'t':'Track an enquiry','d':'See the status of an enquiry you sent','u':'track.html','k':'track status reference'},
  {'t':'Download brochure','d':'CADA overview (PDF)','u':'assets/cada-brochure.pdf','k':'brochure pdf download'},
 ]
 SEARCH=f'''<div class="search" id="search" hidden role="dialog" aria-modal="true" aria-label="Search">
@@ -313,13 +311,13 @@ def footer(page):
     <div class="bars4"><i style="background:#2D517F"></i><i style="background:#AA382E"></i><i style="background:#DEA239"></i><i style="background:#147A72"></i></div>
    </div>
    <div><h4>Explore</h4><a href="about.html">About</a><a href="business.html">Business</a><a href="find-space.html">Spaces and land</a><a href="connectivity.html">Connectivity</a><a href="sustainability.html">Sustainability</a></div>
-   <div><h4>More</h4><a href="talent.html">Talent</a><a href="community.html">Community</a><a href="news.html">News and stories</a><a href="contact.html">Contact</a><a href="track.html">Track an enquiry</a></div>
+   <div><h4>More</h4><a href="talent.html">Talent</a><a href="community.html">Community</a><a href="news.html">News and stories</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy policy</a></div>
    <div class="fcontact"><h4>Get in touch</h4><p><a href="mailto:info@cada-india.com">info@cada-india.com</a></p><p>Kanadukathan, Sivaganga district, Tamil Nadu</p>
     <a class="btn light" href="assets/cada-brochure.pdf" download>{svg(IC['dl'],'ico')} Download brochure</a></div>
   </div>
   <div class="fine">
    <span>© 2026 Chettinad Aerospace Development Alliance.</span>
-   <span>Prototype for discussion. Figures, listings and contact details are illustrative.</span>
+   <span><a href="privacy.html">Privacy policy</a></span>
   </div>
  </div>
 </footer>
@@ -330,7 +328,9 @@ def footer(page):
 </html>
 '''
 
-def head(title,desc):
+def head(title,desc,fname='index.html'):
+    url=SITE+'/'+('' if fname=='index.html' else fname)
+    img=SITE+'/assets/og-share.jpg'
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -338,7 +338,25 @@ def head(title,desc):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CADA">
+<meta property="og:title" content="{html.escape(title,quote=True)}">
+<meta property="og:description" content="{html.escape(desc,quote=True)}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{img}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{html.escape(title,quote=True)}">
+<meta name="twitter:description" content="{html.escape(desc,quote=True)}">
+<meta name="twitter:image" content="{img}">
+<meta name="theme-color" content="#1c3657">
 <link rel="icon" href="assets/cada-logo.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="shortcut icon" href="assets/favicon.ico">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -346,7 +364,8 @@ def head(title,desc):
 </head>'''
 
 def page(fname,title,desc,body,dark_hero=True):
-    html_=head(title,desc)+f'\n<body data-page="{fname}">\n'+header(fname)+'\n<main id="main">\n'+body+'\n</main>\n'+footer(fname)
+    html_=head(title,desc,fname)+f'\n<body data-page="{fname}">\n'+header(fname)+'\n<main id="main">\n'+body+'\n</main>\n'+footer(fname)
+    html_=re.sub(r'<img (?![^>]*\balt=)', '<img alt="" ', html_)
     open(f'{R}/{fname}','w').write(html_)
 
 def hero(title,lead,img,alt,crumb,btns=''):
@@ -452,7 +471,7 @@ h_talent=sec(media('hero-talent.jpg','Engineer at a test bench','''<div class="e
 h_quote=sec('''<div class="quote2 reveal"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c0-10 5-18 14-22l2 4c-5 3-8 7-8 11h7v12H8zm22 0c0-10 5-18 14-22l2 4c-5 3-8 7-8 11h7v12H30z"/></svg><div><blockquote>We are building the place where India's next generation of aircraft, drones and space systems will be designed, tested and made.</blockquote><cite>Chettinad Aerospace Development Alliance</cite></div></div>''',cls='alt')
 h_stories=sec('<div class="stories">'+''.join(story(*n) for n in NEWS_REAL)+'</div>',cls='alt',title='Latest from CADA.',link='<a class="more" href="news.html">View all</a>')
 h_help=section('help')
-h_help=re.sub(r'<form id="f".*?</form>','''<div class="inline-form reveal"><div class="eyebrow">Already enquired?</div><h3 style="font-size:24px">Track your enquiry</h3><p style="color:var(--grey);margin:8px 0 18px">Every enquiry gets a reference number. See where yours stands.</p><a class="btn ghost" href="track.html">Track an enquiry</a><hr style="border:0;border-top:1px solid var(--line);margin:26px 0"><h3 style="font-size:20px">Prefer to talk?</h3><p style="color:var(--grey);margin-top:6px">See our address and how to reach us.</p><a class="more" href="contact.html">Contact CADA</a></div>''',h_help,flags=re.S)
+h_help=re.sub(r'<form id="f".*?</form>','''<div class="inline-form reveal"><div class="eyebrow">Ready to talk?</div><h3 style="font-size:24px">Enquire about space</h3><p style="color:var(--grey);margin:8px 0 18px">Tell us what you need and our team will get back to you within 2 business days.</p><a class="btn" href="contact.html" data-enquire>Enquire now</a><hr style="border:0;border-top:1px solid var(--line);margin:26px 0"><h3 style="font-size:20px">Prefer to talk?</h3><p style="color:var(--grey);margin-top:6px">See our address and how to reach us.</p><a class="more" href="contact.html">Contact CADA</a></div>''',h_help,flags=re.S)
 for t,k in [('Setting up a company','invest'),('Research collaboration','alliance'),('Government and institutions','general'),('Investment','invest')]:
     h_help=h_help.replace(f'data-topic="{t}"',f'data-type="{k}"')
 h_cta=cta2('Ready to build with CADA?','Talk to our team about space, incentives and timelines.')
@@ -594,15 +613,15 @@ DESKS=[('#2D517F','Desk 01','Investment and leasing','Space, land, hangars and i
        ('#b97c14','Desk 04','Media and communications','Press, interviews and images.',['media@cada.example'],'general','Contact media'),
        ('#6b7680','Desk 05','Site visits and tours','Visit the corridor and the airstrip.',['visits@cada.example'],'invest','Schedule a visit')]
 desks='<div class="desks">'+''.join(f'<div class="desk reveal" style="--c:{c}"><small>{n}</small><h3>{t}</h3><p>{d}</p><ul>'+''.join(f'<li><b>{x}</b></li>' for x in li)+f'</ul><button class="go" type="button" data-enquire data-type="{ty}">{b} →</button></div>' for c,n,t,d,li,ty,b in DESKS)+f'<div class="desk reveal" style="--c:var(--navy);background:var(--ivory)"><small>Already enquired?</small><h3>Track an enquiry</h3><p>See the status of an enquiry using its reference number.</p><a class="go" href="track.html" style="margin-top:auto">Track now →</a></div></div>'
-CFAQ=[('How quickly will I hear back?','Enquiries get a reference number at once, and our team responds within 2 business days.'),
+CFAQ=[('How quickly will I hear back?','Our team responds to every enquiry within 2 business days.'),
       ('Can I visit the corridor?','Yes. Send an enquiry to book a guided visit of the corridor and the airstrip.'),
       ('Do you sign NDAs before sharing details?','Yes. NDAs can be signed before detailed technical or commercial information is shared.'),
       ('Which airport should international visitors use?','Tiruchirappalli International Airport and Madurai Airport are the closest, each about 85 to 100 km away.')]
 gmaps='https://www.google.com/maps/search/?api=1&query=Chettinad+Airport+Kanadukathan'
-visit=f'''<div class="visit"><div><div class="addr reveal"><h3>Email</h3><p><a href="mailto:info@cada-india.com">info@cada-india.com</a></p></div><div class="addr reveal"><h3>Registered office</h3><p>Chettinad Aerospace Development Alliance<br>[Address to be confirmed]<br>Tamil Nadu, India</p></div><div class="addr reveal"><h3>Corridor site office</h3><p>Karaikudi airstrip, Kanadukathan<br>Sivaganga district, Tamil Nadu</p><ul class="dist"><li><span>Madurai Airport</span><b>about 105 km</b></li><li><span>Tiruchirappalli International Airport</span><b>about 85 km</b></li><li><span>Karaikudi Junction</span><b>about 14 km</b></li></ul><a class="more" href="{gmaps}" target="_blank" rel="noopener">Open in Google Maps</a></div></div><div class="map2 reveal">{gmap_embed()}</div></div>'''
+visit=f'''<div class="visit"><div><div class="addr reveal"><h3>Email</h3><p><a href="mailto:info@cada-india.com">info@cada-india.com</a></p></div><div class="addr reveal"><h3>Corridor site office</h3><p>Karaikudi airstrip, Kanadukathan<br>Sivaganga district, Tamil Nadu</p><ul class="dist"><li><span>Madurai Airport</span><b>about 105 km</b></li><li><span>Tiruchirappalli International Airport</span><b>about 85 km</b></li><li><span>Karaikudi Junction</span><b>about 14 km</b></li></ul><a class="more" href="{gmaps}" target="_blank" rel="noopener">Open in Google Maps</a></div></div><div class="map2 reveal">{gmap_embed()}</div></div>'''
 con_body='\n'.join([
  hero('Let’s build together.','Whether you’re exploring a facility, a partnership or have a general question, send us a note and we’ll get back to you.','hero-invest.jpg','Rows of industrial buildings under a misty sky','Contact'),
- sec(f'<div class="inline-form reveal">{enq_form("contact-form")}</div>',id_='form',cls='alt',eyebrow='Get in touch',title='Send an enquiry.',lead='Any organisation can reach us. Share your requirement, attach your details, or both. Every enquiry gets a reference number you can track.'),
+ sec(f'<div class="inline-form reveal">{enq_form("contact-form")}</div>',id_='form',cls='alt',eyebrow='Get in touch',title='Send an enquiry.',lead='Any organisation can reach us. Share your requirement, attach your details, or both, and our team will get back to you within 2 business days.'),
  sec(visit,id_='visit',eyebrow='Visit',title='Visit us.'),
  sec(faq(CFAQ),cls='alt',eyebrow='Questions',title='Frequently asked questions.'),
  cta2('Reserve a briefing slot.','Our team can walk you through the corridor, the spaces and the timelines.')])
@@ -613,33 +632,56 @@ ty_body=f'''<section class="ty"><div class="wrap" id="thanks" hidden>
  <div class="mark">{svg('<path d="M5 12.5l4.5 4.5L19 7.5"/>')}</div>
  <div class="eyebrow" style="justify-content:center">Enquiry received</div>
  <h1>Thank you, <span data-fill="first"></span>.</h1>
- <p class="lead">Your enquiry has been logged with the Chettinad Aerospace Development Alliance.</p>
+ <p class="lead">Your enquiry has been sent to the Chettinad Aerospace Development Alliance. Our team will review your requirement and contact you by <b data-fill="due"></b>.</p>
  <div class="refbox">
-  <div class="refhead"><div><small>Reference number</small><b data-fill="ref"></b></div><span class="sent">{svg(IC['mail'],'ico')} Confirmation to <b data-fill="email"></b></span></div>
-  <p class="note">Our team will review your requirement and contact you by <b data-fill="due"></b>. Quote your reference number in any follow-up.</p>
   <dl class="kv"><div><dt>Enquiry type</dt><dd data-fill="typeLabel"></dd></div><div data-if="orgtype"><dt>Organisation type</dt><dd data-fill="orgtype"></dd></div><div data-if="space"><dt>Space</dt><dd data-fill="space"></dd></div><div><dt>Organisation</dt><dd data-fill="company"></dd></div><div data-if="file"><dt>Attached</dt><dd data-fill="file"></dd></div><div><dt>Submitted</dt><dd data-fill="at"></dd></div></dl>
-  <div id="thanks-status"></div>
  </div>
- <p class="fineprint" style="margin-top:16px">Your enquiry has been received by CADA and saved on this device for tracking.</p>
 </div></section>
-{sec(cards([("dl","Download the brochure","The corridor, spaces and incentives in one PDF.",'<div class="foot"><span class="go">Download (PDF)</span></div>',"assets/cada-brochure.pdf"),("news","Read our stories","News and announcements from the corridor.",'<div class="foot"><span class="go">Stories and news →</span></div>',"news.html"),("list","Track your enquiry","See every enquiry sent from this device.",'<div class="foot"><span class="go">Track →</span></div>',"track.html")],"c3"),eyebrow="What next",title="While you wait.")}
+{sec(cards([("dl","Download the brochure","The corridor, spaces and incentives in one PDF.",'<div class="foot"><span class="go">Download (PDF)</span></div>',"assets/cada-brochure.pdf"),("news","Read our stories","News and announcements from the corridor.",'<div class="foot"><span class="go">Stories and news →</span></div>',"news.html"),("pin","Explore spaces and land","Units, hangars and land parcels at the corridor.",'<div class="foot"><span class="go">See spaces →</span></div>',"find-space.html")],"c3"),eyebrow="What next",title="While you wait.")}
 <section class="sec alt" style="padding:50px 0"><div class="wrap" style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center"><p style="font:600 18px Archivo,sans-serif;color:var(--navy)">Need help sooner? Email info@cada-india.com and we’ll get back to you.</p><div class="btns" style="margin:0"><a class="btn ghost" href="find-space.html">Back to spaces</a><a class="btn" href="index.html">Home</a></div></div></section>'''
 page('thank-you.html','Enquiry received | CADA','Your CADA enquiry has been received.',ty_body)
 
-# ================================================================== TRACK
-tr_body=f'''<section class="sec" id="track" style="padding-top:70px"><div class="wrap narrow">
- <div class="crumbs" style="color:var(--grey)"><a href="index.html" style="color:var(--blue)">Home</a><span>/</span>Track an enquiry</div>
- <h1 style="font-size:clamp(34px,4.4vw,54px);color:var(--navy)">Track an enquiry.</h1>
- <p class="lead" style="margin:12px 0 30px">Look up an enquiry by its reference number, or see every enquiry sent from this device.</p>
- <form class="lookup" id="track-form"><label class="vh" for="ref-in">Reference number</label><input id="ref-in" name="ref" placeholder="CADA-261209-0001" required><button class="btn" type="submit">Look up</button></form>
- <div id="track-result" style="margin-top:22px"></div>
- <h2 style="font-size:24px;margin:44px 0 18px">Enquiries on this device</h2>
- <div id="track-list"></div>
- <p class="fineprint" style="text-align:left;margin-top:16px">Prototype: status updates are simulated. In production, they would come from CADA’s enquiry system and arrive by email too.</p>
+# ================================================================== PRIVACY
+_pp='font-size:20px;color:var(--navy);margin:34px 0 10px'
+privacy_body=f'''{hero('Privacy policy.','How the Chettinad Aerospace Development Alliance collects, uses and protects the information you share with us.','hero-invest.jpg','Industrial buildings under a misty sky','Privacy')}
+<section class="sec"><div class="wrap narrow" style="max-width:820px">
+ <p style="color:var(--grey)">Last updated 25 December 2026.</p>
+ <p>This policy explains how the Chettinad Aerospace Development Alliance (“CADA”, “we”) handles the personal information you share through this website, mainly through our enquiry form. By sending an enquiry, you agree to the use of your information as set out below.</p>
+ <h2 style="{_pp}">What we collect</h2>
+ <p>When you send an enquiry, we collect the details you provide: your name, work email, mobile number, organisation, designation, the nature of your requirement, and any file you choose to attach. We also record the date and type of your enquiry.</p>
+ <h2 style="{_pp}">How we use it</h2>
+ <p>We use your information only to respond to your enquiry and to follow up with you about the facilities, partnership or information you asked about. We do not use it for unrelated marketing, and we do not sell or rent it to anyone.</p>
+ <h2 style="{_pp}">How it is stored and who sees it</h2>
+ <p>Enquiries are recorded securely and made available to the CADA team and the facilitation partner handling your request. Attachments are recorded by name. Access is limited to the people who need it to respond to you.</p>
+ <h2 style="{_pp}">Sharing</h2>
+ <p>We share your details only with people within CADA and its alliance and government partners who need them to respond to your enquiry, and only for that purpose. We do not sell or rent your information or use it for advertising.</p>
+ <h2 style="{_pp}">Cookies</h2>
+ <p>This website does not use advertising or tracking cookies. If you choose “save draft” on the enquiry form, a copy of your draft is stored on your own device only, so you can finish later; it is not sent to us until you submit.</p>
+ <h2 style="{_pp}">Keeping and deleting your information</h2>
+ <p>We keep enquiry records for as long as we need them to respond to you and to maintain our records. You can ask us to tell you what information we hold about you, to correct it, or to delete it, by emailing <a href="mailto:info@cada-india.com">info@cada-india.com</a>. We will act on reasonable requests.</p>
+ <h2 style="{_pp}">Contact</h2>
+ <p>For any question about this policy or your information, write to <a href="mailto:info@cada-india.com">info@cada-india.com</a>.</p>
+ <h2 style="{_pp}">Changes to this policy</h2>
+ <p>We may update this policy from time to time. The date at the top shows when it was last changed.</p>
 </div></section>'''
-page('track.html','Track an enquiry | CADA','Check the status of an enquiry sent to CADA.',tr_body)
+page('privacy.html','Privacy policy | CADA','How CADA collects, uses and protects the information you share through this website.',privacy_body)
+
+# ================================================================== 404
+nf_body=f'''<section class="sec" style="padding-top:90px;text-align:center"><div class="wrap narrow" style="max-width:640px">
+ <div class="eyebrow" style="justify-content:center">Page not found</div>
+ <h1 style="font-size:clamp(40px,6vw,72px);color:var(--navy)">404</h1>
+ <p class="lead" style="margin:14px 0 28px">The page you were looking for isn’t here. It may have moved, or the link may be wrong.</p>
+ <div class="btns" style="justify-content:center"><a class="btn" href="index.html">Back to home</a><a class="btn ghost" href="contact.html">Contact us</a></div>
+</div></section>'''
+page('404.html','Page not found | CADA','The page you were looking for could not be found.',nf_body)
 
 # ================================================================== redirects for old pages
 for old,new in [('invest.html','business.html#incentives'),('test-certify.html','business.html#testing')]:
     open(f'{R}/{old}','w').write(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Moved | CADA</title><meta http-equiv="refresh" content="0; url={new}"><link rel="canonical" href="{new}"></head><body><p>This page has moved to <a href="{new}">{new}</a>.</p></body></html>\n')
+
+# ================================================================== sitemap + robots
+_pages=['index.html','about.html','business.html','find-space.html','connectivity.html','sustainability.html','talent.html','community.html','news.html','contact.html','privacy.html']
+_urls=''.join(f'<url><loc>{SITE}/{"" if p=="index.html" else p}</loc><lastmod>2026-12-25</lastmod></url>' for p in _pages)
+open(f'{R}/sitemap.xml','w').write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{_urls}</urlset>\n')
+open(f'{R}/robots.txt','w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
 print('built v3')

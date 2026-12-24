@@ -78,7 +78,7 @@ exec(compile(part2, 'build.py[2]', 'exec'), ns)
 # ------------------------------------------------------------------ helpers
 SLUGS = {'index.html': '', 'about.html': 'about', 'business.html': 'business', 'find-space.html': 'find-space', 'connectivity.html': 'connectivity',
          'sustainability.html': 'sustainability', 'talent.html': 'talent', 'community.html': 'community', 'news.html': 'news',
-         'contact.html': 'contact', 'thank-you.html': 'thank-you', 'track.html': 'track'}
+         'contact.html': 'contact', 'thank-you.html': 'thank-you', 'privacy.html': 'privacy'}
 def fix(s):
     """Rewrite static links/assets to WordPress placeholders."""
     if not isinstance(s, str): return s
@@ -189,14 +189,12 @@ OV = {
  'talent.html': {'Building the workforce.': '[cada_stats group="talent" class="s3"]'},
  'community.html': {'Upcoming events.': '[cada_cards set="events" style="event" cols="c3"]'},
 }
-for f in ['about.html', 'business.html', 'find-space.html', 'connectivity.html', 'sustainability.html', 'talent.html', 'community.html', 'news.html', 'contact.html', 'thank-you.html', 'track.html']:
+for f in ['about.html', 'business.html', 'find-space.html', 'connectivity.html', 'sustainability.html', 'talent.html', 'community.html', 'news.html', 'contact.html', 'thank-you.html', 'privacy.html']:
     body = pages[f]['body'].replace(h['PILLARS'], '[cada_pillars]')
     if f == 'news.html':
         body = TOK_RE.sub(lambda m: tok({**json.loads(m.group(1)), 'body': '[cada_news]'}) if json.loads(m.group(1))['layout'] == 'section' else m.group(0), body)
     if f == 'thank-you.html':
         body = re.sub(r'<section class="ty">.*?</section>', '[cada_thanks]', body, flags=re.S)
-    if f == 'track.html':
-        body = '[cada_track]'
     parse_body(f, body, OV.get(f))
 for s in sections:
     assert M0 not in s.get('body', ''), s
@@ -234,8 +232,8 @@ cards = [dict(c, order=(i + 1) * 10) for name, items in card_sets.items() if nam
 
 TEASER = {SLUGS[k]: v for k, v in h['NEXT_DESC'].items()}
 page_list = [{'slug': 'home', 'name': 'Home', 'title': "CADA | Tamil Nadu's Advanced Manufacturing Ecosystem", 'desc': 'CADA is an integrated aerospace and drone park and industry alliance at the Karaikudi airstrip in Tamil Nadu.', 'order': 0, 'front': 1}]
-NAMES = dict(h['PAGES']); NAMES.update({'thank-you.html': 'Enquiry received', 'track.html': 'Track an enquiry'})
-for i, f in enumerate([p for p, _ in h['PAGES']] + ['thank-you.html', 'track.html']):
+NAMES = dict(h['PAGES']); NAMES.update({'thank-you.html': 'Enquiry received', 'privacy.html': 'Privacy policy'})
+for i, f in enumerate([p for p, _ in h['PAGES']] + ['thank-you.html', 'privacy.html']):
     page_list.append({'slug': SLUGS[f], 'name': NAMES[f], 'title': pages[f]['title'], 'desc': pages[f]['desc'], 'teaser': TEASER.get(SLUGS[f], ''), 'order': i + 1 if f in dict(h['PAGES']) else 0})
 
 def nav_item(u, t, d=''): return {'label': t, 'url': fix(f'href="{u}"')[6:-1], 'desc': d}
@@ -263,6 +261,7 @@ options = {
  'partner_cats': 'partner | Partners\ngov | Government',
  'space_cats': '\n'.join(f'{k} | {t}' for k, t in h['CATS'] if k != 'all'),
 }
+options['footer_note'] = fix(options['footer_note'])  # rewrite any link (e.g. privacy.html -> /privacy/)
 assert '10.1600,78.7870&z=15&t=h' in SRC
 
 used = set()
@@ -292,7 +291,6 @@ assert sect_opts in FORM_HTML
 (TP / 'enquiry-form.html').write_text(FORM_HTML.replace(sect_opts, '{{sectors}}'))
 ty = re.search(r'<section class="ty">.*?</section>', pages['thank-you.html']['body'], re.S).group(0)
 (TP / 'thanks.html').write_text(fix(ty))
-(TP / 'track.html').write_text(fix(pages['track.html']['body']))
 # front-end script: same file as the static site with the four page links and the endpoint made configurable
 js = (ROOT / 'src' / 'site.js').read_text()
 def sub(a, b, n=1):
@@ -302,8 +300,6 @@ def sub(a, b, n=1):
 sub("const FORM_ENDPOINT='" + options['form_endpoint'] + "';", "const WPC=window.CADA_WP||{};const FORM_ENDPOINT=WPC.endpoint||'';function wpu(k,q){const u=WPC[k]||'/';return q?u+(u.indexOf('?')<0?'?':'&')+q:u}")
 sub("try{fetch(FORM_ENDPOINT,", "try{if(FORM_ENDPOINT)fetch(FORM_ENDPOINT,")
 sub("location.href='thank-you.html?ref='+encodeURIComponent(ref)", "location.href=wpu('thanks','ref='+encodeURIComponent(ref))")
-sub('href="thank-you.html?ref=${encodeURIComponent(r.ref)}"', 'href="${wpu(\'thanks\',\'ref=\'+encodeURIComponent(r.ref))}"')
-sub('<a href="track.html">', '<a href="${wpu(\'track\')}">')
 sub('<a href="contact.html">', '<a href="${wpu(\'contact\')}">')
 assert '.html' not in js
 for d in ('js', 'css'): (ROOT / 'wordpress' / 'cada' / d).mkdir(exist_ok=True)

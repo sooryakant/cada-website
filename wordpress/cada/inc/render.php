@@ -350,4 +350,3 @@ add_shortcode( 'cada_enquiry_form', function ( $a ) {
 	return cada_enquiry_form( sanitize_html_class( $a['id'] ) );
 } );
 add_shortcode( 'cada_thanks', function () { return cada_body( file_get_contents( CADA_DIR . '/template-parts/thanks.html' ) ); } );
-add_shortcode( 'cada_track', function () { return cada_body( file_get_contents( CADA_DIR . '/template-parts/track.html' ) ); } );

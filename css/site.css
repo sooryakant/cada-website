@@ -820,3 +820,13 @@ footer .bars4 i{width:22px;height:4px}
 
 /* Honeypot (bot trap) */
 .enq .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+/* Home hub: capability band (test, train, trial, certify) */
+.connect2 .c2-cap{max-width:900px;margin:34px auto 0}
+.connect2 .c2-bridge{text-align:center;color:rgba(255,255,255,.82);font:600 18px Archivo,sans-serif;margin:0 auto 22px;max-width:620px}
+.connect2 .c2-caprow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.connect2 .c2-capcard{display:flex;flex-direction:column;align-items:flex-start;gap:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:22px 20px}
+.connect2 .c2-capcard b{font:600 17px Archivo,sans-serif;color:#fff}
+.connect2 .c2-capcard .capd{color:rgba(255,255,255,.72);font-size:14px;line-height:1.5}
+@media (max-width:760px){.connect2 .c2-caprow{grid-template-columns:1fr 1fr}}
+@media (max-width:460px){.connect2 .c2-caprow{grid-template-columns:1fr}}

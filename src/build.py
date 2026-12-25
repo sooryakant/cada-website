@@ -456,6 +456,15 @@ h_about=f'''<section class="sec connect2" id="about">
 <div class="c2-hub"><img src="assets/cada-logo.svg" alt="CADA"></div>
 <div class="c2-row"><div class="c2-chip"><span class="ci2">{svg(IC['build'])}</span><b>Manufacturers</b></div><div class="c2-chip"><span class="ci2">{svg(IC['box'])}</span><b>Suppliers</b></div><div class="c2-chip"><span class="ci2">{svg(IC['flask'])}</span><b>Researchers</b></div><div class="c2-chip"><span class="ci2">{svg(IC['shield'])}</span><b>Government</b></div></div>
 </div>
+<div class="c2-cap reveal">
+<p class="c2-bridge">One airfield to test, train, trial and certify.</p>
+<div class="c2-caprow">
+<div class="c2-capcard"><span class="ci2">{svg(IC['bolt'])}</span><b>Test</b><span class="capd">Ground and flight testing on a dedicated airstrip.</span></div>
+<div class="c2-capcard"><span class="ci2">{svg(IC['people'])}</span><b>Train</b><span class="capd">Train pilots and operators.</span></div>
+<div class="c2-capcard"><span class="ci2">{svg(IC['plane'])}</span><b>Trial</b><span class="capd">Run live flight trials before you scale up.</span></div>
+<div class="c2-capcard"><span class="ci2">{svg(IC['check'])}</span><b>Certify</b><span class="capd">A clear path to certification, with partners on hand.</span></div>
+</div>
+</div>
 <div class="c2-foot reveal"><a class="more" href="about.html">About the alliance</a></div>
 </div></section>'''
 h_pillars=f'<section>{PILLARS}</section>'

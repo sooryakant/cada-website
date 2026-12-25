@@ -1571,6 +1571,30 @@
    "order": 40
   },
   {
+   "set": "connect",
+   "icon": "bolt",
+   "title": "Test",
+   "order": 50
+  },
+  {
+   "set": "connect",
+   "icon": "people",
+   "title": "Train",
+   "order": 60
+  },
+  {
+   "set": "connect",
+   "icon": "plane",
+   "title": "Trial",
+   "order": 70
+  },
+  {
+   "set": "connect",
+   "icon": "check",
+   "title": "Certify",
+   "order": 80
+  },
+  {
    "set": "ecosystem",
    "title": "Technologists",
    "text": "Startups and engineers designing airframes, payloads and autonomy software.",

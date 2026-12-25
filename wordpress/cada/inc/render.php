@@ -119,6 +119,15 @@ function cada_layout_connect( $s ) {
 <div class="c2-hub"><img src="' . esc_url( cada_logo_url() ) . '" alt="CADA"></div>
 <div class="c2-row">' . $chips . '</div>
 </div>
+<div class="c2-cap reveal">
+<p class="c2-bridge">One airfield to test, train, trial and certify.</p>
+<div class="c2-caprow">
+<div class="c2-capcard"><span class="ci2">' . cada_icon( 'bolt' ) . '</span><b>Test</b><span class="capd">Ground and flight testing on a dedicated airstrip.</span></div>
+<div class="c2-capcard"><span class="ci2">' . cada_icon( 'people' ) . '</span><b>Train</b><span class="capd">Train pilots and operators.</span></div>
+<div class="c2-capcard"><span class="ci2">' . cada_icon( 'plane' ) . '</span><b>Trial</b><span class="capd">Run live flight trials before you scale up.</span></div>
+<div class="c2-capcard"><span class="ci2">' . cada_icon( 'check' ) . '</span><b>Certify</b><span class="capd">A clear path to certification, with partners on hand.</span></div>
+</div>
+</div>
 <div class="c2-foot reveal">' . cada_body( $s->post_content ) . '</div>
 </div></section>';
 }
